@@ -181,3 +181,28 @@ Initial curated classification from eight company interview files. Questions are
 - CrashLoopBackOff: [Infosys/SRE.md](../Infosys/SRE.md)
 - Service types: [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
 - HPA and blue-green deployment: [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md)
+
+## Expansion batch 8
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you troubleshoot communication failure between two healthy pods when logs and events show no errors? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| How do you troubleshoot failing liveness and readiness probes? | Practical | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| Compare HTTP, TCP, exec and gRPC Kubernetes probes. | Intermediate | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| Does a rolling restart of a single-replica Deployment cause downtime, and what determines the restart sequence? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| During a two-replica rollout, one replacement pod is healthy and the other enters CrashLoopBackOff. Which endpoints receive traffic and why? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| What is the pause container and what happens if it is removed? | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| How do you apply a Kubernetes manifest from standard input without saving a YAML file? | Practical | [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md) |
+| How do you deploy three images from ECR or ACR into Kubernetes using manifests? | Practical | [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md) |
+| How do you troubleshoot HTTP 404 from an application gateway when backend services are healthy? | Advanced | [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md) |
+| Write a Deployment manifest for two Nginx replicas. | Practical | [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md) |
+| How do container restart policies work in Kubernetes? | Intermediate | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
+| How do you configure a stable external IP for a Kubernetes Service? | Practical | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Architecture, scheduling, Services and failed pods: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
+- Architecture: [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
+- EKS upgrades: [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md)
+- Blue-green, canary and CrashLoopBackOff: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
+- Ingress and kube-proxy: [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
