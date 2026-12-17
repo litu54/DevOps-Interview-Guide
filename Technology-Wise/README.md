@@ -69,7 +69,7 @@ All seven files reorganized by subtopic and numbered continuously within each te
 
 ## Additional DevOps topics
 
-[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 257 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
+[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 306 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
 
 Additional extraction batch 1: 8/151 files reviewed in this pass; 48 entries added, 79 total additional entries (including 31 seed entries). Reviewed: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md. Next: Amadeus_Labs/SRE.md onward.
 
@@ -84,3 +84,5 @@ Additional extraction batch 5: 40/151 files reviewed in this pass; 41 entries ad
 Additional extraction batch 6: 48/151 files reviewed in this pass; 23 entries added, 226 total additional entries. 9 existing rows received source references. Reviewed: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/DevOps_Engineer.md, HCL/DevOps_Engineer_1.md, HCL/DevOps_Engineer_2.md, HCL/DevOps_Engineer_3.md, HCL/DevOps_Engineer_software.md, Hexaware/DevOps_Engineer.md. Next: IBM/Cloud_Engineer.md onward.
 
 Additional extraction batch 7: 56/151 files reviewed in this pass; 31 entries added, 257 total additional entries. 18 existing rows received source references or variants. Reviewed: IBM/Cloud_Engineer.md, IBM/DevOps_Engineer_1.md, IBM/DevOps_Engineer_2.md, IBM/DevOps_Engineer_3.md, ITC_Infotech/DevOps_Engineer.md, Infinite_Solutions/DevOps_Engineer.md, Infosys/DevOps_Engineer_1.md, Infosys/DevOps_Engineer_2.md. Next: Infosys/DevOps_Engineer_3.md onward.
+
+Additional extraction batch 8: 64/151 files reviewed in this pass; 49 entries added, 306 total additional entries. 16 existing rows received source references. Reviewed: Infosys/DevOps_Engineer_3.md, Infosys/SRE.md, Intact_Green_Services/DevOps_Engineer.md, JPMorgan/DevOps_Engineer_1.md, JPMorgan/DevOps_Engineer_senior.md, JPMorgan/DevOps_SRE.md, Koerber_Pharma/DevOps_Engineer.md, LTIMindtree/DevOps_Engineer_1.md. Next: LTIMindtree/DevOps_Engineer_2.md onward.
