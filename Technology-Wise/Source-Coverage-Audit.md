@@ -480,3 +480,223 @@ Grouped reviewer mappings; headings and answer suggestions excluded. Ambiguous s
 | PVC | [05-Kubernetes #39](05-Kubernetes.md) |
 | import vs data source | [02-Terraform #9](02-Terraform.md) |
 
+
+## Batch 4
+
+Grouped reviewer mappings, including split compound prompts. AAF, IP examples and Kubernetes class terminology ambiguous. Existing unmatched attributions retained; no exhaustive semantic deduplication performed.
+
+### [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| reliability | [08-Additional-DevOps-Topics #75](08-Additional-DevOps-Topics.md) |
+| proactive monitoring | [08-Additional-DevOps-Topics #570](08-Additional-DevOps-Topics.md) |
+| nginx secrets | [08-Additional-DevOps-Topics #634](08-Additional-DevOps-Topics.md) |
+| backend migration | [02-Terraform #10](02-Terraform.md) |
+| corrupted state | [02-Terraform #4](02-Terraform.md) |
+| EC2 SSH | [02-Terraform #47](02-Terraform.md) |
+| multibranch | [03-Jenkins #4](03-Jenkins.md) |
+| dynamic stages | [03-Jenkins #12](03-Jenkins.md) |
+| upgrade | [05-Kubernetes #139](05-Kubernetes.md) |
+| post-upgrade checks | [05-Kubernetes #139](05-Kubernetes.md) |
+| SCP monitor | [08-Additional-DevOps-Topics #476](08-Additional-DevOps-Topics.md) |
+| Apache | [08-Additional-DevOps-Topics #22](08-Additional-DevOps-Topics.md) |
+| state migration loss | [02-Terraform #10](02-Terraform.md) |
+| EKS and on-prem upgrade | [05-Kubernetes #139](05-Kubernetes.md) |
+| SSH copy | [08-Additional-DevOps-Topics #477](08-Additional-DevOps-Topics.md) |
+| restarting pod | [05-Kubernetes #137](05-Kubernetes.md) |
+| API gateway timeout | [01-AWS #24](01-AWS.md) |
+| application security | [07-DevSecOps #42](07-DevSecOps.md) |
+| public API | [07-DevSecOps #69](07-DevSecOps.md) |
+| performance metrics | [08-Additional-DevOps-Topics #76](08-Additional-DevOps-Topics.md) |
+
+### [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| observability architecture | [08-Additional-DevOps-Topics #571](08-Additional-DevOps-Topics.md) |
+| DNS browser | [08-Additional-DevOps-Topics #604](08-Additional-DevOps-Topics.md) |
+| monitoring vs observability | [08-Additional-DevOps-Topics #562](08-Additional-DevOps-Topics.md) |
+| traces | [08-Additional-DevOps-Topics #77](08-Additional-DevOps-Topics.md) |
+| business SLA SLO | [08-Additional-DevOps-Topics #78](08-Additional-DevOps-Topics.md) |
+| SLI | [08-Additional-DevOps-Topics #78](08-Additional-DevOps-Topics.md) |
+| metrics logs traces | [08-Additional-DevOps-Topics #485](08-Additional-DevOps-Topics.md) |
+| reliability | [08-Additional-DevOps-Topics #571](08-Additional-DevOps-Topics.md) |
+
+### [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| AWS nodes | [01-AWS #90](01-AWS.md) |
+| endpoints | [01-AWS #15](01-AWS.md) |
+| ECS EC2 | [01-AWS #89](01-AWS.md) |
+| Route53 setup | [01-AWS #16](01-AWS.md) |
+| third party domain | [01-AWS #16](01-AWS.md) |
+| Config CloudTrail | [01-AWS #141](01-AWS.md) |
+| node groups used | [01-AWS #90](01-AWS.md) |
+| types | [01-AWS #90](01-AWS.md) |
+| S3 access process | [01-AWS #171](01-AWS.md) |
+| peering | [01-AWS #17](01-AWS.md) |
+| TGW | [01-AWS #18](01-AWS.md) |
+| routes | [01-AWS #18](01-AWS.md) |
+| attachments CIDR | [01-AWS #18](01-AWS.md) |
+| Route53 definition | [01-AWS #16](01-AWS.md) |
+| WAF AAF ambiguous | [07-DevSecOps #70](07-DevSecOps.md) |
+| flow logs | [01-AWS #19](01-AWS.md) |
+| CloudWatch IP | [01-AWS #19](01-AWS.md) |
+| S3 IP | [01-AWS #19](01-AWS.md) |
+| backups | [01-AWS #69](01-AWS.md) |
+| shell backups | [08-Additional-DevOps-Topics #478](08-Additional-DevOps-Topics.md) |
+| backup logs | [01-AWS #69](01-AWS.md) |
+
+### [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| pipeline invocation | [03-Jenkins #1](03-Jenkins.md) |
+| shared libraries | [03-Jenkins #43](03-Jenkins.md) |
+| applications tools | [08-Additional-DevOps-Topics #80](08-Additional-DevOps-Topics.md) |
+| no build | [03-Jenkins #2](03-Jenkins.md) |
+| webhook | [03-Jenkins #3](03-Jenkins.md) |
+| cluster creation nodes | [05-Kubernetes #136](05-Kubernetes.md) |
+| CrashLoopBackOff | [05-Kubernetes #137](05-Kubernetes.md) |
+| ImagePullError | [05-Kubernetes #138](05-Kubernetes.md) |
+| pod access object | [05-Kubernetes #184](05-Kubernetes.md) |
+| Helm structure | [05-Kubernetes #92](05-Kubernetes.md) |
+| Helm commands | [05-Kubernetes #99](05-Kubernetes.md) |
+| build stages | [04-Docker #2](04-Docker.md) |
+| CMD ENTRYPOINT | [04-Docker #1](04-Docker.md) |
+| connect services ECS command | [01-AWS #172](01-AWS.md) |
+| registry | [04-Docker #7](04-Docker.md) |
+| branching hotfix | [08-Additional-DevOps-Topics #428](08-Additional-DevOps-Topics.md) |
+| quality checks | [03-Jenkins #44](03-Jenkins.md) |
+| library integration | [03-Jenkins #43](03-Jenkins.md) |
+| image scanning | [04-Docker #10](04-Docker.md) |
+| build variables registry | [04-Docker #6](04-Docker.md) |
+| DB connection | [01-AWS #51](01-AWS.md) |
+| EKS auth | [05-Kubernetes #140](05-Kubernetes.md) |
+| secrets | [07-DevSecOps #19](07-DevSecOps.md) |
+| Lambda artifacts | [01-AWS #173](01-AWS.md) |
+| email signing | [08-Additional-DevOps-Topics #488](08-Additional-DevOps-Topics.md) |
+| Helm signing | [07-DevSecOps #46](07-DevSecOps.md) |
+
+### [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| repo migration | [08-Additional-DevOps-Topics #359](08-Additional-DevOps-Topics.md) |
+| fetch pull | [08-Additional-DevOps-Topics #429](08-Additional-DevOps-Topics.md) |
+| cherry pick | [08-Additional-DevOps-Topics #432](08-Additional-DevOps-Topics.md) |
+| conflicts | [08-Additional-DevOps-Topics #433](08-Additional-DevOps-Topics.md) |
+| CI tools | [08-Additional-DevOps-Topics #360](08-Additional-DevOps-Topics.md) |
+| GitHub Jenkins | [03-Jenkins #13](03-Jenkins.md) |
+| stages | [08-Additional-DevOps-Topics #357](08-Additional-DevOps-Topics.md) |
+| parallel | [03-Jenkins #14](03-Jenkins.md) |
+| Groovy | [08-Additional-DevOps-Topics #486](08-Additional-DevOps-Topics.md) |
+| declarative scripted | [03-Jenkins #15](03-Jenkins.md) |
+| EKS ECS | [01-AWS #83](01-AWS.md) |
+| EKS prerequisites | [01-AWS #91](01-AWS.md) |
+| pod balancing | [05-Kubernetes #10](05-Kubernetes.md) |
+| ALB NLB | [01-AWS #136](01-AWS.md) |
+| Tomcat port | [04-Docker #26](04-Docker.md) |
+| Helm use | [05-Kubernetes #92](05-Kubernetes.md) |
+| Linux | [08-Additional-DevOps-Topics #479](08-Additional-DevOps-Topics.md) |
+| cores | [08-Additional-DevOps-Topics #480](08-Additional-DevOps-Topics.md) |
+| cron | [08-Additional-DevOps-Topics #481](08-Additional-DevOps-Topics.md) |
+| file size | [08-Additional-DevOps-Topics #482](08-Additional-DevOps-Topics.md) |
+| installations | [08-Additional-DevOps-Topics #479](08-Additional-DevOps-Topics.md) |
+| Ansible | [08-Additional-DevOps-Topics #8](08-Additional-DevOps-Topics.md) |
+| Terraform experience | [08-Additional-DevOps-Topics #321](08-Additional-DevOps-Topics.md) |
+| CloudFormation | [02-Terraform #69](02-Terraform.md) |
+| VPC EC2 internet | [01-AWS #169](01-AWS.md) |
+| TGW | [01-AWS #18](01-AWS.md) |
+| strongest tech | [08-Additional-DevOps-Topics #79](08-Additional-DevOps-Topics.md) |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| monitoring | [08-Additional-DevOps-Topics #564](08-Additional-DevOps-Topics.md) |
+
+### [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| web unavailable | [01-AWS #92](01-AWS.md) |
+| cost 20 percent | [08-Additional-DevOps-Topics #487](08-Additional-DevOps-Topics.md) |
+| EC2 EBS | [02-Terraform #49](02-Terraform.md) |
+| EKS upgrade | [05-Kubernetes #139](05-Kubernetes.md) |
+| cost script | [08-Additional-DevOps-Topics #487](08-Additional-DevOps-Topics.md) |
+| VPC EKS structure | [02-Terraform #23](02-Terraform.md) |
+| cross account inventory | [01-AWS #70](01-AWS.md) |
+| init | [02-Terraform #64](02-Terraform.md) |
+| refresh | [02-Terraform #71](02-Terraform.md) |
+| SonarQube | [03-Jenkins #44](03-Jenkins.md) |
+| Kubernetes issue | [08-Additional-DevOps-Topics #57](08-Additional-DevOps-Topics.md) |
+
+### [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| CRD | [05-Kubernetes #69](05-Kubernetes.md) |
+| namespace | [05-Kubernetes #152](05-Kubernetes.md) |
+| Deployment StatefulSet | [05-Kubernetes #37](05-Kubernetes.md) |
+| RBAC | [05-Kubernetes #140](05-Kubernetes.md) |
+| autoscalers | [05-Kubernetes #68](05-Kubernetes.md) |
+| provider | [02-Terraform #100](02-Terraform.md) |
+| state | [02-Terraform #6](02-Terraform.md) |
+| local remote backend block | [02-Terraform #2](02-Terraform.md) |
+| modules | [02-Terraform #23](02-Terraform.md) |
+| environments | [02-Terraform #25](02-Terraform.md) |
+| CloudWatch use cases | [01-AWS #174](01-AWS.md) |
+| ECS EKS | [01-AWS #83](01-AWS.md) |
+| Fargate | [01-AWS #83](01-AWS.md) |
+| Lambda limits | [01-AWS #93](01-AWS.md) |
+| Lambda containers | [01-AWS #93](01-AWS.md) |
+| EC2 | [01-AWS #100](01-AWS.md) |
+| Direct Connect | [01-AWS #20](01-AWS.md) |
+| Storage Gateway | [01-AWS #21](01-AWS.md) |
+| VPC NAT | [01-AWS #169](01-AWS.md) |
+| S3 | [01-AWS #171](01-AWS.md) |
+| Route53 | [01-AWS #16](01-AWS.md) |
+| peering | [01-AWS #17](01-AWS.md) |
+| TGW | [01-AWS #18](01-AWS.md) |
+| ASG | [01-AWS #87](01-AWS.md) |
+| SG NACL | [01-AWS #134](01-AWS.md) |
+| COPY ADD | [04-Docker #12](04-Docker.md) |
+| CMD ENTRYPOINT | [04-Docker #1](04-Docker.md) |
+| run exec | [04-Docker #34](04-Docker.md) |
+| var opt | [08-Additional-DevOps-Topics #483](08-Additional-DevOps-Topics.md) |
+| log script | [08-Additional-DevOps-Topics #484](08-Additional-DevOps-Topics.md) |
+
+### [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| ALB NLB | [01-AWS #136](01-AWS.md) |
+| endpoint | [01-AWS #15](01-AWS.md) |
+| AMI details from snapshot | [01-AWS #175](01-AWS.md) |
+| LB health | [01-AWS #123](01-AWS.md) |
+| instance profiles | [01-AWS #94](01-AWS.md) |
+| AMI snapshot | [01-AWS #71](01-AWS.md) |
+| launch template rollout | [01-AWS #95](01-AWS.md) |
+| IP example one | [08-Additional-DevOps-Topics #74](08-Additional-DevOps-Topics.md) |
+| public private classification | [08-Additional-DevOps-Topics #74](08-Additional-DevOps-Topics.md) |
+| IP example two | [08-Additional-DevOps-Topics #74](08-Additional-DevOps-Topics.md) |
+| TGW | [01-AWS #18](01-AWS.md) |
+| TGW isolation | [01-AWS #22](01-AWS.md) |
+| private inbound | [01-AWS #3](01-AWS.md) |
+| LB security | [07-DevSecOps #71](07-DevSecOps.md) |
+| multiple LB subpages | [01-AWS #142](01-AWS.md) |
+| userdata | [01-AWS #96](01-AWS.md) |
+| flow log filtering | [01-AWS #19](01-AWS.md) |
+| Fargate worker nodes | [01-AWS #83](01-AWS.md) |
+| EKS update | [05-Kubernetes #139](05-Kubernetes.md) |
+| slow ASG | [01-AWS #97](01-AWS.md) |
+| scheduled scaling | [01-AWS #98](01-AWS.md) |
+| CIDRs | [01-AWS #23](01-AWS.md) |
+| WAF | [07-DevSecOps #71](07-DevSecOps.md) |
+| CloudFront | [01-AWS #124](01-AWS.md) |
+| Image Builder | [01-AWS #99](01-AWS.md) |
+| instance types | [01-AWS #100](01-AWS.md) |
+| S3 flow logs | [01-AWS #19](01-AWS.md) |
+| API Gateway | [01-AWS #24](01-AWS.md) |
+| public private IP | [08-Additional-DevOps-Topics #74](08-Additional-DevOps-Topics.md) |
+| Spot Reserved | [01-AWS #143](01-AWS.md) |
+
