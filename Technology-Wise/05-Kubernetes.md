@@ -296,3 +296,19 @@ Initial curated classification from eight company interview files. Questions are
 - Resource requests and limits: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
 - Node failure and joining: [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md)
 - Affinity, probes, selectors and init containers: [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md)
+
+## Expansion batch 13
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare a ReplicaSet and a Deployment. | Intermediate | [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
+| How do you roll back a Deployment to a specific revision using kubectl? | Practical | [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md) |
+
+### Additional references for existing questions
+
+- Architecture, taints, StatefulSet, PDB, PV/PVC, kubelet, kube-proxy and namespaces: [Others/DevOps_Engineer_6.md](../Others/DevOps_Engineer_6.md)
+- ConfigMaps and Deployment manifests: [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md)
+- HPA, StatefulSet and blue-green: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
+- ImagePullBackOff and scheduler: [Others/SRE.md](../Others/SRE.md)
+- ClusterIP versus NodePort and zero-downtime upgrades: [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md)
+- Cluster upgrades, affinity, HPA and VPA: [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md)
