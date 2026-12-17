@@ -48,3 +48,21 @@ Initial curated classification from eight company interview files. Questions are
 | Compare Terraform providers and provisioners. | Basic | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | What is a Terraform state file? | Basic | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | Why might Terraform state not appear in the configured Azure Storage backend? | Advanced | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
+
+## Expansion batch 3
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare terraform destroy and refresh, including refresh-only mode. | Basic | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| How do you prevent accidental or unauthorized Terraform destruction? | Advanced | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| How do you safely force-unlock a stale Terraform state lock? | Practical | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| Compare Terraform import and data sources. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| How do you migrate local Terraform state to an S3 backend, including locking? | Practical | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| Write Terraform code for an EC2 instance with SSH access restricted to an approved CIDR. | Practical | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| Explain local-exec, remote-exec and file provisioners and when to avoid them. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+
+### Additional references for existing questions
+
+- State management and drift: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
+- Import: [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md)
+- Corrupted state recovery: [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md)
