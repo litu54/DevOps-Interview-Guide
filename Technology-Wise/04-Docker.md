@@ -10,13 +10,13 @@ Audited question groups: 45. Difficulty: Beginner, Intermediate, Advanced; Pract
 | --- | --- | --- | --- |
 | 1 | What is the difference between CMD and ENTRYPOINT? | Beginner | Category-level (see below); [Akamai/SRE.md](../Akamai/SRE.md) |
 | 2 | Write a three-stage Dockerfile. | Intermediate | Category-level (see below) |
-| 3 | How are Docker image layers created? | Intermediate | Category-level (see below) |
+| 3 | How are Docker image layers created? | Intermediate | Category-level (see below); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 4 | What happens to intermediate images in a multi-stage build? | Advanced | Category-level (see below) |
 | 5 | What happens when multiple CMD or ENTRYPOINT instructions are defined? | Intermediate | Category-level (see below) |
 | 6 | How do you pass environment variables during Docker builds? | Intermediate | Category-level (see below) |
 | 7 | How do you build, tag and push an image to Docker Hub? | Intermediate | Category-level (see below) |
 | 8 | What is the difference between COPY and RUN? | Beginner | Category-level (see below) |
-| 9 | How do you manage container images during CI? | Intermediate | Category-level (see below) |
+| 9 | How do you manage container images during CI? | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 10 | How do you scan Docker images during build and at registry level? | Advanced | Category-level (see below) |
 | 11 | How do you reduce Docker image size? How do you optimize container images for fast cold starts? | Intermediate | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
 | 12 | Compare Dockerfile COPY and ADD. | Beginner | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
@@ -50,7 +50,7 @@ Audited question groups: 45. Difficulty: Beginner, Intermediate, Advanced; Pract
 | --- | --- | --- | --- |
 | 31 | What is the difference between Docker and Kubernetes? | Beginner | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 32 | Compare virtual machines and Docker containers, including kernel sharing. | Beginner | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
-| 33 | Explain Linux cgroups and namespaces in Docker. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 33 | Explain Linux cgroups and namespaces in Docker. Source term C name is ambiguous; clarify whether cgroups is intended. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 34 | Compare docker run and docker exec. | Beginner | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 35 | What is Docker Compose and how do you use it for multi-container applications? Compare Docker and Docker Compose. | Intermediate | [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md); [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
 | 36 | Which alternative container registries can you use when Docker Hub access fails, and how do you authenticate and push? | Intermediate | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
