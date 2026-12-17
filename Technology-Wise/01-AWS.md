@@ -267,3 +267,20 @@ Initial curated classification from eight company interview files. Questions are
 - Secure S3 access, cross-account inventory and hybrid connectivity: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
 - VPC, security groups, Transit Gateway and private instance access: [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md)
 - Cost optimization and NAT: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
+
+## Expansion batch 13
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you migrate an RDS database with minimal downtime? | Advanced | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
+| How do you publish a custom CloudWatch metric? | Practical | [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md) |
+| How do you recover access to an EC2 instance after losing its PEM private key? | Practical | [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md) |
+| How do you diagnose an unreachable EC2 instance after ruling out security groups? | Advanced | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
+
+### Additional references for existing questions
+
+- Scalable architecture, Fargate, Lambda, NACLs and security groups: [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md)
+- Cross-account access and autoscaling: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
+- Highly available backend: [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md)
+- Private subnet traffic, two-tier and three-tier architecture, ALB and NLB: [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md)
+- ACM, CloudTrail, CloudFront, CloudFormation and NAT placement: [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md)
