@@ -107,3 +107,17 @@ Initial curated classification from eight company interview files. Questions are
 - CMD versus ENTRYPOINT: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
 - Dockerfile: [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
 - Compose and virtualization comparison: [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
+
+## Expansion batch 9
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you configure Docker build caching and explain what happens to layers 6–10 when layer 5 changes? | Advanced | [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| How do you troubleshoot packet loss inside a container when the application is accessible externally? | Practical | [NPCI/DevOps_Engineer.md](../NPCI/DevOps_Engineer.md) |
+| How do you retrieve Docker container logs? | Practical | [NPCI/DevOps_Engineer.md](../NPCI/DevOps_Engineer.md) |
+| How do you manage image versions and tags in Amazon ECR? | Practical | [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Image size and multi-stage builds: [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md); [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md)
+- Compose startup dependencies: [NPCI/DevOps_Engineer.md](../NPCI/DevOps_Engineer.md)
