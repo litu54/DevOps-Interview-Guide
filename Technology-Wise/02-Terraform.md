@@ -8,11 +8,11 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | How do you detect Terraform drift? | Intermediate | Category-level (see below) |
+| 1 | How do you detect Terraform drift? Explain automated drift checks and preventive controls against console changes. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 2 | How do you configure a remote backend? | Intermediate | Category-level (see below) |
 | 3 | How does Terraform state locking work? | Intermediate | Category-level (see below) |
 | 4 | How do you recover a corrupted remote state file? | Advanced | Category-level (see below) |
-| 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 6 | What is a Terraform state file? | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | 7 | Why might Terraform state not appear in the configured Azure Storage backend? | Advanced | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 8 | How do you safely force-unlock a stale Terraform state lock? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
@@ -34,7 +34,7 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 22 | What is the difference between locals and variables? | Beginner | Category-level (see below) |
+| 22 | What is the difference between locals and variables? | Beginner | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 23 | Explain Terraform modules and their folder structure. | Intermediate | Category-level (see below) |
 | 24 | Explain Terraform dependency graph building. | Advanced | Category-level (see below) |
 | 25 | How do you organize shared Terraform modules and separate dev, QA and production environments? | Advanced | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
@@ -60,7 +60,7 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 42 | How do you provision EC2 instances in multiple regions? Write a multi-region EC2 Terraform configuration. | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
-| 43 | Write Terraform code to create a VPC, subnet, EC2 and S3 bucket. Variant: create a VPC and attach a public or private subnet. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 43 | Write Terraform code to create a VPC, subnet, EC2 and S3 bucket. Variant: create a VPC and attach a public or private subnet. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 44 | How do you remove resources from Terraform management without destroying them? How do you retain a provisioned resource when removing its configuration from Terraform? | Advanced | Category-level (see below); [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
 | 45 | Provision an Azure VNet, tiered subnets, NICs, VMs, Bastion and load balancer using Terraform. Include VM authentication, public IPs where required, and correct NIC-to-subnet associations. | Intermediate | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 46 | Compare Terraform providers and provisioners. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
@@ -126,6 +126,12 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 96 | With multiple regional AWS provider configurations, how do you determine which region an EC2 resource uses? | Intermediate | [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 97 | How do you use Terraform to provision Kubernetes cluster nodes? | Intermediate | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 98 | What belongs in the Terraform provider configuration and main.tf when provisioning cluster nodes? | Intermediate | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+
+## Source-content audit additions — Batch 2
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 99 | List commonly used Terraform CLI commands and explain each. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 
 ## Initial category-level sources
 
