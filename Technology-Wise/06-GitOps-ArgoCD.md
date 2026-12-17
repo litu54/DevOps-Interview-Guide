@@ -62,3 +62,9 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - GitOps approach: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
+
+## Expansion batch 12
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Explain Argo CD architecture and the responsibilities of its core components. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
