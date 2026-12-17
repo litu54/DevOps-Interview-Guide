@@ -106,3 +106,12 @@ Additional extraction batch 16: 128/151 files reviewed in this pass; 41 entries 
 Additional extraction batch 17: 136/151 files reviewed in this pass; 32 entries added, 613 total additional entries. 28 existing rows received source references or variants. Reviewed: Syncortex/Release_Engineer.md, Synechron/DevOps_Engineer_1.md, Synechron/DevOps_Engineer_2.md, Synechron/DevOps_Engineer_3.md, TCS/DevOps_Engineer_1.md, TCS/DevOps_Engineer_2.md, TCS/SRE_1.md, TCS/SRE_2.md. Next: Techdome/DevOps_Engineer.md onward.
 
 Additional extraction batch 18: 144/151 files reviewed in this pass; 25 entries added, 638 total additional entries. 20 existing rows received source references or variants. Reviewed: Techdome/DevOps_Engineer.md, Turning/Cloud_Engineer.md, UST/Cloud_Platform_Engineer.md, Verizon/DevOps_Engineer.md, Virtusa/Tech_Lead.md, Volkswagen_Group_Digital/DevOps_Engineer.md, Wikreate_Media/DevOps_Engineer.md, Wipro/DevOps_Engineer_1.md. Next: Wipro/DevOps_Engineer_2.md onward (final seven files).
+
+Additional extraction batch 19: 151/151 files reviewed in this pass; 18 entries added, 656 total additional entries. 9 existing rows received source references or variants. Reviewed: Wipro/DevOps_Engineer_2.md, Wipro/DevOps_Engineer_3.md, Wipro/DevOps_Engineer_4.md, Wipro/DevOps_Engineer_5.md, ZS_Associates/DevOps_Engineer.md, Zensar/DevOps_Engineer.md, ZopSmart/DevOps_Engineer.md.
+
+## Current totals — second pass complete
+
+- Additional study entries: 656
+- Original seven categories: 654 study entries including eight supplementary prompts.
+- Combined study entries: 1310 (not a verified unique-question count).
+- File review coverage: 151/151 matched against main tree; exhaustive question-level coverage, source attribution and semantic deduplication audit remain pending.
