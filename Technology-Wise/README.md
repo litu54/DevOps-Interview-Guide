@@ -130,3 +130,22 @@ Additional extraction batch 19: 151/151 files reviewed in this pass; 18 entries 
 - Historical review log matches 151/151 original paths. 2133 relative source-link occurrences checked; 0 invalid.
 - 82 numbered rows lack individual source links. Existing candidate references and frequency counts are not independently verified against source question text.
 - This structural audit does not constitute a fresh review of all 151 source contents. Missing-question detection, exhaustive semantic deduplication, and individual source attribution verification remain pending. Historical counts below or above are snapshots, not current totals.
+
+## Current totals — source-content audit batch 1
+
+[Question-level coverage record](Source-Coverage-Audit.md)
+
+| Category | Numbered entries |
+| --- | ---: |
+| 01-AWS | 160 |
+| 02-Terraform | 98 |
+| 03-Jenkins | 60 |
+| 04-Docker | 45 |
+| 05-Kubernetes | 180 |
+| 06-GitOps-ArgoCD | 11 |
+| 07-DevSecOps | 101 |
+| 08-Additional-DevOps-Topics | 643 |
+| Supplementary GitOps | 8 |
+| Total | 1306 |
+
+Fresh source review: 8/151 files; 102 grouped prompt mappings; 9 additions; 16 new references on existing rows. 67 numbered rows still lack individual links. Existing unmatched references were retained, not certified or corrected. New entries may overlap existing semantic variants; further consolidation and mapping precision checks pending. Historical frequency summaries have not been refreshed. Next batch: Amadeus_Labs through Blue_Yonder.
