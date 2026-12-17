@@ -225,3 +225,23 @@ Initial curated classification from eight company interview files. Questions are
 - CNI, CSI, static and dynamic provisioning and direct pod communication: [NPCI/DevOps_Engineer.md](../NPCI/DevOps_Engineer.md)
 - Ingress troubleshooting, CRDs, upgrades, node scheduling and network policies: [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md)
 - Pod failure states and worker failure: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
+
+## Expansion batch 10
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Write a Deployment for nginx:1.25 with three replicas, container port 80 and app=web labels, and expose it through a NodePort Service with service port 8080. | Practical | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md) |
+| Why would you deploy RabbitMQ as a StatefulSet rather than a Deployment? | Intermediate | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md) |
+| How does HPA work with StatefulSets and application-level metrics? | Advanced | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md) |
+| Compare Docker Swarm and Kubernetes for a three-tier application. | Intermediate | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md) |
+| How do reverse proxies, load balancers, DNS and ingress work together to expose a three-tier application? | Intermediate | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md) |
+| Compare Kubernetes ConfigMaps and Secrets. | Basic | [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Deployment, StatefulSet and Helm: [Nice/SRE_1.md](../Nice/SRE_1.md); [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md); [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
+- High availability, scaling and rollback: [Nice/SRE_2.md](../Nice/SRE_2.md)
+- Control plane scheduling and pod troubleshooting: [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
+- Networking, affinity, taints and tolerations: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
+- Private database connectivity and manifests: [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md)
+- Init containers and PodDisruptionBudget: [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
