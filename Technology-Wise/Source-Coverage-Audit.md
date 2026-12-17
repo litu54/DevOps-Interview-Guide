@@ -1088,3 +1088,172 @@ Grouped reviewer mappings. Source wording AAA DNS, Terraform logs versus state, 
 | Helm files | [05-Kubernetes #92](05-Kubernetes.md) |
 | SonarQube purpose | [07-DevSecOps #106](07-DevSecOps.md) |
 
+
+## Batch 7
+
+Grouped reviewer mappings; compound prompts split where appropriate. PaaS topic unspecified. Existing unmatched references retained; no exhaustive semantic deduplication or attribution correction performed. Target row IDs checked for existence, not independently certified semantic equivalence.
+
+### [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| intro | [08-Additional-DevOps-Topics #316](08-Additional-DevOps-Topics.md) |
+| daily | [08-Additional-DevOps-Topics #321](08-Additional-DevOps-Topics.md) |
+| Terraform definition | [02-Terraform #107](02-Terraform.md) |
+| execution location | [02-Terraform #108](02-Terraform.md) |
+| state definition | [02-Terraform #6](02-Terraform.md) |
+| storage | [02-Terraform #6](02-Terraform.md) |
+| purpose | [02-Terraform #6](02-Terraform.md) |
+| console drift plan | [02-Terraform #1](02-Terraform.md) |
+| symbols | [02-Terraform #83](02-Terraform.md) |
+| apply | [02-Terraform #84](02-Terraform.md) |
+| vulnerability | [07-DevSecOps #75](07-DevSecOps.md) |
+| production | [07-DevSecOps #75](07-DevSecOps.md) |
+| Python six months | [07-DevSecOps #75](07-DevSecOps.md) |
+| standards | [07-DevSecOps #75](07-DevSecOps.md) |
+| Ansible experience | [08-Additional-DevOps-Topics #8](08-Additional-DevOps-Topics.md) |
+| definition | [08-Additional-DevOps-Topics #6](08-Additional-DevOps-Topics.md) |
+| playbook | [08-Additional-DevOps-Topics #29](08-Additional-DevOps-Topics.md) |
+| credentials | [08-Additional-DevOps-Topics #15](08-Additional-DevOps-Topics.md) |
+| alternatives | [08-Additional-DevOps-Topics #15](08-Additional-DevOps-Topics.md) |
+| variables | [08-Additional-DevOps-Topics #23](08-Additional-DevOps-Topics.md) |
+| debug | [08-Additional-DevOps-Topics #20](08-Additional-DevOps-Topics.md) |
+| adhoc | [08-Additional-DevOps-Topics #24](08-Additional-DevOps-Topics.md) |
+| modules | [08-Additional-DevOps-Topics #25](08-Additional-DevOps-Topics.md) |
+| AWS deployment | [01-AWS #179](01-AWS.md) |
+| EKS supporting services | [01-AWS #179](01-AWS.md) |
+| shell Python | [08-Additional-DevOps-Topics #464](08-Additional-DevOps-Topics.md) |
+| Python tasks | [08-Additional-DevOps-Topics #493](08-Additional-DevOps-Topics.md) |
+| monitoring | [08-Additional-DevOps-Topics #564](08-Additional-DevOps-Topics.md) |
+| root login | [07-DevSecOps #76](07-DevSecOps.md) |
+| config path | [07-DevSecOps #76](07-DevSecOps.md) |
+
+### [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| EBS encryption | [01-AWS #73](01-AWS.md) |
+| timeout | [03-Jenkins #19](03-Jenkins.md) |
+| state secrets isolation | [02-Terraform #12](02-Terraform.md) |
+| event architecture | [01-AWS #74](01-AWS.md) |
+| HPA | [05-Kubernetes #79](05-Kubernetes.md) |
+| master failure | [05-Kubernetes #157](05-Kubernetes.md) |
+| global LB | [08-Additional-DevOps-Topics #627](08-Additional-DevOps-Topics.md) |
+| AB testing | [05-Kubernetes #158](05-Kubernetes.md) |
+| code scanning | [07-DevSecOps #49](07-DevSecOps.md) |
+| regional failover | [01-AWS #105](01-AWS.md) |
+| HTTP200 | [08-Additional-DevOps-Topics #614](08-Additional-DevOps-Topics.md) |
+| kubectl internals | [05-Kubernetes #104](05-Kubernetes.md) |
+| previous logs | [05-Kubernetes #105](05-Kubernetes.md) |
+| reverse proxy | [08-Additional-DevOps-Topics #102](08-Additional-DevOps-Topics.md) |
+| automatic conflict | [08-Additional-DevOps-Topics #433](08-Additional-DevOps-Topics.md) |
+
+### [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| Nodejs pipeline tools | [03-Jenkins #20](03-Jenkins.md) |
+| Black Friday | [01-AWS #145](01-AWS.md) |
+| slowness | [08-Additional-DevOps-Topics #99](08-Additional-DevOps-Topics.md) |
+| memory leak | [05-Kubernetes #80](05-Kubernetes.md) |
+| AWS Azure | [08-Additional-DevOps-Topics #244](08-Additional-DevOps-Topics.md) |
+| billing | [08-Additional-DevOps-Topics #103](08-Additional-DevOps-Topics.md) |
+| IaC comparison | [02-Terraform #69](02-Terraform.md) |
+| S3 security | [07-DevSecOps #77](07-DevSecOps.md) |
+| Lambda retry | [01-AWS #106](01-AWS.md) |
+| zero downtime | [05-Kubernetes #185](05-Kubernetes.md) |
+
+### [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| delete files | [08-Additional-DevOps-Topics #494](08-Additional-DevOps-Topics.md) |
+| links | [08-Additional-DevOps-Topics #495](08-Additional-DevOps-Topics.md) |
+| iptables | [08-Additional-DevOps-Topics #496](08-Additional-DevOps-Topics.md) |
+| Linux connections | [08-Additional-DevOps-Topics #497](08-Additional-DevOps-Topics.md) |
+| config management | [08-Additional-DevOps-Topics #222](08-Additional-DevOps-Topics.md) |
+| patching | [08-Additional-DevOps-Topics #26](08-Additional-DevOps-Topics.md) |
+| build speed | [03-Jenkins #8](03-Jenkins.md) |
+| agent | [03-Jenkins #6](03-Jenkins.md) |
+| automatic trigger | [03-Jenkins #3](03-Jenkins.md) |
+| parallel | [03-Jenkins #14](03-Jenkins.md) |
+| EKS script | [02-Terraform #28](02-Terraform.md) |
+| pod communication | [05-Kubernetes #12](05-Kubernetes.md) |
+| EKS issues | [05-Kubernetes #189](05-Kubernetes.md) |
+| etcd | [05-Kubernetes #46](05-Kubernetes.md) |
+| ECS | [01-AWS #107](01-AWS.md) |
+| unhealthy group | [05-Kubernetes #159](05-Kubernetes.md) |
+| RDS | [01-AWS #51](01-AWS.md) |
+| deleted state | [02-Terraform #13](02-Terraform.md) |
+
+### [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| onprem files | [01-AWS #146](01-AWS.md) |
+| daily S3 files | [01-AWS #29](01-AWS.md) |
+| EKS module | [02-Terraform #28](02-Terraform.md) |
+| EKS traffic | [01-AWS #4](01-AWS.md) |
+| CoreDNS kubeproxy | [05-Kubernetes #6](05-Kubernetes.md) |
+| OIDC | [07-DevSecOps #7](07-DevSecOps.md) |
+
+### [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| DR | [05-Kubernetes #47](05-Kubernetes.md) |
+| backup | [05-Kubernetes #43](05-Kubernetes.md) |
+| ingress | [05-Kubernetes #15](05-Kubernetes.md) |
+
+### [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| intro | [08-Additional-DevOps-Topics #316](08-Additional-DevOps-Topics.md) |
+| Git commands | [08-Additional-DevOps-Topics #426](08-Additional-DevOps-Topics.md) |
+| Dockerfile | [04-Docker #2](04-Docker.md) |
+| resource file | [02-Terraform #106](02-Terraform.md) |
+| merge rebase | [08-Additional-DevOps-Topics #434](08-Additional-DevOps-Topics.md) |
+| CMD ENTRYPOINT | [04-Docker #1](04-Docker.md) |
+| Prometheus Grafana | [08-Additional-DevOps-Topics #577](08-Additional-DevOps-Topics.md) |
+| failed YAML | [05-Kubernetes #106](05-Kubernetes.md) |
+| blue green | [05-Kubernetes #4](05-Kubernetes.md) |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| commands | [05-Kubernetes #190](05-Kubernetes.md) |
+| crashed pod | [05-Kubernetes #107](05-Kubernetes.md) |
+| pipeline | [08-Additional-DevOps-Topics #356](08-Additional-DevOps-Topics.md) |
+| production | [08-Additional-DevOps-Topics #323](08-Additional-DevOps-Topics.md) |
+| frequency | [08-Additional-DevOps-Topics #323](08-Additional-DevOps-Topics.md) |
+
+### [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| intro | [08-Additional-DevOps-Topics #316](08-Additional-DevOps-Topics.md) |
+| project | [08-Additional-DevOps-Topics #317](08-Additional-DevOps-Topics.md) |
+| daily | [08-Additional-DevOps-Topics #321](08-Additional-DevOps-Topics.md) |
+| Prometheus Grafana Loki | [08-Additional-DevOps-Topics #577](08-Additional-DevOps-Topics.md) |
+| Kibana | [08-Additional-DevOps-Topics #578](08-Additional-DevOps-Topics.md) |
+| metrics | [08-Additional-DevOps-Topics #579](08-Additional-DevOps-Topics.md) |
+| setup | [08-Additional-DevOps-Topics #579](08-Additional-DevOps-Topics.md) |
+| Kibana setup | [08-Additional-DevOps-Topics #578](08-Additional-DevOps-Topics.md) |
+| logrotate | [08-Additional-DevOps-Topics #98](08-Additional-DevOps-Topics.md) |
+| Jenkins definition | [03-Jenkins #61](03-Jenkins.md) |
+| Ansible | [08-Additional-DevOps-Topics #6](08-Additional-DevOps-Topics.md) |
+| Terraform resources | [02-Terraform #107](02-Terraform.md) |
+| workloads | [05-Kubernetes #37](05-Kubernetes.md) |
+| commands | [05-Kubernetes #190](05-Kubernetes.md) |
+| Docker | [04-Docker #46](04-Docker.md) |
+| Dockerfile | [04-Docker #2](04-Docker.md) |
+| data sources | [08-Additional-DevOps-Topics #580](08-Additional-DevOps-Topics.md) |
+| traffic | [05-Kubernetes #12](05-Kubernetes.md) |
+| ELB ingress | [05-Kubernetes #22](05-Kubernetes.md) |
+| alerts | [08-Additional-DevOps-Topics #581](08-Additional-DevOps-Topics.md) |
+| pod definition | [05-Kubernetes #191](05-Kubernetes.md) |
+| indices | [08-Additional-DevOps-Topics #582](08-Additional-DevOps-Topics.md) |
+| cronjobs | [05-Kubernetes #81](05-Kubernetes.md) |
+| PaaS | [08-Additional-DevOps-Topics #105](08-Additional-DevOps-Topics.md) |
+| disk CPU | [08-Additional-DevOps-Topics #583](08-Additional-DevOps-Topics.md) |
+| issues | [05-Kubernetes #189](05-Kubernetes.md) |
+| pod node failure | [08-Additional-DevOps-Topics #243](08-Additional-DevOps-Topics.md) |
+
