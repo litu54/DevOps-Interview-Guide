@@ -86,3 +86,38 @@ Initial curated classification from eight company interview files. Questions are
 - NAT Gateway placement: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
 - Private subnet access: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
 - Cost optimization: [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md)
+
+## Expansion batch 4
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What prerequisites are needed to create an EKS cluster with worker nodes? | Practical | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| How do you troubleshoot an inaccessible web application when EC2 is running? | Practical | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
+| How do you inventory EC2 instances and attached EBS volumes across 50–60 AWS accounts? | Advanced | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
+| What are Lambda execution limits and how do Lambda container images work? | Intermediate | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| Explain AWS Direct Connect and its use cases. | Intermediate | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| What is AWS Storage Gateway? | Intermediate | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| Compare AMIs and EBS snapshots. | Basic | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you monitor load balancer target health? | Practical | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| What is an EC2 instance profile? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you roll out a new AMI using an Auto Scaling group launch template? | Advanced | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you isolate traffic between VPCs attached to Transit Gateway? | Advanced | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you route different URL paths to different application targets? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| What is EC2 user data? | Basic | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you handle slow EC2 initialization and premature replacement during Auto Scaling? | Advanced | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you schedule Auto Scaling for predictable daily peak traffic? | Practical | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| Can a VPC have multiple CIDR blocks? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you configure CloudFront? | Practical | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| What is EC2 Image Builder? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How do you select EC2 instance families for a workload? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| How do you configure API Gateway? | Practical | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| Compare Spot and Reserved Instances. | Basic | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| How can overlapping VPC CIDRs communicate without Transit Gateway? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| How do you design disaster recovery with RTO, RPO, failover and traffic redirection? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- ALB versus NLB; EKS versus ECS: [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md)
+- Cost optimization: [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
+- VPC endpoints, private subnet access, VPC Flow Logs and EKS upgrades: [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md)
+- Lambda use cases: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
