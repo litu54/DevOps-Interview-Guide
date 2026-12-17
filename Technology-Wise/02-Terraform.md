@@ -181,3 +181,18 @@ Initial curated classification from eight company interview files. Questions are
 - Refresh, environment separation and locking: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
 - Lifecycle, workspaces, provisioners and meta-arguments: [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
 - Corrupted state recovery: [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
+
+## Expansion batch 11
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare terraform validate and terraform fmt. | Basic | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| Write Terraform configuration for an S3 lifecycle rule that expires objects after seven days; explain why this does not delete the bucket itself. | Practical | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
+
+### Additional references for existing questions
+
+- Infrastructure provisioning and CI/CD: [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md); [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md)
+- Init, plan, apply and deleted state: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md)
+- State locking: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md)
+- Provisioners and EC2 provisioning: [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md)
+- State storage and lifecycle: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
