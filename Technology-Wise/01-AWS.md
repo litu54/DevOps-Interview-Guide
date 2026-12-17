@@ -2,15 +2,15 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 159. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Networking and DNS
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | Does S3 require a VPC? | Beginner | Category-level (see below) |
+| 1 | Does S3 require a VPC? | Beginner | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 2 | Can a NAT Gateway be created in a private subnet? | Intermediate | Category-level (see below) |
-| 3 | How do users access applications deployed in private subnets? | Advanced | Category-level (see below) |
+| 3 | How do users access applications deployed in private subnets? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 4 | How does traffic flow from Route 53 to backend pods? | Advanced | Category-level (see below) |
 | 5 | How do you migrate an application from a public EC2 instance to private subnets with HTTPS and high availability? How do you migrate an EC2 application from public to private subnets without downtime and with a rollback plan? | Advanced | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
 | 6 | Compare public and private hosted zones. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
@@ -165,10 +165,10 @@ Audited question groups: 159. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 133 | How do you securely access multiple AWS accounts without access keys? | Advanced | Category-level (see below) |
+| 133 | How do you securely access multiple AWS accounts without access keys? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 134 | What is the difference between NACL and Security Group? | Beginner | Category-level (see below) |
 | 135 | How do you implement AWS cost optimization? | Intermediate | Category-level (see below) |
-| 136 | Compare ALB and NLB and explain when to choose each. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 136 | Compare ALB and NLB and explain when to choose each. Discuss ACM certificates, routing and security groups. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
 | 137 | How do ALB sticky sessions work? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 138 | How do you troubleshoot SQS processing slowness? | Advanced | [CMT/SRE.md](../CMT/SRE.md) |
 | 139 | What is connection draining or target deregistration delay? | Intermediate | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
@@ -192,6 +192,12 @@ Audited question groups: 159. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 157 | What is AWS AppConfig and how is it used? | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
 | 158 | Compare CloudWatch and CloudFormation. | Beginner | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
 | 159 | How does HTTP-to-HTTPS redirection work, and where must a valid TLS certificate be configured? | Intermediate | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+
+## Source-content audit additions — Batch 1
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 160 | What are the ways to sign in to an AWS account? | Beginner | [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 
 ## Initial category-level sources
 
