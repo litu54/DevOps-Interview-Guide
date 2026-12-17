@@ -81,7 +81,7 @@ Second-pass file review complete. Difficulty and topic labels are heuristic stud
 | 61 | How do you collect worker-node logs when installing Filebeat on the nodes is prohibited? | Intermediate | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 62 | Describe Kubernetes automation you implemented and quantify the time saved. | Intermediate | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
 | 63 | Describe an application you containerized. | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
-| 64 | What happens to sticky-session data when a pod fails, and how can an external session store help? | Intermediate | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 64 | What happens to sticky-session data when a pod fails, and how can an external session store help? Discuss Redis as an external session store. | Intermediate | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 65 | How do you create three users and map them to prod, task and QA groups in one task? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 66 | How do you include and pass parameters in a playbook? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 67 | What is a process ID (PID)? | Beginner | [CMT/SRE.md](../CMT/SRE.md) |
