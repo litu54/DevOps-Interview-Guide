@@ -97,8 +97,8 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 72 | How do you secure multiple microservices and their backend API communications? | Advanced | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 73 | How do you protect a cloud web application against OWASP Top 10 risks? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md); [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
 | 74 | Do security groups, WAF and DDoS protection alone stop malicious bots? What additional controls are needed? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
-| 75 | How do you mitigate a production application vulnerability when a permanent fix will take months? | Advanced | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
-| 76 | How do you disable direct SSH root login securely? | Intermediate | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| 75 | How do you mitigate a production application vulnerability when a permanent fix will take months? Include immediate production mitigation, a Python application with a six-month fix timeline, and applicable standards. | Advanced | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| 76 | How do you disable direct SSH root login securely? Specify the SSH configuration file and path. | Intermediate | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
 | 77 | How do you protect sensitive information stored in S3? | Intermediate | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 78 | How do you secure Spring Boot Actuator endpoints? | Intermediate | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
 | 79 | How do you configure Azure Application Gateway with WAF for a sensitive banking application? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
