@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 95. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## State and backends
 
@@ -12,7 +12,7 @@ Audited question groups: 95. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 2 | How do you configure a remote backend? | Intermediate | Category-level (see below) |
 | 3 | How does Terraform state locking work? | Intermediate | Category-level (see below) |
 | 4 | How do you recover a corrupted remote state file? | Advanced | Category-level (see below) |
-| 5 | How do you import manually created EC2 instances? | Intermediate | Category-level (see below) |
+| 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 6 | What is a Terraform state file? | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | 7 | Why might Terraform state not appear in the configured Azure Storage backend? | Advanced | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 8 | How do you safely force-unlock a stale Terraform state lock? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
@@ -59,10 +59,10 @@ Audited question groups: 95. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 42 | How do you provision EC2 instances in multiple regions? | Intermediate | Category-level (see below) |
-| 43 | Write Terraform code to create a VPC, subnet, EC2 and S3 bucket. | Intermediate | Category-level (see below) |
+| 42 | How do you provision EC2 instances in multiple regions? Write a multi-region EC2 Terraform configuration. | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
+| 43 | Write Terraform code to create a VPC, subnet, EC2 and S3 bucket. Variant: create a VPC and attach a public or private subnet. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 44 | How do you remove resources from Terraform management without destroying them? How do you retain a provisioned resource when removing its configuration from Terraform? | Advanced | Category-level (see below); [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
-| 45 | Provision an Azure VNet, tiered subnets, NICs, VMs, Bastion and load balancer using Terraform. | Intermediate | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+| 45 | Provision an Azure VNet, tiered subnets, NICs, VMs, Bastion and load balancer using Terraform. Include VM authentication, public IPs where required, and correct NIC-to-subnet associations. | Intermediate | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 46 | Compare Terraform providers and provisioners. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 47 | Write Terraform code for an EC2 instance with SSH access restricted to an approved CIDR. | Intermediate | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 48 | Explain local-exec, remote-exec and file provisioners and when to avoid them. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
@@ -86,9 +86,9 @@ Audited question groups: 95. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 64 | What happens when you execute `terraform init`? | Beginner | Category-level (see below) |
+| 64 | What happens when you execute `terraform init`? | Beginner | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 65 | What is the difference between data and resource blocks? | Intermediate | Category-level (see below) |
-| 66 | What are Terraform workspaces? | Intermediate | Category-level (see below) |
+| 66 | What are Terraform workspaces? | Intermediate | Category-level (see below); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 67 | How do you minimize downtime during Terraform resource replacement? | Advanced | Category-level (see below) |
 | 68 | How do you implement policy-as-code using Sentinel or OPA? | Advanced | Category-level (see below) |
 | 69 | What is the difference between CloudFormation and Terraform? Compare Terraform, CloudFormation and Azure ARM templates. | Beginner | Category-level (see below); [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
@@ -118,6 +118,14 @@ Audited question groups: 95. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 93 | How do you change an S3 bucket name managed by Terraform without losing its contents? | Advanced | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
 | 94 | How do you diagnose a terraform apply that takes unusually long? | Intermediate | [TCS/SRE_1.md](../TCS/SRE_1.md) |
 | 95 | Why might Terraform apply attempt to recreate all existing resources and how do you recover safely? | Advanced | [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md) |
+
+## Source-content audit additions — Batch 1
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 96 | With multiple regional AWS provider configurations, how do you determine which region an EC2 resource uses? | Intermediate | [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
+| 97 | How do you use Terraform to provision Kubernetes cluster nodes? | Intermediate | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 98 | What belongs in the Terraform provider configuration and main.tf when provisioning cluster nodes? | Intermediate | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 
 ## Initial category-level sources
 
