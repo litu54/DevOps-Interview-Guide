@@ -906,3 +906,185 @@ Grouped reviewer mappings; vague Terraform, land job and hash-based deployment p
 | chart files | [05-Kubernetes #92](05-Kubernetes.md) |
 | CNI | [05-Kubernetes #1](05-Kubernetes.md) |
 
+
+## Batch 6
+
+Grouped reviewer mappings. Source wording AAA DNS, Terraform logs versus state, CodeBuild buildspec context, S3 in subnet and NAT security claims require clarification. Existing unmatched references retained; no exhaustive semantic deduplication or attribution correction performed. Target row IDs checked for existence, not independently certified semantic equivalence.
+
+### [F5/Associate_Consultant.md](../F5/Associate_Consultant.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| WAF definition | [07-DevSecOps #102](07-DevSecOps.md) |
+| OWASP | [07-DevSecOps #73](07-DevSecOps.md) |
+| deleted state | [02-Terraform #13](02-Terraform.md) |
+| lock file | [02-Terraform #77](02-Terraform.md) |
+| best practices | [02-Terraform #78](02-Terraform.md) |
+| SG NACL | [01-AWS #134](01-AWS.md) |
+| TGW vs VPC | [01-AWS #176](01-AWS.md) |
+| cloud security | [07-DevSecOps #103](07-DevSecOps.md) |
+| HTTP headers methods | [08-Additional-DevOps-Topics #609](08-Additional-DevOps-Topics.md) |
+| bot attacks | [07-DevSecOps #74](07-DevSecOps.md) |
+| repeated PUT | [08-Additional-DevOps-Topics #92](08-Additional-DevOps-Topics.md) |
+| idempotency | [08-Additional-DevOps-Topics #92](08-Additional-DevOps-Topics.md) |
+| browser | [08-Additional-DevOps-Topics #604](08-Additional-DevOps-Topics.md) |
+| TLS | [07-DevSecOps #22](07-DevSecOps.md) |
+| DNS | [08-Additional-DevOps-Topics #611](08-Additional-DevOps-Topics.md) |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| master pod | [05-Kubernetes #75](05-Kubernetes.md) |
+| security application | [07-DevSecOps #104](07-DevSecOps.md) |
+
+### [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| second largest | [08-Additional-DevOps-Topics #93](08-Additional-DevOps-Topics.md) |
+| Linux limits | [08-Additional-DevOps-Topics #491](08-Additional-DevOps-Topics.md) |
+| TLS | [07-DevSecOps #22](07-DevSecOps.md) |
+| TF logs storage | [02-Terraform #104](02-Terraform.md) |
+| provisioners | [02-Terraform #48](02-Terraform.md) |
+| local remote | [02-Terraform #48](02-Terraform.md) |
+| userdata | [02-Terraform #50](02-Terraform.md) |
+| DNS AAA CNAME | [08-Additional-DevOps-Topics #612](08-Additional-DevOps-Topics.md) |
+| DNS failover | [01-AWS #27](01-AWS.md) |
+| ELK | [08-Additional-DevOps-Topics #576](08-Additional-DevOps-Topics.md) |
+| EC2 login | [01-AWS #102](01-AWS.md) |
+
+### [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| architecture | [08-Additional-DevOps-Topics #317](08-Additional-DevOps-Topics.md) |
+| frontend backend | [08-Additional-DevOps-Topics #95](08-Additional-DevOps-Topics.md) |
+| frontend EKS | [01-AWS #72](01-AWS.md) |
+| namespace | [05-Kubernetes #152](05-Kubernetes.md) |
+| namespace count | [05-Kubernetes #152](05-Kubernetes.md) |
+| node group | [01-AWS #90](01-AWS.md) |
+| cost | [01-AWS #48](01-AWS.md) |
+| RDS proxy | [01-AWS #49](01-AWS.md) |
+| pooling | [01-AWS #49](01-AWS.md) |
+| node join | [05-Kubernetes #155](05-Kubernetes.md) |
+| planes | [05-Kubernetes #156](05-Kubernetes.md) |
+| pod container | [05-Kubernetes #101](05-Kubernetes.md) |
+| requests limits | [05-Kubernetes #177](05-Kubernetes.md) |
+| scheduling calculation | [05-Kubernetes #76](05-Kubernetes.md) |
+| Lambda API Gateway experience | [01-AWS #177](01-AWS.md) |
+| Redis Memcached | [01-AWS #50](01-AWS.md) |
+| folder | [02-Terraform #23](02-Terraform.md) |
+| Terragrunt | [02-Terraform #79](02-Terraform.md) |
+| state | [02-Terraform #6](02-Terraform.md) |
+| dependencies | [02-Terraform #24](02-Terraform.md) |
+| unexpected changes | [02-Terraform #80](02-Terraform.md) |
+| rollback | [02-Terraform #80](02-Terraform.md) |
+| LB deletion | [02-Terraform #81](02-Terraform.md) |
+| secrets | [02-Terraform #11](02-Terraform.md) |
+| secrets pipeline | [07-DevSecOps #27](07-DevSecOps.md) |
+| tfvars | [03-Jenkins #16](03-Jenkins.md) |
+| Docker | [04-Docker #46](04-Docker.md) |
+| image container | [04-Docker #14](04-Docker.md) |
+| Helm | [05-Kubernetes #92](05-Kubernetes.md) |
+| node pod scaling | [05-Kubernetes #68](05-Kubernetes.md) |
+| autoscaler | [05-Kubernetes #68](05-Kubernetes.md) |
+| EC2 scaling | [01-AWS #87](01-AWS.md) |
+| VPA | [05-Kubernetes #77](05-Kubernetes.md) |
+| EKS upgrade | [05-Kubernetes #139](05-Kubernetes.md) |
+
+### [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| branching | [08-Additional-DevOps-Topics #428](08-Additional-DevOps-Topics.md) |
+| environments | [08-Additional-DevOps-Topics #428](08-Additional-DevOps-Topics.md) |
+| clone | [08-Additional-DevOps-Topics #96](08-Additional-DevOps-Topics.md) |
+| PAT | [07-DevSecOps #29](07-DevSecOps.md) |
+| SonarQube | [03-Jenkins #44](03-Jenkins.md) |
+| Key Vault | [07-DevSecOps #28](07-DevSecOps.md) |
+| conflict | [08-Additional-DevOps-Topics #433](08-Additional-DevOps-Topics.md) |
+| output | [07-DevSecOps #48](07-DevSecOps.md) |
+| pipeline code | [08-Additional-DevOps-Topics #367](08-Additional-DevOps-Topics.md) |
+| Dockerfile | [04-Docker #2](04-Docker.md) |
+| schedule | [03-Jenkins #17](03-Jenkins.md) |
+
+### [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| PV PVC | [05-Kubernetes #188](05-Kubernetes.md) |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| deployment stateful | [05-Kubernetes #37](05-Kubernetes.md) |
+| Calico | [05-Kubernetes #14](05-Kubernetes.md) |
+| etcd | [05-Kubernetes #64](05-Kubernetes.md) |
+| backup | [05-Kubernetes #43](05-Kubernetes.md) |
+| upgrade | [05-Kubernetes #139](05-Kubernetes.md) |
+| rolling | [05-Kubernetes #141](05-Kubernetes.md) |
+| strategy | [05-Kubernetes #185](05-Kubernetes.md) |
+| container two pods | [05-Kubernetes #102](05-Kubernetes.md) |
+| StatefulSet | [05-Kubernetes #37](05-Kubernetes.md) |
+| VM experience | [02-Terraform #105](02-Terraform.md) |
+| ingress controller | [05-Kubernetes #25](05-Kubernetes.md) |
+| restore | [05-Kubernetes #43](05-Kubernetes.md) |
+| upgrade steps | [05-Kubernetes #139](05-Kubernetes.md) |
+| mongo | [05-Kubernetes #44](05-Kubernetes.md) |
+| Argo Helm experience | [06-GitOps-ArgoCD #12](06-GitOps-ArgoCD.md) |
+| rolling comparison | [05-Kubernetes #45](05-Kubernetes.md) |
+| multistage | [04-Docker #2](04-Docker.md) |
+| Grafana | [08-Additional-DevOps-Topics #564](08-Additional-DevOps-Topics.md) |
+
+### [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| landing zone | [01-AWS #144](01-AWS.md) |
+| encrypted AMI | [01-AWS #103](01-AWS.md) |
+| EC2 IAM role capabilities | [07-DevSecOps #105](07-DevSecOps.md) |
+| S3 | [01-AWS #29](01-AWS.md) |
+| internet | [01-AWS #104](01-AWS.md) |
+| NIC | [01-AWS #28](01-AWS.md) |
+| group policy | [07-DevSecOps #5](07-DevSecOps.md) |
+| inline | [07-DevSecOps #5](07-DevSecOps.md) |
+| boundaries | [07-DevSecOps #6](07-DevSecOps.md) |
+| lifecycle | [01-AWS #66](01-AWS.md) |
+| TGW | [01-AWS #18](01-AWS.md) |
+| ALB NLB | [01-AWS #136](01-AWS.md) |
+| NAT | [01-AWS #12](01-AWS.md) |
+| NAT masking | [01-AWS #12](01-AWS.md) |
+| KMS secrets manager | [07-DevSecOps #37](07-DevSecOps.md) |
+| drift | [02-Terraform #84](02-Terraform.md) |
+| buildspec reuse | [01-AWS #178](01-AWS.md) |
+| DaemonSet default | [05-Kubernetes #37](05-Kubernetes.md) |
+| init | [05-Kubernetes #103](05-Kubernetes.md) |
+| taints | [05-Kubernetes #67](05-Kubernetes.md) |
+| reservations | [05-Kubernetes #177](05-Kubernetes.md) |
+
+### [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| tail | [08-Additional-DevOps-Topics #94](08-Additional-DevOps-Topics.md) |
+| CPU scaling | [05-Kubernetes #78](05-Kubernetes.md) |
+| Dockerfile | [04-Docker #2](04-Docker.md) |
+| OWASP | [07-DevSecOps #73](07-DevSecOps.md) |
+| monitoring | [08-Additional-DevOps-Topics #573](08-Additional-DevOps-Topics.md) |
+| migration | [08-Additional-DevOps-Topics #56](08-Additional-DevOps-Topics.md) |
+| Compose | [04-Docker #35](04-Docker.md) |
+
+### [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| YAML pipeline | [08-Additional-DevOps-Topics #239](08-Additional-DevOps-Topics.md) |
+| auto approve | [02-Terraform #82](02-Terraform.md) |
+| deployment YAML | [05-Kubernetes #8](05-Kubernetes.md) |
+| service YAML | [05-Kubernetes #8](05-Kubernetes.md) |
+| ReplicaSet | [05-Kubernetes #37](05-Kubernetes.md) |
+| Helm output | [05-Kubernetes #100](05-Kubernetes.md) |
+| storage explorer | [08-Additional-DevOps-Topics #241](08-Additional-DevOps-Topics.md) |
+| approval | [08-Additional-DevOps-Topics #369](08-Additional-DevOps-Topics.md) |
+| branching | [08-Additional-DevOps-Topics #428](08-Additional-DevOps-Topics.md) |
+| scripts | [08-Additional-DevOps-Topics #464](08-Additional-DevOps-Topics.md) |
+| promotion | [08-Additional-DevOps-Topics #356](08-Additional-DevOps-Topics.md) |
+| variable group | [08-Additional-DevOps-Topics #242](08-Additional-DevOps-Topics.md) |
+| sample skeleton | [02-Terraform #106](02-Terraform.md) |
+| Helm files | [05-Kubernetes #92](05-Kubernetes.md) |
+| SonarQube purpose | [07-DevSecOps #106](07-DevSecOps.md) |
+
