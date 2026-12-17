@@ -10,7 +10,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | --- | --- | --- | --- |
 | 1 | Does S3 require a VPC? | Beginner | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 2 | Can a NAT Gateway be created in a private subnet? | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
-| 3 | How do users access applications deployed in private subnets? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
+| 3 | How do users access applications deployed in private subnets? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 4 | How does traffic flow from Route 53 to backend pods? | Advanced | Category-level (see below) |
 | 5 | How do you migrate an application from a public EC2 instance to private subnets with HTTPS and high availability? How do you migrate an EC2 application from public to private subnets without downtime and with a rollback plan? | Advanced | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
 | 6 | Compare public and private hosted zones. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
@@ -22,16 +22,16 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 12 | Compare NAT Gateway and Internet Gateway. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 13 | Explain the difference between a subnet and a network ACL. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 14 | How do you resolve subnet IP exhaustion and maintain connectivity to existing instances? Can an existing subnet CIDR be extended, and can instances in a new subnet communicate with old instances? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
-| 15 | Compare interface and gateway VPC endpoints. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
-| 16 | How do you configure a third-party domain in Route 53? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
-| 17 | How does VPC peering work? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
-| 18 | How do you configure Transit Gateway attachments and VPC route tables? | Advanced | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
-| 19 | How do you use VPC Flow Logs and CloudWatch or S3 logs to investigate a specific IP? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| 15 | Compare interface and gateway VPC endpoints. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| 16 | How do you configure a third-party domain in Route 53? Define Route 53 and explain configuration. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 17 | How does VPC peering work? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 18 | How do you configure Transit Gateway attachments and VPC route tables? Explain attachment subnet selection and CIDR routing. | Advanced | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| 19 | How do you use VPC Flow Logs and CloudWatch or S3 logs to investigate a specific IP? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 20 | Explain AWS Direct Connect and its use cases. | Intermediate | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 21 | What is AWS Storage Gateway? | Intermediate | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 22 | How do you isolate traffic between VPCs attached to Transit Gateway? | Advanced | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 23 | Can a VPC have multiple CIDR blocks? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
-| 24 | How do you configure API Gateway? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| 24 | How do you configure API Gateway? Discuss deployment timeout troubleshooting and the API gateway used. | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 25 | How can overlapping VPC CIDRs communicate without Transit Gateway? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 26 | How do you securely access an RDS database in a private subnet? Exclude NAT gateways, NAT instances and bastion hosts in this scenario. | Intermediate | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 27 | How do you configure DNS failover when an endpoint becomes unreachable? | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
@@ -63,7 +63,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 48 | How do you optimize costs specifically for ECS, RDS and ElastiCache? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 49 | How does RDS Proxy solve database connection pooling problems? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 50 | Compare Redis and Memcached. | Beginner | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
-| 51 | How do you connect a backend container on EC2 to a private RDS database? | Intermediate | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
+| 51 | How do you connect a backend container on EC2 to a private RDS database? | Intermediate | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 52 | What best practices do you follow when provisioning EC2, RDS and MongoDB infrastructure? | Intermediate | [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md) |
 | 53 | How do you configure a cross-region RDS read replica between India and London? | Advanced | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
 | 54 | How do you select an RDS instance size and storage configuration based on workload requirements? | Intermediate | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md) |
@@ -105,11 +105,11 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 82 | How do you configure Auto Scaling based on memory and disk utilization? | Advanced | Category-level (see below) |
-| 83 | Explain ECS, EKS and Fargate. | Intermediate | Category-level (see below) |
+| 83 | Explain ECS, EKS and Fargate. Compare Fargate with EKS worker nodes. | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 84 | What event sources can trigger AWS Lambda? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 85 | How do you partition EC2 storage for an application and its observability stack? Explain partitioning steps and AWS tools. | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | 86 | Compare Lambda and Step Functions and explain how they work together. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
-| 87 | Explain Auto Scaling policy types and target tracking. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 87 | Explain Auto Scaling policy types and target tracking. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 88 | How do you migrate an EC2 instance between AWS regions? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 89 | How do you configure ECS using EC2 capacity? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
 | 90 | What types of EKS node groups are available? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
@@ -122,7 +122,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 97 | How do you handle slow EC2 initialization and premature replacement during Auto Scaling? | Advanced | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 98 | How do you schedule Auto Scaling for predictable daily peak traffic? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 99 | What is EC2 Image Builder? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
-| 100 | How do you select EC2 instance families for a workload? How do you select and provision an appropriately sized EC2 development instance? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| 100 | How do you select EC2 instance families for a workload? How do you select and provision an appropriately sized EC2 development instance? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 101 | How do you design a serverless application using AWS Lambda? | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 102 | How do you access EC2 without password authentication? | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
 | 103 | How do you share a KMS-encrypted AMI across AWS accounts? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
@@ -166,15 +166,15 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 133 | How do you securely access multiple AWS accounts without access keys? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
-| 134 | What is the difference between NACL and Security Group? | Beginner | Category-level (see below); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 134 | What is the difference between NACL and Security Group? | Beginner | Category-level (see below); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 135 | How do you implement AWS cost optimization? | Intermediate | Category-level (see below) |
-| 136 | Compare ALB and NLB and explain when to choose each. Discuss ACM certificates, routing and security groups. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| 136 | Compare ALB and NLB and explain when to choose each. Discuss ACM certificates, routing and security groups. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 137 | How do ALB sticky sessions work? Troubleshoot load-balancer sticky-session failures. | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 138 | How do you troubleshoot SQS processing slowness? | Advanced | [CMT/SRE.md](../CMT/SRE.md) |
 | 139 | What is connection draining or target deregistration delay? | Intermediate | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 140 | How do you configure cross-account AWS resource access and network connectivity? Scenario: connect 200 EC2 instances across ten accounts. | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 141 | Compare AWS Config and CloudTrail. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
-| 142 | How do you route different URL paths to different application targets? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| 142 | How do you route different URL paths to different application targets? Discuss whether multiple load balancers can serve different subpages. | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 143 | Compare Spot and Reserved Instances. | Beginner | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 144 | How do AWS landing zones, Control Tower, guardrails and service control policies work together? | Advanced | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
 | 145 | How would you design a highly available application for Black Friday traffic? | Advanced | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
@@ -295,5 +295,15 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 | 166 | Which AWS services have you used in your projects? | Beginner | [CMT/SRE.md](../CMT/SRE.md) |
 | 167 | Design a highly available, fault-tolerant AWS system, including ECS on Fargate or EKS. | Advanced | [CMT/SRE.md](../CMT/SRE.md) |
 | 168 | Which metrics monitor EC2 CPU and memory, and how do you collect them? | Intermediate | [CMT/SRE.md](../CMT/SRE.md) |
-| 169 | How do you set up networking in an AWS VPC? | Intermediate | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| 169 | How do you set up networking in an AWS VPC? Include services required to expose an EC2 application to the internet. | Intermediate | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 170 | Where should an RDS database be deployed within a VPC? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+
+## Source-content audit additions — Batch 4
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 171 | How can a user obtain authorized access to an S3 bucket? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| 172 | How do you connect AWS databases, EC2, EKS and ECS services, including using ECS Exec? | Intermediate | [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 173 | How do you create Lambda functions and package and deploy artifacts? | Intermediate | [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 174 | What are common CloudWatch use cases? | Beginner | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 175 | Can AMI metadata be recovered from an EBS snapshot, and what limitations apply? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
