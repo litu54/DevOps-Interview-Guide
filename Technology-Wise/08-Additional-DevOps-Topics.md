@@ -104,10 +104,10 @@ All original interview files remain authoritative. This companion index includes
 | 33 | Define SLA, SLO and SLI and explain their importance. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 34 | How do you analyze logs across 100 applications? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 35 | Which monitoring agents have you deployed and for which customers? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
-| 36 | Compare monitoring and observability. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 36 | Compare monitoring and observability. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
 | 37 | How do you identify the root cause of a cloud application outage? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 38 | Describe your alerting, logging and incident resolution experience. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
-| 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 40 | How do you configure dashboards and alerts using the four golden signals? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 41 | What is an error budget and how do you use SLO-based learning and alerting? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 42 | What is an ideal error-budget burn rate? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
@@ -147,7 +147,7 @@ All original interview files remain authoritative. This companion index includes
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 64 | Describe your Ansible experience and use cases. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| 64 | Describe your Ansible experience and use cases. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 65 | Which tool automates configuration management and deployment across VMs and containers? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 66 | Which Ansible module ensures a package such as nginx is installed on a new server? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 
@@ -155,7 +155,7 @@ All original interview files remain authoritative. This companion index includes
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 67 | Explain your branching strategy, why it was chosen, and how it supports environments, releases and hotfixes. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 68 | Explain CI/CD briefly. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
 | 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
 
@@ -166,7 +166,7 @@ All original interview files remain authoritative. This companion index includes
 | 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
 | 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
-| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md) |
+| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
 | 74 | Describe infrastructure changes, optimizations and challenges you handled. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 75 | Describe your experience across Dev, QA and Prod. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
@@ -190,7 +190,7 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 | 85 | Where are Linux kernel logs stored? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 86 | How do you terminate a running Linux process? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 87 | Explain Linux machine or process states (source wording is ambiguous). | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
-| 88 | What happens behind the scenes when you enter google.com in a browser? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 88 | What happens behind the scenes when you enter google.com in a browser? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
 | 89 | What information does the Linux top command display? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 90 | Under what circumstances does an application return HTTP 503, and how do you troubleshoot it? | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 
@@ -212,9 +212,9 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 95 | Compare git pull and git fetch, including their internal operations. | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
+| 95 | Compare git pull and git fetch, including their internal operations. | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 96 | Which Git commands stage, commit and push a locally modified file to a remote repository? | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
-| 97 | Explain the stages of a CI/CD pipeline. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
+| 97 | Explain the stages of a CI/CD pipeline. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 98 | Describe a CI/CD pipeline you built independently. | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 
 ### Behavioral and automation
@@ -264,7 +264,7 @@ Reviewed paths: Amadeus_Labs/SRE.md, Amazon/DevOps_Consultant_1.md, Amazon/DevOp
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 118 | What is DNS? | [CMT/SRE.md](../CMT/SRE.md) |
+| 118 | What is DNS? | [CMT/SRE.md](../CMT/SRE.md); [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
 | 119 | Compare TCP and UDP. | [CMT/SRE.md](../CMT/SRE.md) |
 | 120 | What is a process ID (PID)? | [CMT/SRE.md](../CMT/SRE.md) |
 | 121 | Which Linux commands do you use to troubleshoot a system outage? | [CMT/SRE.md](../CMT/SRE.md) |
@@ -303,6 +303,63 @@ Reviewed paths: Amadeus_Labs/SRE.md, Amazon/DevOps_Consultant_1.md, Amazon/DevOp
 | 134 | Have you provisioned RDS yourself or only managed existing instances? | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 
 Reviewed paths: CGI/DevOps_Engineer.md, CMT/SRE.md, CTS/DevOps_Engineer_1.md, CTS/DevOps_Engineer_2.md, CTS/DevOps_Engineer_3.md, Capgemini/DevOps_Engineer_1.md, Capgemini/DevOps_Engineer_2.md, Capgemini/DevOps_Engineer_3.md. Ten existing entries received additional references. Related Ansible variants consolidated; ambiguous encrypted MySQL dump wording retained. Questions already represented in the original seven categories were not intentionally repeated. Final cross-category audit pending.
+
+## Additional extraction batch 4
+
+### Ansible
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 135 | Write a playbook to install Nginx, start the service and enable it at boot; explain how to manage secrets. | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| 136 | Write an Ansible playbook to install Apache on a VM. | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+
+### Linux and scripting
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 137 | Write a script to monitor a directory and automatically copy new files to a remote server using SCP. | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| 138 | Write a shell script to copy /nobackup from an Ubuntu VM to another VM using SSH key authentication. | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| 139 | How do you automate AWS service backups using shell scripting and decide where to store backup logs? | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| 140 | Describe your Linux experience and installations performed. | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 141 | Which Linux command reports the number of CPU cores? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 142 | What is cron and how is it used to schedule jobs? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 143 | How do you determine the size of a particular file in Linux? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 144 | What is stored in /var and /opt in Linux? | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 145 | Write a script accepting test.log as an argument and saving error and warning matches into separate files. | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 146 | How do you identify whether an IP address is public or private? Classify the source examples 170.90.00.9/0 and 192.90.90.88/12, noting noncanonical notation and prefix ambiguity. | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+
+### SRE and observability
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 147 | Describe a situation where you improved reliability of a critical system. | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| 148 | What proactive monitoring solutions have you implemented? | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| 149 | Where and how do you check application performance metrics? | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| 150 | Explain observability architecture and how it supports site reliability. | [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
+| 151 | Why are distributed traces needed when logs are already available? | [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
+| 152 | How do you set SLAs and SLOs from a business perspective and choose appropriate SLIs? | [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
+| 153 | Explain metrics, logs and traces and the tools used for each. | [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
+
+### Git and CI/CD
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 154 | How do you migrate a Git repository from GitHub to GitLab while preserving commit history? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 155 | What is git cherry-pick and how do you use it? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 156 | How do you resolve merge conflicts and inspect source and target commit history? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 157 | Which CI/CD tools have you used? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 158 | Describe your experience writing Groovy scripts from scratch. | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+
+### Behavioral and other topics
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 159 | Which five technologies are your strongest? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 160 | Describe automation scripts you wrote for cost optimization and measures to reduce infrastructure costs by 20%. | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
+| 161 | What is email signing and how is it used? | [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 162 | Describe the kinds of applications you deploy and deployment tools you use. | [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+
+Reviewed paths: Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, Deloitte/DevOps_Engineer_1.md, Deloitte/DevOps_Engineer_2.md, Deloitte/DevOps_Engineer_3.md, Deloitte/DevOps_Engineer_4.md, EPAM/DevOps_Engineer_1.md, EPAM/DevOps_Engineer_2.md. 9 existing rows received additional references. Source IP examples retained with notation caveat; EPAM's apparent 'vat' typo interpreted as /var. Technical questions already represented in the original seven categories were not intentionally repeated; final cross-category audit pending.
 
 ## Complete original interview source index
 
