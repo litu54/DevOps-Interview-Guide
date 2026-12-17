@@ -42,3 +42,14 @@ Initial curated classification from eight company interview files. Questions are
 | How would you reduce a Jenkins pipeline runtime from one hour to twenty minutes? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | Write a Jenkins checkout stage using Git credentials. | Practical | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | How do you define, share and reference variables in Jenkins pipelines? | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
+
+## Expansion batch 3
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you automatically trigger a downstream Jenkins pipeline after an upstream pipeline completes? | Practical | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| How do you implement conditional or dynamic Jenkinsfile stages based on environment variables? | Practical | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Multibranch pipelines: [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md)
