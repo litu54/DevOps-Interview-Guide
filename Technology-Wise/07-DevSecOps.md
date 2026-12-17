@@ -8,7 +8,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | How do you implement identity federation? | Advanced | Category-level (see below) |
+| 1 | How do you implement identity federation? Include Azure AD and AWS IAM federation. | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 2 | How have you used HashiCorp Vault for secrets management? How do you store and retrieve secrets in HashiCorp Vault, and what authentication methods and injectors are available? | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md) |
 | 3 | How do you secure AKS and integrate Microsoft Entra ID authentication? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 4 | How do you configure AWS IAM permissions for Kubernetes service accounts? How do you grant an EKS pod least-privilege access to an S3 bucket? How do you configure an EKS workload identity to access both S3 and Lambda with least privilege? Describe service account setup end to end and IAM role selection. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md); [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
@@ -59,10 +59,10 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 42 | How do you design an end-to-end DevSecOps pipeline? How do you integrate security checks into CI pipelines? | Advanced | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| 42 | How do you design an end-to-end DevSecOps pipeline? How do you integrate security checks into CI pipelines? Include fintech PCI-DSS and security tool integrations. | Advanced | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 43 | How do you integrate SonarQube quality gates? | Intermediate | Category-level (see below) |
 | 44 | How do you configure code coverage thresholds? | Intermediate | Category-level (see below) |
-| 45 | How do you scan container images throughout CI/CD? | Advanced | Category-level (see below) |
+| 45 | How do you scan container images throughout CI/CD? | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 46 | How do you sign Helm charts? | Advanced | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 47 | How do you integrate SonarQube and Snyk into Azure Pipelines? | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 48 | How do you interpret and remediate SonarQube code smells and vulnerabilities? | Intermediate | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
@@ -86,9 +86,9 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 64 | How do you harden Kubernetes control plane components? | Advanced | Category-level (see below) |
-| 65 | How do you implement runtime threat detection using Falco or Sysdig? | Advanced | Category-level (see below) |
-| 66 | How do you enforce GDPR, HIPAA or PCI-DSS compliance in CI/CD? | Advanced | Category-level (see below) |
+| 64 | How do you harden Kubernetes control plane components? | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 65 | How do you implement runtime threat detection using Falco or Sysdig? | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 66 | How do you enforce GDPR, HIPAA or PCI-DSS compliance in CI/CD? | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 67 | How do you identify, remediate and patch vulnerabilities on EC2 instances? | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | 68 | What are CVEs, and which tools identify and remediate them? Describe production CVEs you remediated and name five tools. | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 69 | How do you secure a publicly exposed API in an on-premises environment? | Advanced | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
