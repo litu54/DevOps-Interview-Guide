@@ -23,3 +23,9 @@ Initial curated classification from eight company interview files. Questions are
 - How do you implement rollback using GitOps?
 - How do self-heal and prune work?
 - How do you integrate Jenkins with Argo CD?
+
+## Expansion batch 1
+
+| Question | Difficulty | Source |
+| --- | --- | --- |
+| How do you create a Kustomize configuration? | Practical | [Akamai/SRE.md](../Akamai/SRE.md) |
