@@ -189,3 +189,16 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - Custom image creation: [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md)
+
+## Expansion batch 16
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Why might a container exit immediately in production even though the application works locally? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you optimize container images for fast cold starts? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| Compare Docker and Docker Compose. | Basic | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Dockerfile and CMD versus ENTRYPOINT: [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md)
+- ADD versus COPY and Compose versus Kubernetes: [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md)
