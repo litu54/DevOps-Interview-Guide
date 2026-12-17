@@ -132,3 +132,15 @@ Initial curated classification from eight company interview files. Questions are
 
 - CMD versus ENTRYPOINT and COPY versus ADD: [Nice/SRE_1.md](../Nice/SRE_1.md); [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md)
 - Multi-stage builds and image layers: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
+
+## Expansion batch 11
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you investigate and reclaim excessive Docker disk usage without deleting required data? | Practical | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md) |
+| What happens when the application listening port differs from the Dockerfile EXPOSE port or published host port? | Intermediate | [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md) |
+
+### Additional references for existing questions
+
+- Dockerfile construction: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md); [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+- ADD versus COPY and CMD versus ENTRYPOINT: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
