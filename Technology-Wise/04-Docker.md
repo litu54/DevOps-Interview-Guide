@@ -70,3 +70,13 @@ Initial curated classification from eight company interview files. Questions are
 
 - Dockerfile construction: [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md)
 - Multi-stage builds: [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md)
+
+## Expansion batch 6
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What is Docker Compose and how do you use it for multi-container applications? | Intermediate | [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
+
+### Additional references for existing questions
+
+- Dockerfile construction: [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md)
