@@ -175,3 +175,18 @@ Initial curated classification from eight company interview files. Questions are
 
 - Pipeline syntax, backup, triggers and view-only access: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
 - Delivery versus deployment: [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md)
+
+## Expansion batch 13
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you troubleshoot a Jenkins pipeline that fails to push a Docker image to a registry? | Practical | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
+| When should you use one parameterized pipeline versus separate pipelines for three environments? | Intermediate | [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md) |
+| How do you automate provisioning of the deployment platform as part of CI/CD? | Practical | [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Pipeline syntax: [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md)
+- SonarQube integration: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
+- Rollback: [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md)
+- Build, test and deploy stages: [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md)
