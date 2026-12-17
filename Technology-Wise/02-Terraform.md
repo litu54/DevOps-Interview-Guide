@@ -10,21 +10,21 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | --- | --- | --- | --- |
 | 1 | How do you detect Terraform drift? Explain automated drift checks and preventive controls against console changes. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 2 | How do you configure a remote backend? | Intermediate | Category-level (see below); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
-| 3 | How does Terraform state locking work? | Intermediate | Category-level (see below) |
-| 4 | How do you recover a corrupted remote state file? | Advanced | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
-| 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 3 | How does Terraform state locking work? Discuss concurrent engineers and drift prevention. | Intermediate | Category-level (see below); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| 4 | How do you recover a corrupted remote state file? Include deleted remote state and preventive controls. | Advanced | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 6 | What is a Terraform state file? Explain how you manage state securely. | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 7 | Why might Terraform state not appear in the configured Azure Storage backend? | Advanced | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 8 | How do you safely force-unlock a stale Terraform state lock? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 9 | Compare Terraform import and data sources. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 10 | How do you migrate local Terraform state to an S3 backend, including locking? Include recovery if the migrated state is lost. | Intermediate | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 11 | How do you protect secrets in Terraform configuration, plans and state? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
-| 12 | How do you secure Terraform state and isolate environments? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| 12 | How do you secure Terraform state and isolate environments? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 13 | How do you reconstruct deleted Terraform state when no remote backend or backup exists? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
 | 14 | What happens if an instance is manually deleted when local and remote Terraform state copies exist, and how do you reconcile safely? | Advanced | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
 | 15 | How do you configure S3 lifecycle retention for Terraform state versions without expiring active state? | Advanced | [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md) |
 | 16 | How do you reconcile existing Azure resources with Terraform using state removal, import and plan? | Intermediate | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
-| 17 | How do you restructure a growing Terraform codebase to improve maintainability and performance? How do you refactor a Terraform monorepo with hundreds of state files into modules without downtime? | Advanced | [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| 17 | How do you restructure a growing Terraform codebase to improve maintainability and performance? How do you refactor a Terraform monorepo with hundreds of state files into modules without downtime? | Advanced | [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 18 | How do you use terraform state mv to refactor resource addresses without recreating infrastructure? | Intermediate | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
 | 19 | What happens to Terraform state when resource creation or provisioning fails partway through an apply? | Advanced | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
 | 20 | Explain Terraform core, providers and backend architecture. | Intermediate | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
@@ -35,8 +35,8 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 22 | What is the difference between locals and variables? | Beginner | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
-| 23 | Explain Terraform modules and their folder structure. Describe VPC and EKS Terraform file structure. | Intermediate | Category-level (see below); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
-| 24 | Explain Terraform dependency graph building. | Advanced | Category-level (see below) |
+| 23 | Explain Terraform modules and their folder structure. Describe VPC and EKS Terraform file structure. Explain how to create and reference a module. | Intermediate | Category-level (see below); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| 24 | Explain Terraform dependency graph building. | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 25 | How do you organize shared Terraform modules and separate dev, QA and production environments? | Advanced | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 26 | Compare count and for_each with examples. | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 27 | How do you use locals and cidrsubnet to divide a /16 network into /21 subnets? | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
@@ -90,14 +90,14 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 65 | What is the difference between data and resource blocks? | Intermediate | Category-level (see below) |
 | 66 | What are Terraform workspaces? | Intermediate | Category-level (see below); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 67 | How do you minimize downtime during Terraform resource replacement? | Advanced | Category-level (see below) |
-| 68 | How do you implement policy-as-code using Sentinel or OPA? | Advanced | Category-level (see below) |
+| 68 | How do you implement policy-as-code using Sentinel or OPA? | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 69 | What is the difference between CloudFormation and Terraform? Compare Terraform, CloudFormation and Azure ARM templates. | Beginner | Category-level (see below); [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 70 | What does terraform fmt do? Compare terraform validate and terraform fmt. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
 | 71 | Compare terraform destroy and refresh, including refresh-only mode. Compare terraform plan and refresh-only operations. | Beginner | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
 | 72 | How do you prevent accidental or unauthorized Terraform destruction? | Advanced | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
 | 73 | How do you execute Terraform safely through a CI/CD pipeline? | Intermediate | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 74 | Compare terraform plan and terraform apply. | Beginner | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
-| 75 | How do you promote an RDS read replica to a primary instance using Terraform? | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 75 | How do you promote an RDS read replica to a primary instance using Terraform? Explain the parameter or code change needed for promotion. | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 76 | Explain Terraform lifecycle meta-arguments. | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 77 | What is the purpose of .terraform.lock.hcl? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
 | 78 | What Terraform best practices do you follow? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
@@ -212,3 +212,11 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 100 | What is a Terraform provider? | Beginner | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+
+## Source-content audit additions — Batch 5
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 101 | How do you manage cross-region deployments with Terraform in a multicloud environment? | Advanced | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 102 | Explain Terraform fundamentals. (EY source specifies only the topic.) | Beginner | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md) |
+| 103 | Which Terraform resources and components are needed to provision a three-tier architecture? | Intermediate | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
