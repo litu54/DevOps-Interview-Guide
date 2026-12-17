@@ -103,11 +103,11 @@ All original interview files remain authoritative. This companion index includes
 | 32 | Compare SRE and DevOps. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 33 | Define SLA, SLO and SLI and explain their importance. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 34 | How do you analyze logs across 100 applications? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
-| 35 | Which monitoring agents have you deployed and for which customers? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| 35 | Which monitoring agents have you deployed and for which customers? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 36 | Compare monitoring and observability. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md) |
 | 37 | How do you identify the root cause of a cloud application outage? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
-| 38 | Describe your alerting, logging and incident resolution experience. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
-| 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 38 | Describe your alerting, logging and incident resolution experience. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 40 | How do you configure dashboards and alerts using the four golden signals? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 41 | What is an error budget and how do you use SLO-based learning and alerting? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 42 | What is an ideal error-budget burn rate? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
@@ -155,21 +155,21 @@ All original interview files remain authoritative. This companion index includes
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 68 | Explain CI/CD briefly. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
-| 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 
 ### Behavioral and architecture
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
-| 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
-| 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
-| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
+| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
 | 74 | Describe infrastructure changes, optimizations and challenges you handled. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 75 | Describe your experience across Dev, QA and Prod. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
-| 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 77 | Describe production system sizing, provisioning, maintenance and decommissioning. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 78 | Describe infrastructure administration experience including licensing, billing, cost reduction and security. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 79 | Describe your hands-on Docker and Terraform deployment experience. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
@@ -214,7 +214,7 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 | --- | --- | --- |
 | 95 | Compare git pull and git fetch, including their internal operations. | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 96 | Which Git commands stage, commit and push a locally modified file to a remote repository? | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
-| 97 | Explain the stages of a CI/CD pipeline. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 97 | Explain the stages of a CI/CD pipeline. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 98 | Describe a CI/CD pipeline you built independently. | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 
 ### Behavioral and automation
@@ -360,6 +360,76 @@ Reviewed paths: CGI/DevOps_Engineer.md, CMT/SRE.md, CTS/DevOps_Engineer_1.md, CT
 | 162 | Describe the kinds of applications you deploy and deployment tools you use. | [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 
 Reviewed paths: Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, Deloitte/DevOps_Engineer_1.md, Deloitte/DevOps_Engineer_2.md, Deloitte/DevOps_Engineer_3.md, Deloitte/DevOps_Engineer_4.md, EPAM/DevOps_Engineer_1.md, EPAM/DevOps_Engineer_2.md. 9 existing rows received additional references. Source IP examples retained with notation caveat; EPAM's apparent 'vat' typo interpreted as /var. Technical questions already represented in the original seven categories were not intentionally repeated; final cross-category audit pending.
+
+## Additional extraction batch 5
+
+### General CI/CD and Git
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 163 | How do you design a scalable, highly available CI/CD system for microservices across multiple teams? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 164 | What are best practices for pipeline as code in large distributed teams? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 165 | How do you dynamically provision ephemeral dev/test environments through pipelines? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 166 | How do you build and deploy only affected services in a monorepo? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 167 | Compare Git merge and rebase; explain when to use rebase. | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 168 | What is Git squash? | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md) |
+| 169 | Which source code management tools have you used? | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 170 | What is an application pipeline? | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+
+### Monitoring, SRE and resilience
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 171 | How do you implement centralized logging across multiple clouds and environments? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 172 | Describe a disaster recovery strategy including RTO, RPO, failover and traffic redirection. | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 173 | Which metrics validate a 10% canary release before full rollout, and how do you automate rollback? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| 174 | Which metrics do you monitor using Prometheus? | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 175 | How do you integrate Grafana with Prometheus? | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md) |
+| 176 | How do you prioritize hundreds of production alerts using customer-defined thresholds? | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 177 | How do you use monitoring tools to optimize infrastructure costs? | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| 178 | How do you handle peak web application traffic after a product launch? | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+
+### Azure and hybrid cloud
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 179 | How do you configure workload identity federation between GitHub Actions and Google Cloud or Azure? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 180 | Which basic Azure services have you used or would you select? | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 181 | Explain Azure hub-and-spoke topology. | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 182 | Compare IaaS and SaaS deployment models in your project. | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 183 | Describe an end-to-end Azure deployment you implemented. | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 184 | How do you connect a three-tier .NET application using Azure App Service, Function Apps and Service Bus? | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 185 | How do on-premises users securely access cloud-hosted applications and code? | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 186 | Compare site-to-site VPN and ExpressRoute, including security, cost and banking-sector budget constraints. | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 187 | Which Azure storage components have you used? | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 188 | How do you optimize storage account costs for continuously growing 24/7 recording data, including hot-to-cool tier changes at scale? | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 189 | Which Azure or on-premises backup services have you used and what challenges did you encounter? | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 190 | Describe resource or data migrations from on-premises to Azure or Azure to Azure, including prechecks. | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 191 | What is land job activity in migration? (Original wording unclear.) | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 192 | How do you rotate Azure Key Vault secrets and deploy a PFX certificate to Application Gateway with AKS ingress? | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| 193 | What is an Azure service principal? Give an example. | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+
+### Data, build and artifact management
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 194 | Describe your experience with Databricks pipelines. | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| 195 | Explain Apache Hadoop and its ecosystem. | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| 196 | Which build tools do you use for Java applications? | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 197 | How do you use Nexus or Artifactory to store artifacts and dependencies? | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 198 | What happens internally during a Maven build when dependencies are fetched from repositories? | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+
+### Architecture and experience
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 199 | Design an application architecture for a new customer with over five million users. | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| 200 | Describe your application and infrastructure deployment experience and primary technology stack. | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 201 | Describe your team size, support versus project work, responsibilities and QA/UAT pipelines. | [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 202 | What is hash-based deployment? (Source does not specify the mechanism.) | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 203 | How do you ensure cost-efficient infrastructure autoscaling under heavy CI/CD workloads? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+
+Reviewed paths: EPAM/DevOps_Engineer_3.md, EXL_Service/DevOps_Engineer.md, EY/DevOps_Engineer_1.md, EY/DevOps_Engineer_2.md, Elixr_Labs/DevOps_Engineer.md, Emphasis/DevOps_Engineer_1.md, Emphasis/DevOps_Engineer_2.md, Encora/DevOps_Engineer.md. 11 existing rows received additional references. Ambiguous migration and hash-based deployment wording retained. Cross-category overlap and completeness remain subject to final audit.
 
 ## Complete original interview source index
 
