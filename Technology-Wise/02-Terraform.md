@@ -122,3 +122,15 @@ Initial curated classification from eight company interview files. Questions are
 
 - Drift detection and state management: [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
 - Local versus pipeline execution: [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
+
+## Expansion batch 7
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What happens if an instance is manually deleted when local and remote Terraform state copies exist, and how do you reconcile safely? | Advanced | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
+| Design blue-green deployment and rollback on Azure using Terraform and pipelines. | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+
+### Additional references for existing questions
+
+- Resource configuration and modules: [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md)
+- Terraform provisioning and usage: [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Infosys/SRE.md](../Infosys/SRE.md)
