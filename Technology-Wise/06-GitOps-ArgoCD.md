@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 11. Difficulty: Basic, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 11. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Reconciliation and architecture
 
@@ -50,6 +50,6 @@ Audited question groups: 11. Difficulty: Basic, Intermediate, Advanced; Practica
 
 ## Frequently referenced question groups
 
-Counts reflect distinct company folders in explicit row references only, not interview frequency across the entire repository.
+Candidate distinct company-folder counts from explicit links only; not verified interview frequency.
 
-No question group has two or more individually linked companies.
+
