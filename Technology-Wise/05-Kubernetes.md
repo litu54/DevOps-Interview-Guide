@@ -206,3 +206,22 @@ Initial curated classification from eight company interview files. Questions are
 - EKS upgrades: [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md)
 - Blue-green, canary and CrashLoopBackOff: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
 - Ingress and kube-proxy: [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
+
+## Expansion batch 9
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you troubleshoot a failed or partially applied Helm release and roll it back safely? | Advanced | [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| How does automatic persistent volume expansion work? | Intermediate | [NPCI/DevOps_Engineer.md](../NPCI/DevOps_Engineer.md) |
+| What is CPU throttling in Kubernetes and how do you identify it? | Intermediate | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| Compare Role and RoleBinding and configure namespace-scoped read-only access. | Intermediate | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| How do you troubleshoot pods that cannot be evicted during a node drain? | Advanced | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| What is a StorageClass and how does it support dynamic provisioning? | Intermediate | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| How do you diagnose a NotReady worker node beyond basic kubectl checks when the other 29 nodes are healthy? | Advanced | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| How do you troubleshoot an AKS application across ingress, application and infrastructure layers when logs are incomplete? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- CNI, CSI, static and dynamic provisioning and direct pod communication: [NPCI/DevOps_Engineer.md](../NPCI/DevOps_Engineer.md)
+- Ingress troubleshooting, CRDs, upgrades, node scheduling and network policies: [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md)
+- Pod failure states and worker failure: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
