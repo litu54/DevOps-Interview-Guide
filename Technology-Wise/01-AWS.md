@@ -340,3 +340,18 @@ Initial curated classification from eight company interview files. Questions are
 - Regional disaster recovery and billing spikes: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md)
 - ACM and S3: [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md)
 - VPC endpoint types and AWS CI/CD services: [TCS/SRE_1.md](../TCS/SRE_1.md)
+
+## Expansion batch 17
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you preserve transaction consistency and handle in-flight writes during database failover? | Advanced | [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md) |
+| How do you troubleshoot intermittent external API connectivity from a Lambda payment application while preventing duplicate payments? | Advanced | [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md) |
+| How do you scale an RDS database vertically and horizontally? | Practical | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+| How do you configure ECR lifecycle policies to remove old or untagged images? | Practical | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Lambda cold starts and disaster recovery: [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md); [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md)
+- EC2 access without PEM, RDS Multi-AZ versus replicas: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
+- Route 53 and S3 versus EBS: [Wikreate_Media/DevOps_Engineer.md](../Wikreate_Media/DevOps_Engineer.md)
