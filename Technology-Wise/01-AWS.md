@@ -327,3 +327,16 @@ Initial curated classification from eight company interview files. Questions are
 - Route 53 records, VPC and subnet architecture: [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md)
 - Regional failover and three-tier architecture: [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md)
 - Lambda cold starts, NAT versus IGW and ASG replacement: [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md)
+
+## Expansion batch 16
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare CloudWatch and CloudFormation. | Basic | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
+| Which default components are created with a new non-default VPC? | Practical | [TCS/SRE_1.md](../TCS/SRE_1.md) |
+
+### Additional references for existing questions
+
+- Regional disaster recovery and billing spikes: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md)
+- ACM and S3: [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md)
+- VPC endpoint types and AWS CI/CD services: [TCS/SRE_1.md](../TCS/SRE_1.md)
