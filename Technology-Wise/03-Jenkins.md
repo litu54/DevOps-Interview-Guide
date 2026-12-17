@@ -24,3 +24,9 @@ Initial curated classification from eight company interview files. Questions are
 - [Deloitte — DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md)
 - [SquareOps — DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md)
 - [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
+
+## Expansion batch 1
+
+| Question | Difficulty | Source |
+| --- | --- | --- |
+| How do you configure a Jenkins multibranch pipeline, and why choose it over a normal SCM pipeline? | Intermediate | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
