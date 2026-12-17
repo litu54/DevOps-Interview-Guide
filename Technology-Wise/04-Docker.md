@@ -39,3 +39,9 @@ Initial curated classification from eight company interview files. Questions are
 | Explain Docker storage drivers. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | Explain Docker network types and how to isolate communication between containers. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | Explain Linux cgroups and namespaces in Docker. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+
+## Expansion batch 3
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you reduce Docker image size? | Practical | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
