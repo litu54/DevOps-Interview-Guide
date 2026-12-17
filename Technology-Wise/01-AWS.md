@@ -121,3 +121,23 @@ Initial curated classification from eight company interview files. Questions are
 - Cost optimization: [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
 - VPC endpoints, private subnet access, VPC Flow Logs and EKS upgrades: [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md)
 - Lambda use cases: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
+
+## Expansion batch 5
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you design a serverless application using AWS Lambda? | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| How do you securely access an RDS database in a private subnet? | Practical | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| How do you configure DNS failover when an endpoint becomes unreachable? | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
+| How do you access EC2 without password authentication? | Practical | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
+| When would you host a frontend on S3 and CloudFront instead of EKS? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| How do you optimize costs specifically for ECS, RDS and ElastiCache? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| How does RDS Proxy solve database connection pooling problems? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| Compare Redis and Memcached. | Basic | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Three-tier architecture, private subnet internet access and NACL versus security group: [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md)
+- Three-tier architecture: [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md)
+- Security group versus NACL and Transit Gateway: [F5/Associate_Consultant.md](../F5/Associate_Consultant.md)
+- EC2 scaling and Lambda/API Gateway: [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md)
