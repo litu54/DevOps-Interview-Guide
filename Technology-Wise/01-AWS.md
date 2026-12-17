@@ -307,3 +307,23 @@ Initial curated classification from eight company interview files. Questions are
 - Private instance patching: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
 - CloudWatch metrics, ELB traffic and SSH troubleshooting: [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md)
 - Disaster recovery and database migration: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
+
+## Expansion batch 15
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you migrate an on-premises PostgreSQL database to the cloud? | Advanced | [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md) |
+| How do you verify data loss during database failback? | Advanced | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| How do you recover application traffic when a region hosting an AWS load balancer fails? | Advanced | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| How do you promote a cross-region RDS read replica during regional failure while controlling standby costs? | Advanced | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| Can an Auto Scaling group and its load balancer reside in different AWS regions? | Intermediate | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| Compare REST and WebSocket APIs in API Gateway. | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| Compare Amazon Aurora and conventional RDS engines, including automatic backups. | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| What is AWS AppConfig and how is it used? | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- DR, backup and cost optimization: [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md)
+- Route 53 records, VPC and subnet architecture: [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md)
+- Regional failover and three-tier architecture: [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md)
+- Lambda cold starts, NAT versus IGW and ASG replacement: [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md)
