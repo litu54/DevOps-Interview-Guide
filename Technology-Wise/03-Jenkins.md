@@ -8,10 +8,10 @@ Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | Explain your end-to-end Jenkins CI/CD pipeline. | Intermediate | Category-level (see below) |
-| 2 | How do you troubleshoot a Jenkins pipeline that runs but does not build? | Advanced | Category-level (see below) |
-| 3 | What is a webhook, and how is it used in CI/CD? | Beginner | Category-level (see below) |
-| 4 | How do you configure branch-specific deployments? | Intermediate | Category-level (see below) |
+| 1 | Explain your end-to-end Jenkins CI/CD pipeline. | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 2 | How do you troubleshoot a Jenkins pipeline that runs but does not build? | Advanced | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 3 | What is a webhook, and how is it used in CI/CD? | Beginner | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 4 | How do you configure branch-specific deployments? Explain setting up a GitHub multibranch pipeline. | Intermediate | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 5 | How do you configure a Jenkins multibranch pipeline, and why choose it over a normal SCM pipeline? | Intermediate | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
 | 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. Explain the agent and detailed CI/CD stages. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 7 | What are the different ways to trigger a Jenkins pipeline? | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
@@ -60,8 +60,8 @@ Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 43 | What are Jenkins shared libraries? | Intermediate | Category-level (see below) |
-| 44 | How do you integrate quality checks into Jenkins? How do you integrate SonarQube into Jenkins? | Intermediate | Category-level (see below) |
+| 43 | What are Jenkins shared libraries? Explain library structure, definition and invocation. | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 44 | How do you integrate quality checks into Jenkins? How do you integrate SonarQube into Jenkins? | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
 | 45 | How do you implement automatic rollback in CI/CD? | Advanced | Category-level (see below) |
 | 46 | How do you troubleshoot a stuck Jenkins job? | Advanced | Category-level (see below) |
 | 47 | What is a publisher in Jenkins? | Beginner | Category-level (see below) |
