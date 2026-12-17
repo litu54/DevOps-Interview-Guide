@@ -24,3 +24,9 @@ Initial curated classification from eight company interview files. Questions are
 - [Virtusa — Tech_Lead.md](../Virtusa/Tech_Lead.md)
 - [Amazon — DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md)
 - [Amazon — DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md)
+
+## Expansion batch 1
+
+| Question | Difficulty | Source |
+| --- | --- | --- |
+| What is the difference between Docker and Kubernetes? | Basic | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
