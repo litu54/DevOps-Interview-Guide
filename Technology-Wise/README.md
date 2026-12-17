@@ -1,17 +1,17 @@
 # Technology-wise DevOps interview guide
 
-Curated classification of 354 questions from 64 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
+Curated classification of 393 questions from 72 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
 
 | Technology | Questions |
 | --- | ---: |
-| [AWS](01-AWS.md) | 99 |
-| [Terraform](02-Terraform.md) | 53 |
-| [Jenkins](03-Jenkins.md) | 36 |
-| [Docker](04-Docker.md) | 24 |
-| [Kubernetes](05-Kubernetes.md) | 92 |
+| [AWS](01-AWS.md) | 107 |
+| [Terraform](02-Terraform.md) | 57 |
+| [Jenkins](03-Jenkins.md) | 39 |
+| [Docker](04-Docker.md) | 28 |
+| [Kubernetes](05-Kubernetes.md) | 104 |
 | [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 4 |
-| [DevSecOps](07-DevSecOps.md) | 46 |
-| Total | 354 |
+| [DevSecOps](07-DevSecOps.md) | 54 |
+| Total | 393 |
 
 The GitOps file also contains eight separately labeled supplementary questions.
 
@@ -32,3 +32,5 @@ Batch 5 reviewed: Emphasis/DevOps_Engineer_1.md, Emphasis/DevOps_Engineer_2.md, 
 Batch 6 reviewed: HCL/DevOps_Engineer_3.md, HCL/DevOps_Engineer_software.md, Hexaware/DevOps_Engineer.md, IBM/Cloud_Engineer.md, IBM/DevOps_Engineer_1.md, IBM/DevOps_Engineer_2.md, IBM/DevOps_Engineer_3.md, ITC_Infotech/DevOps_Engineer.md. Added 42 questions across six categories; selected duplicate-topic references appended separately. No distinct new GitOps questions. Next batch: identify unreviewed files after ITC_Infotech from the directory tree, skipping all previously reviewed files. Full review and comprehensive deduplication remain pending.
 
 Batch 7 reviewed: Infinite_Solutions/DevOps_Engineer.md, Infosys/DevOps_Engineer_1.md, Infosys/DevOps_Engineer_2.md, Infosys/DevOps_Engineer_3.md, Infosys/SRE.md, Intact_Green_Services/DevOps_Engineer.md, JPMorgan/DevOps_Engineer_1.md, JPMorgan/DevOps_Engineer_senior.md. Added 29 questions across six categories; selected duplicate-topic references appended separately. No distinct new GitOps question. Observability, general SRE, programming and unrelated Azure topics excluded. Next: JPMorgan/DevOps_SRE.md, Koerber_Pharma/DevOps_Engineer.md and subsequent unreviewed files. Full review and comprehensive deduplication remain pending.
+
+Batch 8 reviewed: JPMorgan/DevOps_SRE.md, Koerber_Pharma/DevOps_Engineer.md, LTIMindtree/DevOps_Engineer_1.md, LTIMindtree/DevOps_Engineer_2.md, LTIMindtree/DevOps_Engineer_3.md, LTIMindtree/DevOps_Engineer_4.md, LTIMindtree/DevOps_Engineer_L2.md, L_and_T/DevOps_Engineer.md. Added 39 questions across six categories; GitOps and other categories received additional references for selected existing questions. Next: Marsh_McLennan/DevOps_Engineer.md, Moodys/MLOps_Engineer.md, Morgan_Stanley/Release_Engineer.md, NPCI/DevOps_Engineer.md and subsequent unreviewed files. Full review and comprehensive deduplication remain pending.
