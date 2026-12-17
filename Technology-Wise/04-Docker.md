@@ -168,3 +168,14 @@ Initial curated classification from eight company interview files. Questions are
 
 - COPY versus ADD and CMD versus ENTRYPOINT: [Others/DevOps_Engineer_6.md](../Others/DevOps_Engineer_6.md)
 - Dockerfile and multi-stage builds: [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md)
+
+## Expansion batch 14
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you stream logs from a specific path inside a Docker container to S3? | Practical | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- COPY versus ADD, image size and build arguments: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
+- Docker Swarm: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
