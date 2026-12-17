@@ -179,3 +179,13 @@ Initial curated classification from eight company interview files. Questions are
 
 - COPY versus ADD, image size and build arguments: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
 - Docker Swarm: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
+
+## Expansion batch 15
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you create a non-root user in a Dockerfile and run the application as that user? | Practical | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+
+### Additional references for existing questions
+
+- Custom image creation: [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md)
