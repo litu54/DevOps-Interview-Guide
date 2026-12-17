@@ -219,3 +219,16 @@ Initial curated classification from eight company interview files. Questions are
 - Environment variables, feature branches and deployment verification: [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md)
 - Artifact publishing: [TCS/DevOps_Engineer_1.md](../TCS/DevOps_Engineer_1.md)
 - Approvals and environment promotion: [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md)
+
+## Expansion batch 18
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you troubleshoot a Jenkins deployment that succeeds in development but fails in production? | Advanced | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| How do you integrate feature toggles into deployment pipelines? | Intermediate | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Pipeline design and environment promotion: [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md); [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md)
+- Parallel jobs and agents: [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md)
+- Declarative pipeline and AWS CI/CD alternatives: [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md)
