@@ -61,3 +61,27 @@ Initial curated classification from eight company interview files. Questions are
 | Compare stateful and stateless workloads and explain how stateless applications manage data. | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | How do you troubleshoot a database connection failure from a pod? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | How do you optimize AKS costs? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
+
+## Expansion batch 3
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you verify that network policies are enforced by the cluster networking implementation? | Practical | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| Compare ClusterRole and ClusterRoleBinding. | Basic | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| Write microservice Deployment, Service and Ingress manifests. | Practical | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| How do you configure pod memory requests and limits and troubleshoot memory pressure or OOMKilled? | Advanced | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
+| Compare labels and annotations. | Basic | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| What happens internally when kubectl apply is executed? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| How do you coordinate startup dependencies between workloads? | Advanced | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| How do you implement canary deployments in Kubernetes? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| What is the Container Storage Interface (CSI)? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| Compare static and dynamic persistent storage provisioning. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| How do you troubleshoot a pod stuck in Pending state? | Practical | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| Explain Kubernetes Service types. | Basic | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| How do you troubleshoot mismatched pod labels and selectors? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Architecture, affinity, taints, resource limits and blue-green deployments: [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md)
+- Zero-downtime upgrades and restarting pods: [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md)
+- DaemonSet versus StatefulSet: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
