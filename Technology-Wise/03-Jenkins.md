@@ -190,3 +190,14 @@ Initial curated classification from eight company interview files. Questions are
 - SonarQube integration: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
 - Rollback: [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md)
 - Build, test and deploy stages: [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md)
+
+## Expansion batch 14
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you manage CI/CD pipelines consistently across multiple cloud environments? | Advanced | [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Node.js build, image push and Kubernetes deployment: [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md)
+- Pipeline failure investigation: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
