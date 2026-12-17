@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-All original interview files remain authoritative. This companion index includes topics outside the original seven-category scope. The links below provide access to every original interview, including questions not selected for the categorized bank. Detailed question extraction is pending; this index is not a claim of exhaustive categorization.
+All original interview files remain authoritative. This companion index includes topics outside the original seven-category scope. The links below provide access to every original interview, including questions not selected for the categorized bank. The second-pass review of all 151 original files is complete. Exhaustive question-level coverage and semantic deduplication remain subject to final audit.
 
 ## Topics to cover
 
@@ -155,7 +155,7 @@ All original interview files remain authoritative. This companion index includes
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. Explain branch-specific deployment, PR checks and approvals. Explain feature-branch triggers and developer-to-deployment workflow. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md); [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md); [TCS/DevOps_Engineer_1.md](../TCS/DevOps_Engineer_1.md); [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md) |
+| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. Explain branch-specific deployment, PR checks and approvals. Explain feature-branch triggers and developer-to-deployment workflow. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md); [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md); [TCS/DevOps_Engineer_1.md](../TCS/DevOps_Engineer_1.md); [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md); [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
 | 68 | Explain CI/CD briefly. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
 | 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md); [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md); [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md) |
 
@@ -214,7 +214,7 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 | --- | --- | --- |
 | 95 | Compare git pull and git fetch, including their internal operations. | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md); [Wikreate_Media/DevOps_Engineer.md](../Wikreate_Media/DevOps_Engineer.md) |
 | 96 | Which Git commands stage, commit and push a locally modified file to a remote repository? | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
-| 97 | Explain the stages of a CI/CD pipeline. Explain the role of continuous integration and your end-to-end CI/CD process. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md); [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md); [Volkswagen_Group_Digital/DevOps_Engineer.md](../Volkswagen_Group_Digital/DevOps_Engineer.md); [Wikreate_Media/DevOps_Engineer.md](../Wikreate_Media/DevOps_Engineer.md) |
+| 97 | Explain the stages of a CI/CD pipeline. Explain the role of continuous integration and your end-to-end CI/CD process. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md); [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md); [Volkswagen_Group_Digital/DevOps_Engineer.md](../Volkswagen_Group_Digital/DevOps_Engineer.md); [Wikreate_Media/DevOps_Engineer.md](../Wikreate_Media/DevOps_Engineer.md); [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md); [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
 | 98 | Describe a CI/CD pipeline you built independently. | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [Infosys/SRE.md](../Infosys/SRE.md) |
 
 ### Behavioral and automation
@@ -381,7 +381,7 @@ Reviewed paths: Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, De
 | No. | Question | Sources |
 | --- | --- | --- |
 | 171 | How do you implement centralized logging across multiple clouds and environments? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
-| 172 | Describe a disaster recovery strategy including RTO, RPO, failover and traffic redirection, including Kubernetes DR. Discuss regional outages and practical difficulties of multiregion infrastructure. What if users cannot access the application during disaster recovery? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md); [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md) |
+| 172 | Describe a disaster recovery strategy including RTO, RPO, failover and traffic redirection, including Kubernetes DR. Discuss regional outages and practical difficulties of multiregion infrastructure. What if users cannot access the application during disaster recovery? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md); [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md); [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
 | 173 | Which metrics validate a 10% canary release before full rollout, and how do you automate rollback? Which KPIs must be checked before removing old canary pods? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
 | 174 | Which metrics do you monitor using Prometheus? | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 175 | How do you integrate Grafana with Prometheus? | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
@@ -531,7 +531,7 @@ Reviewed paths: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/De
 | 251 | Design a CI/CD pipeline for a Node.js application and justify your tool selection. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 252 | How would you choose between AWS and Azure? | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 253 | Compare Terraform, CloudFormation and Azure ARM templates and justify your preference. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md); [Virtusa/Tech_Lead.md](../Virtusa/Tech_Lead.md) |
-| 254 | How do you reduce excessive cloud billing for an existing application? Variant: AWS bill suddenly triples. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md); [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| 254 | How do you reduce excessive cloud billing for an existing application? Variant: AWS bill suddenly triples. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md); [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md); [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
 | 255 | How do you connect on-premises systems to AWS to share files? | [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
 | 256 | Explain platform as a service (PaaS); source does not specify further questions. | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
 
@@ -671,7 +671,7 @@ Reviewed paths: Infosys/DevOps_Engineer_3.md, Infosys/SRE.md, Intact_Green_Servi
 | No. | Question | Sources |
 | --- | --- | --- |
 | 330 | How do you run an Ansible playbook and what command-line options are available? | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
-| 331 | How do you migrate a monolithic application to a containerized architecture? | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
+| 331 | How do you migrate a monolithic application to a containerized architecture? What prerequisites must development and technical teams provide before migration to microservices? | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md); [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
 | 332 | How do you design a fault-tolerant cloud architecture? | [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md) |
 
 ### MLOps
@@ -768,7 +768,7 @@ Reviewed paths: NPCI/DevOps_Engineer.md, NUOS_INFO_Systems/DevOps_Engineer.md, N
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 375 | Design a three-tier microservices architecture, selecting tools, database, orchestration (Docker Swarm or Kubernetes), load balancing, reverse proxy, DNS, TLS, CI/CD, image updates and alerting. Explain security considerations for a highly available three-tier application. Compare managed databases versus StatefulSets and static frontend hosting versus pods; justify IP sizing and security. | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md); [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
+| 375 | Design a three-tier microservices architecture, selecting tools, database, orchestration (Docker Swarm or Kubernetes), load balancing, reverse proxy, DNS, TLS, CI/CD, image updates and alerting. Explain security considerations for a highly available three-tier application. Compare managed databases versus StatefulSets and static frontend hosting versus pods; justify IP sizing and security. Design a microservices estate with service mesh and load balancing. | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md); [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md); [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
 | 376 | When would you choose on-premises Kubernetes instead of EKS, and vice versa? | [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md) |
 | 377 | How do you renew an expired TLS certificate on Azure Application Gateway? | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
 | 378 | Is Azure Application Gateway a Layer 4 or Layer 7 service? | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
@@ -864,9 +864,9 @@ Reviewed paths: Nitor_Infotech/DevOps_Engineer.md, OPT_IT/DevOps_Engineer.md, On
 | No. | Question | Sources |
 | --- | --- | --- |
 | 426 | What is MongoDB and how does replica-set high availability work? | [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md) |
-| 427 | What is an API? Explain HTTP 501 and 504 errors. | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| 427 | What is an API? Explain HTTP 501 and 504 errors. How do you debug client-reported HTTP 504 Gateway Timeout errors? | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
 | 428 | Compare authentication and authorization. | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
-| 429 | Explain service mesh architecture and your experience using it. | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| 429 | Explain service mesh architecture and your experience using it. When is a service mesh justified versus alternative tools? | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
 | 430 | What is an OpenShift pull secret? | [Others/DevOps_Engineer_14.md](../Others/DevOps_Engineer_14.md) |
 | 431 | How do you investigate a production RDS instance reaching 95 percent utilization? Source does not specify the metric. | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
 | 432 | Describe bare-metal servers and enterprise storage experience (HP/Dell); source gives no specific questions. | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
@@ -1247,6 +1247,43 @@ Reviewed paths: Syncortex/Release_Engineer.md, Synechron/DevOps_Engineer_1.md, S
 | 638 | Describe the request flow from a website URL through DNS and load balancing to an ECS Fargate task. | [Virtusa/Tech_Lead.md](../Virtusa/Tech_Lead.md) |
 
 Reviewed paths: Techdome/DevOps_Engineer.md, Turning/Cloud_Engineer.md, UST/Cloud_Platform_Engineer.md, Verizon/DevOps_Engineer.md, Virtusa/Tech_Lead.md, Volkswagen_Group_Digital/DevOps_Engineer.md, Wikreate_Media/DevOps_Engineer.md, Wipro/DevOps_Engineer_1.md. 20 existing rows received additional references or variants. Techdome contains core technology questions only; core questions generally left in existing categories without fresh question-level verification. Selected technical variants retained for coverage review; comprehensive deduplication and coverage audit pending.
+
+## Additional extraction batch 19
+
+### Application architecture and security
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 639 | How do you enforce tenant isolation at the API layer in a multitenant application? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 640 | How do you automate secure VM decommissioning, including data shredding? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 641 | How do you implement feature toggles in deployment pipelines? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 642 | How do you determine the number of service mesh control planes and data planes? | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| 643 | Which security policies should be implemented in a service mesh? | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| 644 | How do you handle service discovery during migration from a monolith to microservices? | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| 645 | Compare stateless and stateful applications. | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+
+### Operations and delivery
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 646 | Describe experience automating and optimizing deployments across large infrastructure using AWS, Terraform and Ansible. | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 647 | How are requests for new cloud resources received, reviewed and fulfilled? | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+| 648 | Which policies do you enforce in CI/CD pipelines? | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+| 649 | How do you provision an EC2 instance for a developer's local deployment requirements? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| 650 | How do you troubleshoot an unavailable EC2 application behind a load balancer? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+
+### Technical variants for coverage review
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 651 | How do you troubleshoot HTTP 403, 404 and 503 errors when Kubernetes pods are running? | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| 652 | How do you configure AWS DNS subdomains for a domain registered with a third-party registrar? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| 653 | How do you route requests to healthy backend pods across three regions if one fails? | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| 654 | How do you troubleshoot a load balancer that does not accept HTTPS? Distinguish HTTP-to-HTTPS redirection from TLS termination and certificate requirements. | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| 655 | How do you securely communicate between pods in different namespaces? | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+| 656 | Why might Kubernetes be needed even when Docker volumes are available? Original question wording is uncertain. | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+
+Reviewed paths: Wipro/DevOps_Engineer_2.md, Wipro/DevOps_Engineer_3.md, Wipro/DevOps_Engineer_4.md, Wipro/DevOps_Engineer_5.md, ZS_Associates/DevOps_Engineer.md, Zensar/DevOps_Engineer.md, ZopSmart/DevOps_Engineer.md. 9 existing rows received additional references or variants. Initial seed entries already cover many Wipro, Zensar and ZopSmart prompts. Core technology prompts generally left in existing categories without fresh question-level verification. File review pass complete; exhaustive question coverage, semantic deduplication and attribution audit remain pending.
 
 ## Complete original interview source index
 
