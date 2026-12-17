@@ -80,3 +80,16 @@ Initial curated classification from eight company interview files. Questions are
 - CI/CD pipeline stages: [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md)
 - Pipeline triggers and declarative pipeline: [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md)
 - Branch-specific deployments: [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md)
+
+## Expansion batch 6
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you implement manual approval gates before production deployment? | Practical | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
+| How do you troubleshoot intermittent kubectl apply timeouts during Jenkins deployment to EKS? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| Design a CI/CD pipeline for a Node.js application. | Practical | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Pipeline stages and branch-based deployments: [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md)
+- Build optimization, agents, triggers and parallel stages: [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md)
