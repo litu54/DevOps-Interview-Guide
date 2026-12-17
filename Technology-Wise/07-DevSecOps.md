@@ -215,3 +215,21 @@ Initial curated classification from eight company interview files. Questions are
 
 - IAM policy types and cross-account secret access: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
 - Pipeline vulnerability response (behavioral scenario): [Others/DevOps_Engineer_behavioral.md](../Others/DevOps_Engineer_behavioral.md)
+
+## Expansion batch 14
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you provide an external vendor access to an AWS-hosted dashboard without requiring their own AWS account? | Intermediate | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
+| Compare HTTP and HTTPS from a transport security perspective. | Basic | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
+| How do you authenticate a Jenkins pipeline to AWS using a dedicated identity? | Practical | [Publicis_Global_Delivery/DevOps_Engineer.md](../Publicis_Global_Delivery/DevOps_Engineer.md) |
+| How do you restrict public access to standalone or GKE load balancers? | Practical | [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
+| How do you respond when a developer accidentally makes a private subnet public? | Advanced | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
+| What is AWS KMS and how is it used to protect cloud resources? | Intermediate | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- SonarQube integration and quality gates: [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md)
+- Sensitive S3 data protection: [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md)
+- Security groups, NACLs and AWS security: [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md)
+- Jenkins secret storage: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
