@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 176. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Networking and traffic
 
@@ -49,9 +49,9 @@ Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practic
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. | Basic | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
+| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. | Beginner | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
 | 38 | How do multiple pods share persistent storage across nodes? | Advanced | Category-level (see below) |
-| 39 | Compare PersistentVolumes and PersistentVolumeClaims. | Basic | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 39 | Compare PersistentVolumes and PersistentVolumeClaims. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 40 | Compare stateful and stateless workloads and explain how stateless applications manage data. | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 41 | What is the Container Storage Interface (CSI)? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 42 | Compare static and dynamic persistent storage provisioning. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
@@ -123,7 +123,7 @@ Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practic
 | 98 | How do you troubleshoot mismatched pod labels and selectors? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 99 | What Helm commands do you use to install or upgrade an application? | Intermediate | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 100 | What is the purpose of Helm template, install and _helpers.tpl? How do you render Helm manifests and inspect the generated output? | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
-| 101 | Compare a pod and a container. | Basic | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| 101 | Compare a pod and a container. | Beginner | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 102 | Can a single running container belong to two pods? | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
 | 103 | What are init containers and when should you use them? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
 | 104 | What happens internally when kubectl get pods runs? | Intermediate | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
@@ -144,7 +144,7 @@ Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practic
 | 119 | What is the role of a container runtime in Kubernetes and how do you choose one? | Intermediate | [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md) |
 | 120 | How do you deploy one Tomcat pod on each eligible worker node? | Intermediate | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
 | 121 | Compare a Kubernetes Service and a Deployment. | Intermediate | [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md) |
-| 122 | Compare a standalone Pod and a Deployment. | Basic | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
+| 122 | Compare a standalone Pod and a Deployment. | Beginner | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
 | 123 | When should multiple containers run in a single pod? | Intermediate | [Others/DevOps_Engineer_2.md](../Others/DevOps_Engineer_2.md) |
 | 124 | What happens to existing workloads and new deployments if control plane to worker connectivity fails? | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
 | 125 | How do you add labels and annotations to an existing pod using kubectl? | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
@@ -163,7 +163,7 @@ Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practic
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 136 | Explain Kubernetes control plane components. | Basic | Category-level (see below) |
+| 136 | Explain Kubernetes control plane components. | Beginner | Category-level (see below) |
 | 137 | How do you troubleshoot CrashLoopBackOff? | Intermediate | Category-level (see below) |
 | 138 | How do you troubleshoot ImagePullBackOff? | Intermediate | Category-level (see below) |
 | 139 | How do you upgrade an EKS cluster without downtime? | Advanced | Category-level (see below) |
@@ -174,16 +174,16 @@ Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practic
 | 144 | How does Kubernetes API endpoint authentication work? | Intermediate | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 145 | How do you ensure high availability in Kubernetes? | Advanced | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 146 | How do you optimize AKS costs? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
-| 147 | Compare ClusterRole and ClusterRoleBinding. | Basic | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
-| 148 | Compare labels and annotations. | Basic | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 147 | Compare ClusterRole and ClusterRoleBinding. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| 148 | Compare labels and annotations. | Beginner | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 149 | What happens internally when kubectl apply is executed? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 150 | How do you coordinate startup dependencies between workloads? | Advanced | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
-| 151 | Explain Kubernetes Service types. | Basic | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
-| 152 | What are Kubernetes namespaces? | Basic | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 151 | Explain Kubernetes Service types. | Beginner | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 152 | What are Kubernetes namespaces? | Beginner | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 153 | How do you expose an application internally without NodePort or LoadBalancer? | Intermediate | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
-| 154 | What is a ConfigMap? | Basic | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 154 | What is a ConfigMap? | Beginner | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 155 | How do you troubleshoot a node that cannot join a Kubernetes cluster? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
-| 156 | Compare Kubernetes control plane and data plane. | Basic | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| 156 | Compare Kubernetes control plane and data plane. | Beginner | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 157 | What happens when one of three Kubernetes control plane nodes fails? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
 | 158 | How do you implement A/B testing for Kubernetes workloads? | Intermediate | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
 | 159 | How do you troubleshoot an unhealthy EKS node group before deploying workloads? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
@@ -194,7 +194,7 @@ Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practic
 | 164 | Compare Role and RoleBinding and configure namespace-scoped read-only access. | Intermediate | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
 | 165 | How do you diagnose a NotReady worker node beyond basic kubectl checks when the other 29 nodes are healthy? | Advanced | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 166 | Compare Docker Swarm and Kubernetes for a three-tier application. | Intermediate | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md) |
-| 167 | Compare Kubernetes ConfigMaps and Secrets. | Basic | [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md) |
+| 167 | Compare Kubernetes ConfigMaps and Secrets. | Beginner | [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md) |
 | 168 | When would you choose on-premises Kubernetes rather than managed EKS? | Intermediate | [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md) |
 | 169 | When would you choose a NodePort Service instead of a LoadBalancer Service? | Intermediate | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
 | 170 | What is an OpenShift image pull secret? | Intermediate | [Others/DevOps_Engineer_14.md](../Others/DevOps_Engineer_14.md) |
@@ -297,13 +297,15 @@ Audited question groups: 176. Difficulty: Basic, Intermediate, Advanced; Practic
 
 ## Frequently referenced question groups
 
-Counts reflect distinct company folders in explicit row references only, not interview frequency across the entire repository.
+Candidate distinct company-folder counts from explicit links only; not verified interview frequency.
 
-- How do you implement blue-green deployments? How do you implement blue-green deployments in the same namespace and switch traffic using Service selectors? — 2 companies
-- How do you implement canary deployments in Kubernetes? How do you route 10% of traffic to a canary and evaluate its health before promotion? — 2 companies
-- How do you isolate communication between namespaces using NetworkPolicy? How do you securely enable communication between pods in different namespaces? — 2 companies
-- How does pod-to-pod communication work? How do you troubleshoot communication failure between two healthy pods when logs and events show no errors? — 2 companies
-- What is the purpose of Helm template, install and _helpers.tpl? How do you render Helm manifests and inspect the generated output? — 2 companies
-- Can workloads run on a Kubernetes control plane node, and what controls scheduling? Why are application pods normally not scheduled on control-plane nodes? — 2 companies
-- How do you back up a Kubernetes cluster and restore etcd onto a replacement control plane? How do you back up Kubernetes workloads and persistent data? — 2 companies
-- How do you plan disaster recovery for stateful container workloads? — 2 companies
+- How do you implement blue-green deployments? How do you implement blue-green deployments in the same namespace and switch traffic using Service selectors? — 2 company folders
+- How do you implement canary deployments in Kubernetes? How do you route 10% of traffic to a canary and evaluate its health before promotion? — 2 company folders
+- How do you isolate communication between namespaces using NetworkPolicy? How do you securely enable communication between pods in different namespaces? — 2 company folders
+- How does pod-to-pod communication work? How do you troubleshoot communication failure between two healthy pods when logs and events show no errors? — 2 company folders
+- How do you back up a Kubernetes cluster and restore etcd onto a replacement control plane? How do you back up Kubernetes workloads and persistent data? — 2 company folders
+- How do you plan disaster recovery for stateful container workloads? — 2 company folders
+- Why would you deploy RabbitMQ as a StatefulSet rather than a Deployment? Why use a StatefulSet instead of a Deployment with a PVC for MySQL? — 2 company folders
+- Can workloads run on a Kubernetes control plane node, and what controls scheduling? Why are application pods normally not scheduled on control-plane nodes? — 2 company folders
+- How does Karpenter provision and consolidate worker nodes based on workload requirements? How do you provision Karpenter and configure node pools and resource constraints? — 2 company folders
+- What is the purpose of Helm template, install and _helpers.tpl? How do you render Helm manifests and inspect the generated output? — 2 company folders
