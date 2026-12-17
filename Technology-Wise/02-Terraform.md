@@ -105,3 +105,20 @@ Initial curated classification from eight company interview files. Questions are
 - State loss recovery: [F5/Associate_Consultant.md](../F5/Associate_Consultant.md)
 - Provisioner types: [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md)
 - State, dependencies and folder structure: [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md)
+
+## Expansion batch 6
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What is terraform apply -auto-approve and when should it be avoided? | Basic | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
+| What do the plus and minus symbols in a Terraform plan mean? | Basic | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| What happens when terraform apply runs without a preceding explicit plan after a console change? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| How do you secure Terraform state and isolate environments? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| Compare Terraform, CloudFormation and Azure ARM templates. | Intermediate | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+| Write a reusable Terraform module to provision an EKS cluster. | Practical | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md); [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
+| How do you reconstruct deleted Terraform state when no remote backend or backup exists? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
+
+### Additional references for existing questions
+
+- Drift detection and state management: [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
+- Local versus pipeline execution: [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
