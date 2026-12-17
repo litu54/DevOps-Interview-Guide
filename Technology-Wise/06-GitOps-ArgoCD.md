@@ -8,7 +8,7 @@ Audited question groups: 11. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | How do you implement GitOps in a Kubernetes environment? | Intermediate | Category-level (see below) |
+| 1 | How do you implement GitOps in a Kubernetes environment? | Intermediate | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 2 | If Git is the source of truth, why use Argo CD rather than deploying directly from CI with Helm or kubectl? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 3 | Compare push-based and pull-based GitOps deployment approaches. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 4 | Explain Argo CD architecture and the responsibilities of its core components. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
@@ -18,7 +18,7 @@ Audited question groups: 11. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 6 | How do you manage secrets securely without compromising GitOps workflows? | Advanced | Category-level (see below) |
+| 6 | How do you manage secrets securely without compromising GitOps workflows? | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 7 | How do you create a Kustomize configuration? | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 8 | How do you manage multiple environments using Argo CD? | Intermediate | [Nice/SRE_1.md](../Nice/SRE_1.md) |
 | 9 | Compare Argo CD and Flux as GitOps controllers. | Intermediate | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md) |
