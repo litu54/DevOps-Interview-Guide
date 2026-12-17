@@ -8,7 +8,7 @@ Audited question groups: 45. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | What is the difference between CMD and ENTRYPOINT? | Beginner | Category-level (see below) |
+| 1 | What is the difference between CMD and ENTRYPOINT? | Beginner | Category-level (see below); [Akamai/SRE.md](../Akamai/SRE.md) |
 | 2 | Write a three-stage Dockerfile. | Intermediate | Category-level (see below) |
 | 3 | How are Docker image layers created? | Intermediate | Category-level (see below) |
 | 4 | What happens to intermediate images in a multi-stage build? | Advanced | Category-level (see below) |
