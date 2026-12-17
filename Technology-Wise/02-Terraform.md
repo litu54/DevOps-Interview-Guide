@@ -262,3 +262,20 @@ Initial curated classification from eight company interview files. Questions are
 - Modules, state locking and drift: [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md); [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md)
 - Null resources and failed apply troubleshooting: [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md)
 - Environment separation and data blocks: [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md)
+
+## Expansion batch 16
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you refactor a Terraform monorepo with hundreds of state files into modules without downtime? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do circular dependencies arise in Terraform dependency graphs and how do you resolve them? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you isolate resource ownership when multiple Terraform teams deploy into one AWS account? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you provision CPU-triggered EC2 scaling and configure new instances to retrieve an image from S3? | Practical | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| Explain Terraform core, providers and backend architecture. | Intermediate | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
+| How do you diagnose a terraform apply that takes unusually long? | Practical | [TCS/SRE_1.md](../TCS/SRE_1.md) |
+
+### Additional references for existing questions
+
+- Apply failure guardrails: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md)
+- Multi-region provisioning and destruction protection: [Syncortex/Release_Engineer.md](../Syncortex/Release_Engineer.md)
+- Drift: [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md)
