@@ -700,3 +700,209 @@ Grouped reviewer mappings, including split compound prompts. AAF, IP examples an
 | public private IP | [08-Additional-DevOps-Topics #74](08-Additional-DevOps-Topics.md) |
 | Spot Reserved | [01-AWS #143](01-AWS.md) |
 
+
+## Batch 5
+
+Grouped reviewer mappings; vague Terraform, land job and hash-based deployment prompts remain explicitly ambiguous. Related variants consolidated; existing cross-category overlaps and unmatched historical attributions require further review. EY 2 does not explicitly ask Grafana-Prometheus integration; remove that attribution if present.
+
+### [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| scalable CI/CD | [08-Additional-DevOps-Topics #227](08-Additional-DevOps-Topics.md) |
+| cross-region multicloud Terraform | [02-Terraform #101](02-Terraform.md) |
+| GitOps | [06-GitOps-ArgoCD #1](06-GitOps-ArgoCD.md) |
+| automated blue green | [05-Kubernetes #4](05-Kubernetes.md) |
+| fintech PCI DSS | [07-DevSecOps #42](07-DevSecOps.md) |
+| pipeline as code | [08-Additional-DevOps-Topics #361](08-Additional-DevOps-Topics.md) |
+| ephemeral environments | [08-Additional-DevOps-Topics #362](08-Additional-DevOps-Topics.md) |
+| monorepo | [08-Additional-DevOps-Topics #81](08-Additional-DevOps-Topics.md) |
+| canary monitoring rollback | [05-Kubernetes #9](05-Kubernetes.md) |
+| GitOps secrets | [06-GitOps-ArgoCD #6](06-GitOps-ArgoCD.md) |
+| control plane hardening | [07-DevSecOps #64](07-DevSecOps.md) |
+| multiregion zero downtime | [05-Kubernetes #183](05-Kubernetes.md) |
+| PDB | [05-Kubernetes #91](05-Kubernetes.md) |
+| network policy | [05-Kubernetes #3](05-Kubernetes.md) |
+| legacy refactor | [02-Terraform #17](02-Terraform.md) |
+| dependency graph | [02-Terraform #24](02-Terraform.md) |
+| state isolation | [02-Terraform #12](02-Terraform.md) |
+| corrupted deleted state | [02-Terraform #4](02-Terraform.md) |
+| policy as code | [02-Terraform #68](02-Terraform.md) |
+| centralized logging | [08-Additional-DevOps-Topics #228](08-Additional-DevOps-Topics.md) |
+| identity federation | [07-DevSecOps #1](07-DevSecOps.md) |
+| workload federation | [08-Additional-DevOps-Topics #229](08-Additional-DevOps-Topics.md) |
+| cost efficient scaling | [08-Additional-DevOps-Topics #366](08-Additional-DevOps-Topics.md) |
+| DR | [08-Additional-DevOps-Topics #82](08-Additional-DevOps-Topics.md) |
+| compliance | [07-DevSecOps #66](07-DevSecOps.md) |
+| image security | [07-DevSecOps #45](07-DevSecOps.md) |
+| runtime detection | [07-DevSecOps #65](07-DevSecOps.md) |
+
+### [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| five million users | [08-Additional-DevOps-Topics #91](08-Additional-DevOps-Topics.md) |
+| CI/CD | [08-Additional-DevOps-Topics #356](08-Additional-DevOps-Topics.md) |
+| branching | [08-Additional-DevOps-Topics #428](08-Additional-DevOps-Topics.md) |
+| Argo CD | [06-GitOps-ArgoCD #2](06-GitOps-ArgoCD.md) |
+| request flow | [05-Kubernetes #22](05-Kubernetes.md) |
+| internal exposure | [05-Kubernetes #153](05-Kubernetes.md) |
+| namespace policy | [05-Kubernetes #11](05-Kubernetes.md) |
+| canary 10 percent | [05-Kubernetes #9](05-Kubernetes.md) |
+| canary metrics | [08-Additional-DevOps-Topics #83](08-Additional-DevOps-Topics.md) |
+| Terraform execution | [02-Terraform #73](02-Terraform.md) |
+| concurrent engineers locking drift | [02-Terraform #3](02-Terraform.md) |
+| shared modules | [02-Terraform #25](02-Terraform.md) |
+| overlapping CIDR | [01-AWS #25](01-AWS.md) |
+| DR | [01-AWS #125](01-AWS.md) |
+| deployment strategy comparison | [05-Kubernetes #185](05-Kubernetes.md) |
+| mission critical selection | [05-Kubernetes #185](05-Kubernetes.md) |
+| Databricks | [08-Additional-DevOps-Topics #364](08-Additional-DevOps-Topics.md) |
+| Hadoop | [08-Additional-DevOps-Topics #89](08-Additional-DevOps-Topics.md) |
+| instance types | [01-AWS #100](01-AWS.md) |
+| merge rebase | [08-Additional-DevOps-Topics #434](08-Additional-DevOps-Topics.md) |
+| Lambda use case | [01-AWS #101](01-AWS.md) |
+| CI secrets | [07-DevSecOps #24](07-DevSecOps.md) |
+| application secrets | [07-DevSecOps #24](07-DevSecOps.md) |
+| leaked credentials | [07-DevSecOps #25](07-DevSecOps.md) |
+| Prometheus | [08-Additional-DevOps-Topics #572](08-Additional-DevOps-Topics.md) |
+| Grafana dashboards alerts | [08-Additional-DevOps-Topics #564](08-Additional-DevOps-Topics.md) |
+| agents | [08-Additional-DevOps-Topics #561](08-Additional-DevOps-Topics.md) |
+| cost monitoring | [08-Additional-DevOps-Topics #575](08-Additional-DevOps-Topics.md) |
+
+### [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| introduction | [08-Additional-DevOps-Topics #316](08-Additional-DevOps-Topics.md) |
+| project | [08-Additional-DevOps-Topics #317](08-Additional-DevOps-Topics.md) |
+| deployment | [05-Kubernetes #37](05-Kubernetes.md) |
+| configs | [05-Kubernetes #154](05-Kubernetes.md) |
+| services | [05-Kubernetes #186](05-Kubernetes.md) |
+| Grafana Prometheus | [08-Additional-DevOps-Topics #573](08-Additional-DevOps-Topics.md) |
+| Terraform unspecified | [02-Terraform #102](02-Terraform.md) |
+| mesh | [05-Kubernetes #13](05-Kubernetes.md) |
+| PDB | [05-Kubernetes #91](05-Kubernetes.md) |
+| squash | [08-Additional-DevOps-Topics #435](08-Additional-DevOps-Topics.md) |
+| rebase | [08-Additional-DevOps-Topics #434](08-Additional-DevOps-Topics.md) |
+| Docker purpose | [04-Docker #46](04-Docker.md) |
+
+### [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| deployment | [05-Kubernetes #37](05-Kubernetes.md) |
+| service | [05-Kubernetes #186](05-Kubernetes.md) |
+| pod communication | [05-Kubernetes #12](05-Kubernetes.md) |
+| rebase | [08-Additional-DevOps-Topics #434](08-Additional-DevOps-Topics.md) |
+| project | [08-Additional-DevOps-Topics #317](08-Additional-DevOps-Topics.md) |
+| PDB | [05-Kubernetes #91](05-Kubernetes.md) |
+| Docker purpose | [04-Docker #46](04-Docker.md) |
+| CrashLoopBackOff | [05-Kubernetes #137](05-Kubernetes.md) |
+| deployment stack | [08-Additional-DevOps-Topics #322](08-Additional-DevOps-Topics.md) |
+| Java build | [08-Additional-DevOps-Topics #90](08-Additional-DevOps-Topics.md) |
+| Jenkins GitLab | [08-Additional-DevOps-Topics #360](08-Additional-DevOps-Topics.md) |
+| SCM | [08-Additional-DevOps-Topics #489](08-Additional-DevOps-Topics.md) |
+| Helm | [05-Kubernetes #99](05-Kubernetes.md) |
+| concurrent builds | [03-Jenkins #39](03-Jenkins.md) |
+| pipelines | [03-Jenkins #15](03-Jenkins.md) |
+| artifacts | [08-Additional-DevOps-Topics #343](08-Additional-DevOps-Topics.md) |
+| Maven | [08-Additional-DevOps-Topics #344](08-Additional-DevOps-Topics.md) |
+| security tools | [07-DevSecOps #42](07-DevSecOps.md) |
+| rolling canary | [05-Kubernetes #185](05-Kubernetes.md) |
+| hash deployment | [08-Additional-DevOps-Topics #490](08-Additional-DevOps-Topics.md) |
+| persistent volume | [05-Kubernetes #187](05-Kubernetes.md) |
+| ConfigMap | [05-Kubernetes #154](05-Kubernetes.md) |
+| mesh | [05-Kubernetes #13](05-Kubernetes.md) |
+| observability | [08-Additional-DevOps-Topics #564](08-Additional-DevOps-Topics.md) |
+
+### [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| land job | [08-Additional-DevOps-Topics #88](08-Additional-DevOps-Topics.md) |
+| Azure services | [08-Additional-DevOps-Topics #230](08-Additional-DevOps-Topics.md) |
+| hub spoke | [08-Additional-DevOps-Topics #231](08-Additional-DevOps-Topics.md) |
+| support work | [08-Additional-DevOps-Topics #365](08-Additional-DevOps-Topics.md) |
+| QA UAT | [08-Additional-DevOps-Topics #365](08-Additional-DevOps-Topics.md) |
+| team size | [08-Additional-DevOps-Topics #365](08-Additional-DevOps-Topics.md) |
+| IaaS SaaS | [08-Additional-DevOps-Topics #85](08-Additional-DevOps-Topics.md) |
+| Azure deployment | [08-Additional-DevOps-Topics #232](08-Additional-DevOps-Topics.md) |
+| dotnet connectivity | [08-Additional-DevOps-Topics #233](08-Additional-DevOps-Topics.md) |
+| onprem access | [08-Additional-DevOps-Topics #86](08-Additional-DevOps-Topics.md) |
+| VPN ExpressRoute | [08-Additional-DevOps-Topics #635](08-Additional-DevOps-Topics.md) |
+| banking budget | [08-Additional-DevOps-Topics #635](08-Additional-DevOps-Topics.md) |
+| use cases | [08-Additional-DevOps-Topics #635](08-Additional-DevOps-Topics.md) |
+| storage | [08-Additional-DevOps-Topics #234](08-Additional-DevOps-Topics.md) |
+| cost storage | [08-Additional-DevOps-Topics #87](08-Additional-DevOps-Topics.md) |
+| hot cool | [08-Additional-DevOps-Topics #87](08-Additional-DevOps-Topics.md) |
+| bulk tier change | [08-Additional-DevOps-Topics #87](08-Additional-DevOps-Topics.md) |
+| backup challenges | [08-Additional-DevOps-Topics #235](08-Additional-DevOps-Topics.md) |
+| backup services | [08-Additional-DevOps-Topics #235](08-Additional-DevOps-Topics.md) |
+| DR | [08-Additional-DevOps-Topics #82](08-Additional-DevOps-Topics.md) |
+| alerts | [08-Additional-DevOps-Topics #563](08-Additional-DevOps-Topics.md) |
+| alert priority | [08-Additional-DevOps-Topics #574](08-Additional-DevOps-Topics.md) |
+| production pipeline issue | [08-Additional-DevOps-Topics #57](08-Additional-DevOps-Topics.md) |
+| migration | [08-Additional-DevOps-Topics #236](08-Additional-DevOps-Topics.md) |
+| prechecks | [08-Additional-DevOps-Topics #236](08-Additional-DevOps-Topics.md) |
+
+### [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| three tier | [01-AWS #120](01-AWS.md) |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| private outbound | [01-AWS #12](01-AWS.md) |
+| NACL SG | [01-AWS #134](01-AWS.md) |
+| NAT | [01-AWS #12](01-AWS.md) |
+| Dockerfile | [04-Docker #2](04-Docker.md) |
+| default registry | [04-Docker #13](04-Docker.md) |
+| private registry | [04-Docker #13](04-Docker.md) |
+| ingress | [05-Kubernetes #25](05-Kubernetes.md) |
+| CI stages | [08-Additional-DevOps-Topics #357](08-Additional-DevOps-Topics.md) |
+
+### [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| Lambda serverless | [01-AWS #101](01-AWS.md) |
+| plan apply | [02-Terraform #74](02-Terraform.md) |
+| roles | [08-Additional-DevOps-Topics #365](08-Additional-DevOps-Topics.md) |
+| project | [08-Additional-DevOps-Topics #317](08-Additional-DevOps-Topics.md) |
+| replica promotion | [02-Terraform #75](02-Terraform.md) |
+| parameter | [02-Terraform #75](02-Terraform.md) |
+| three tier | [01-AWS #120](01-AWS.md) |
+| Terraform three tier resources | [02-Terraform #103](02-Terraform.md) |
+| private RDS | [01-AWS #26](01-AWS.md) |
+| CI/CD | [03-Jenkins #1](03-Jenkins.md) |
+| simple pipeline | [08-Additional-DevOps-Topics #357](08-Additional-DevOps-Topics.md) |
+| sample Jenkinsfile | [03-Jenkins #6](03-Jenkins.md) |
+| standalone | [03-Jenkins #51](03-Jenkins.md) |
+| application pipeline | [08-Additional-DevOps-Topics #363](08-Additional-DevOps-Topics.md) |
+| triggers | [03-Jenkins #7](03-Jenkins.md) |
+
+### [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| lifecycle | [02-Terraform #76](02-Terraform.md) |
+| manual resource | [02-Terraform #5](02-Terraform.md) |
+| count for_each | [02-Terraform #26](02-Terraform.md) |
+| module | [02-Terraform #23](02-Terraform.md) |
+| peak traffic | [08-Additional-DevOps-Topics #84](08-Additional-DevOps-Topics.md) |
+| microservice security | [07-DevSecOps #72](07-DevSecOps.md) |
+| CSI | [05-Kubernetes #41](05-Kubernetes.md) |
+| template install | [05-Kubernetes #100](05-Kubernetes.md) |
+| helpers | [05-Kubernetes #100](05-Kubernetes.md) |
+| Key Vault PFX | [07-DevSecOps #26](07-DevSecOps.md) |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| service principal | [08-Additional-DevOps-Topics #238](08-Additional-DevOps-Topics.md) |
+| backend API | [07-DevSecOps #72](07-DevSecOps.md) |
+| daemon stateful | [05-Kubernetes #37](05-Kubernetes.md) |
+| CIDR locals | [02-Terraform #27](02-Terraform.md) |
+| crashloop | [05-Kubernetes #137](05-Kubernetes.md) |
+| branching pipeline | [08-Additional-DevOps-Topics #428](08-Additional-DevOps-Topics.md) |
+| chart files | [05-Kubernetes #92](05-Kubernetes.md) |
+| CNI | [05-Kubernetes #1](05-Kubernetes.md) |
+
