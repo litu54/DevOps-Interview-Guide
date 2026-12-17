@@ -249,3 +249,21 @@ Initial curated classification from eight company interview files. Questions are
 - RDS, S3 lifecycle and network security: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md)
 - VPC and load balancing: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md)
 - Scalable microservices architecture: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+
+## Expansion batch 12
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you grant a developer read-only access to an RDS database? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How do you respond to RDS storage utilization reaching 95% and prevent recurrence? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How many NAT gateways are needed for two public and two private subnets, considering availability and cost? | Intermediate | [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md) |
+| How does DNS TTL affect caching and record changes? | Intermediate | [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md) |
+| How does weighted load balancer routing work? | Intermediate | [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md) |
+| Compare EBS-backed and instance-store-backed EC2 instances. | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| How does global server load balancing work? | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+
+### Additional references for existing questions
+
+- Secure S3 access, cross-account inventory and hybrid connectivity: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
+- VPC, security groups, Transit Gateway and private instance access: [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md)
+- Cost optimization and NAT: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
