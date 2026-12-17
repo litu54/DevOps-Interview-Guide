@@ -154,3 +154,30 @@ Initial curated classification from eight company interview files. Questions are
 - Deployment and Service manifests, ReplicaSets and Helm chart structure: [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md)
 - Pod communication: [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md)
 - CoreDNS, kube-proxy and ingress traffic flow: [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md)
+
+## Expansion batch 7
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you install and configure an Ingress controller? | Practical | [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md) |
+| How do you diagnose a failed Kubernetes manifest submission? | Practical | [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md) |
+| How do you troubleshoot a crashed application when you cannot exec into its pod? | Advanced | [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md) |
+| How do you schedule recurring workloads using Kubernetes CronJobs? | Intermediate | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
+| How do you diagnose intermittent health check failures in AKS? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you troubleshoot a canary deployment when half of requests return HTTP 502? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you investigate high pod CPU utilization when application logs show no errors? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you isolate HTTP 403 errors affecting external users but not internal users? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you investigate recurring ten-second latency spikes every fifteen minutes in AKS without recent code changes? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you automate rollback of failed Kubernetes deployments? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you plan disaster recovery for stateful container workloads? | Advanced | [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md); [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you perform zero-downtime database migrations in distributed applications? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+
+### Additional references for existing questions
+
+- Cluster backup and recovery: [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md)
+- Architecture and blue-green deployments: [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md)
+- Workload types, traffic routing and pod/node troubleshooting: [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md)
+- HPA and pod affinity: [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md)
+- CrashLoopBackOff: [Infosys/SRE.md](../Infosys/SRE.md)
+- Service types: [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
+- HPA and blue-green deployment: [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md)
