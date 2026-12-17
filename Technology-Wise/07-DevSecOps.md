@@ -280,3 +280,19 @@ Initial curated classification from eight company interview files. Questions are
 - Dockerfile hardening and Secrets Manager versus Parameter Store: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
 - Image scanning: [Volkswagen_Group_Digital/DevOps_Engineer.md](../Volkswagen_Group_Digital/DevOps_Engineer.md)
 - Azure Key Vault pipeline integration: [Wipro/DevOps_Engineer_1.md](../Wipro/DevOps_Engineer_1.md)
+
+## Expansion batch 18
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you enforce tenant isolation at the API layer in a multi-tenant application? | Advanced | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| How do you automate secure VM decommissioning and verify data sanitization? | Practical | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| What security policies should be implemented in a service mesh? | Advanced | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| How do you configure an EKS workload identity to access both S3 and Lambda with least privilege? | Practical | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Secrets encryption at rest: [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md)
+- Pipeline security policies: [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md)
+- ServiceAccount role association: [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
+- IAM roles: [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md)
