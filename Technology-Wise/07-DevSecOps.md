@@ -129,3 +129,19 @@ Initial curated classification from eight company interview files. Questions are
 
 - AWS security best practices: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
 - Secrets in infrastructure and pipelines: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
+
+## Expansion batch 9
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you store and retrieve secrets in HashiCorp Vault, and what authentication methods and injectors are available? | Intermediate | [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md) |
+| How do you prevent unauthorized provisioning or misuse of AWS ML services? | Advanced | [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md) |
+| How do you enforce Azure tag and location policies using Terraform at scale? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| How do you apply repository security policies programmatically using the Azure DevOps REST API? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| How do you issue and manage TLS certificates for multiple subdomains? | Practical | [Morgan_Stanley/Release_Engineer.md](../Morgan_Stanley/Release_Engineer.md) |
+| What is CORS and how do you securely enable cross-origin application requests? | Intermediate | [Morgan_Stanley/Release_Engineer.md](../Morgan_Stanley/Release_Engineer.md) |
+
+### Additional references for existing questions
+
+- Pipeline secrets and Vault: [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md)
+- Secure multi-stage Docker builds and hybrid pipeline security: [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md)
