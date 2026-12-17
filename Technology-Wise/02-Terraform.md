@@ -149,3 +149,19 @@ Initial curated classification from eight company interview files. Questions are
 - Remote state security and locking: [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md); [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
 - Drift, state recovery, workspaces, provisioners and CI/CD: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
 - Reusable modules and count versus for_each: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
+
+## Expansion batch 9
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you optimize a Terraform pipeline that takes more than 25 minutes? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| How do you reconcile existing Azure resources with Terraform using state removal, import and plan? | Practical | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| How do you generate Terraform configuration for existing Azure resources? | Practical | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| Compare Terraform and Ansible and explain how they complement each other. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| Compare terraform plan and refresh-only operations. | Basic | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| How do you provision multiple EC2 instances with different AMIs, types, tags and volumes using a map and for_each? | Practical | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| How do you provision infrastructure for ML model deployment using Terraform? | Advanced | [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Drift after manual deletion and import: [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md)
