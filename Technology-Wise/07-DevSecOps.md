@@ -267,3 +267,16 @@ Initial curated classification from eight company interview files. Questions are
 - SonarQube and pipeline security: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md); [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md)
 - Secure pipeline credentials: [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md)
 - DevSecOps image scanning: [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md)
+
+## Expansion batch 17
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you respond when credentials appear in CI/CD pipeline logs? | Advanced | [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md) |
+| How do you troubleshoot secret retrieval when a pod hosting Vault is unavailable? | Advanced | [Wipro/DevOps_Engineer_1.md](../Wipro/DevOps_Engineer_1.md) |
+
+### Additional references for existing questions
+
+- Dockerfile hardening and Secrets Manager versus Parameter Store: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
+- Image scanning: [Volkswagen_Group_Digital/DevOps_Engineer.md](../Volkswagen_Group_Digital/DevOps_Engineer.md)
+- Azure Key Vault pipeline integration: [Wipro/DevOps_Engineer_1.md](../Wipro/DevOps_Engineer_1.md)
