@@ -78,3 +78,9 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - Argo CD versus direct CI deployment: [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md)
+
+## Expansion batch 16
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you design GitOps for over 1000 clusters with drift detection, emergency hotfixes and controlled manual overrides? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
