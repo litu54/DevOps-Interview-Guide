@@ -176,3 +176,27 @@ Initial curated classification from eight company interview files. Questions are
 - AWS security best practices: [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md)
 - S3 bucket policies: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md)
 - IAM and pipeline credentials: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+
+## Expansion batch 12
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you assess the security of third-party GitHub Actions before using them? | Intermediate | [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md) |
+| How do you verify Docker image and artifact integrity? | Intermediate | [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md) |
+| What are the tradeoffs of running SonarQube on pull requests versus every push? | Intermediate | [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md) |
+| How do you respond to a request to remove a slow code quality gate? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How do you grant only one AKS workload access to an Azure storage account? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| How do you contain and investigate a compromised EC2 instance? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| How do you identify IAM access keys unused for more than 90 days? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| How do you audit and safely remediate overly permissive IAM inline policies? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| How do you enforce least privilege for CloudFormation and Terraform execution identities? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| Compare authentication and authorization. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How do you protect data on production EC2 instances? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| What are the different Kubernetes Secret types? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| How do you encrypt Kubernetes Secrets at rest? | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+
+### Additional references for existing questions
+
+- Pipeline credentials and static analysis: [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md); [Others/DevOps_Engineer_2.md](../Others/DevOps_Engineer_2.md)
+- TLS and infrastructure security: [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md)
+- IAM policies: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
