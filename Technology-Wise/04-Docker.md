@@ -9,7 +9,7 @@ Audited question groups: 45. Difficulty: Beginner, Intermediate, Advanced; Pract
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 1 | What is the difference between CMD and ENTRYPOINT? | Beginner | Category-level (see below); [Akamai/SRE.md](../Akamai/SRE.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
-| 2 | Write a three-stage Dockerfile. | Intermediate | Category-level (see below); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md) |
+| 2 | Write a three-stage Dockerfile. Include basic Dockerfile instructions and reasons for multistage builds. | Intermediate | Category-level (see below); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md); [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
 | 3 | How are Docker image layers created? | Intermediate | Category-level (see below); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 4 | What happens to intermediate images in a multi-stage build? | Advanced | Category-level (see below) |
 | 5 | What happens when multiple CMD or ENTRYPOINT instructions are defined? | Intermediate | Category-level (see below) |
@@ -121,4 +121,4 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 46 | What is the purpose of Docker? | Beginner | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 46 | What is the purpose of Docker? | Beginner | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
