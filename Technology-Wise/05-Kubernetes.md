@@ -350,3 +350,24 @@ Initial curated classification from eight company interview files. Questions are
 - Control plane failure and rollout recovery: [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md)
 - Resource requests and limits: [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md)
 - Helm and AKS networking: [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md)
+
+## Expansion batch 16
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you design a stateful Kubernetes platform to survive an availability zone failure without data loss? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you design multi-region Gateway API routing and avoid conflicting routing decisions? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you investigate intermittent node-induced pod termination despite passing health probes? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How does elevated etcd latency affect the API server, scheduler and controllers? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you isolate resource consumption, networking and upgrade cycles in a multi-tenant Kubernetes platform? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How can misconfigured HPA cause cascading failures and how do you prevent them? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you recover when a Kubernetes rollback itself fails? | Practical | [TCS/SRE_1.md](../TCS/SRE_1.md) |
+
+### Additional references for existing questions
+
+- Zero downtime and cluster performance: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md)
+- Taints, HPA and backups: [Syncortex/Release_Engineer.md](../Syncortex/Release_Engineer.md)
+- AKS troubleshooting: [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md)
+- Architecture and Helm: [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md)
+- Canary and blue-green: [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md)
+- PV/PVC, CrashLoopBackOff, Pending pods and revision rollback: [TCS/SRE_1.md](../TCS/SRE_1.md)
