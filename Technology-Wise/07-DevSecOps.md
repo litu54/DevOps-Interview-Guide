@@ -252,3 +252,18 @@ Initial curated classification from eight company interview files. Questions are
 - EBS encryption: [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md)
 - AKS endpoint protection and TLS storage: [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md)
 - Managed versus inline IAM policies: [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md)
+
+## Expansion batch 16
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you implement zero-trust Kubernetes networking without a service mesh? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| How do you enforce admission policies allowing only authorized container images? | Practical | [Syncortex/Release_Engineer.md](../Syncortex/Release_Engineer.md) |
+| What is JFrog Xray and how does it scan artifacts for vulnerabilities? | Intermediate | [TCS/DevOps_Engineer_1.md](../TCS/DevOps_Engineer_1.md) |
+| How do you restrict an IAM user to only permitted EC2 and RDS operations? | Practical | [TCS/SRE_1.md](../TCS/SRE_1.md) |
+
+### Additional references for existing questions
+
+- SonarQube and pipeline security: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md); [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md)
+- Secure pipeline credentials: [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md)
+- DevSecOps image scanning: [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md)
