@@ -60,3 +60,22 @@ Initial curated classification from eight company interview files. Questions are
 
 - SonarQube integration: [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md)
 - Pipeline security integrations: [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md)
+
+## Expansion batch 5
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you secure multiple microservices and their backend API communications? | Advanced | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| How do you rotate Azure Key Vault secrets and PFX certificates used by Application Gateway and AKS ingress? | Advanced | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| How do you protect a cloud web application against OWASP Top 10 risks? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| Do security groups, WAF and DDoS protection alone stop malicious bots? What additional controls are needed? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| Explain the TLS handshake. | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md); [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
+| How do you pass AWS Secrets Manager secrets securely to a CI/CD pipeline? | Practical | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| How do you integrate Azure Key Vault with Jenkins or Azure Pipelines? | Practical | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
+| How do you interpret and remediate SonarQube code smells and vulnerabilities? | Intermediate | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
+| What is a personal access token and how should it be secured? | Basic | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
+
+### Additional references for existing questions
+
+- WAF and cloud security: [F5/Associate_Consultant.md](../F5/Associate_Consultant.md)
+- SonarQube integration: [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md)
