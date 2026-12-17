@@ -144,3 +144,16 @@ Initial curated classification from eight company interview files. Questions are
 
 - Dockerfile construction: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md); [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
 - ADD versus COPY and CMD versus ENTRYPOINT: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+
+## Expansion batch 12
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What is a Docker base image and when can FROM scratch be used? | Intermediate | [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md) |
+| Explain Docker architecture, including client, daemon and container runtime. | Intermediate | [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md) |
+| How do you roll back a failed standalone Docker container deployment? | Intermediate | [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md) |
+
+### Additional references for existing questions
+
+- Image size optimization: [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md)
+- CMD versus ENTRYPOINT: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
