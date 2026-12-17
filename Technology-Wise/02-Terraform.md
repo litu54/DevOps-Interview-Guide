@@ -165,3 +165,19 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - Drift after manual deletion and import: [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md)
+
+## Expansion batch 10
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare Terraform list and string types. | Basic | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
+| Compare Terraform list and tuple types. | Intermediate | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
+| How does the external data source execute an external program and return data to Terraform? | Intermediate | [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md) |
+| How do you verify that a particular AMI exists in an AWS account using Terraform? | Practical | [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Modules and provisioning: [Nice/SRE_1.md](../Nice/SRE_1.md); [Nice/SRE_2.md](../Nice/SRE_2.md); [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md)
+- Refresh, environment separation and locking: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
+- Lifecycle, workspaces, provisioners and meta-arguments: [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
+- Corrupted state recovery: [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
