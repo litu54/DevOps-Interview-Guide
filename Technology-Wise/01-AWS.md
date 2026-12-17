@@ -166,3 +166,18 @@ Initial curated classification from eight company interview files. Questions are
 - EKS application architecture: [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
 - Cost optimization and zero-downtime deployments: [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md)
 - EC2-to-S3 file uploads: [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md)
+
+## Expansion batch 7
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What are the default inbound and outbound rules of a newly created AWS security group? | Basic | [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md) |
+| How do you patch EC2 instances in private subnets without exposing them publicly? | Practical | [Infosys/SRE.md](../Infosys/SRE.md) |
+| How do you allow VPC A to initiate connections to VPC B while preventing B from initiating connections to A? | Advanced | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
+| How do you optimize AWS Lambda cold starts? | Advanced | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
+| Compare active-active and active-passive architectures. | Intermediate | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
+
+### Additional references for existing questions
+
+- VPC connectivity: [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
+- ECS versus EKS, regions and Availability Zones, serverless architecture: [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md)
