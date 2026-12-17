@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 100. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Identity and permissions
 
@@ -32,7 +32,7 @@ Audited question groups: 100. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 19 | How do you securely manage Kubernetes secrets? How do you encrypt Kubernetes Secrets at rest? | Intermediate | Category-level (see below); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
-| 20 | How do you securely access AWS Secrets Manager from EKS? | Intermediate | Category-level (see below) |
+| 20 | How do you securely access AWS Secrets Manager from EKS? | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 21 | How do AKS workloads consume Azure Key Vault secrets and handle secret rotation? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 22 | How do TLS certificates authenticate and secure communication between a client and server? Explain the TLS handshake. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [F5/Associate_Consultant.md](../F5/Associate_Consultant.md); [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
 | 23 | How do you privately integrate a MySQL workload with Azure Key Vault without public traffic? | Advanced | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
@@ -123,6 +123,12 @@ Audited question groups: 100. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 98 | How do you implement zero-trust Kubernetes networking without a service mesh? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
 | 99 | How do you automate secure VM decommissioning and verify data sanitization? | Intermediate | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
 | 100 | What security policies should be implemented in a service mesh? | Advanced | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+
+## Source-content audit additions — Batch 1
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 101 | How do you map an AWS IAM user to Kubernetes role-based access in EKS? | Intermediate | [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 
 ## Initial category-level sources
 
