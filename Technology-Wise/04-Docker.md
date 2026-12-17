@@ -215,3 +215,17 @@ Initial curated classification from eight company interview files. Questions are
 - COPY versus ADD, layer caching and image size: [TCS/SRE_2.md](../TCS/SRE_2.md); [Wipro/DevOps_Engineer_1.md](../Wipro/DevOps_Engineer_1.md)
 - Networking and image versus container: [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md)
 - Port publishing: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
+
+## Expansion batch 18
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What does privileged mode in Docker do, and what risks does it introduce? | Intermediate | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| Which Docker commands list running and stopped containers? | Basic | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+| How do you remove Docker containers and images? | Basic | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Container exit troubleshooting: [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md)
+- Multi-stage builds and layer caching: [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
+- Networking and Dockerfile instructions: [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md); [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md)
