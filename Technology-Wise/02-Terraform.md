@@ -279,3 +279,15 @@ Initial curated classification from eight company interview files. Questions are
 - Apply failure guardrails: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md)
 - Multi-region provisioning and destruction protection: [Syncortex/Release_Engineer.md](../Syncortex/Release_Engineer.md)
 - Drift: [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md)
+
+## Expansion batch 17
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Why might Terraform apply attempt to recreate all existing resources and how do you recover safely? | Advanced | [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md) |
+| Write Terraform configuration to provision 50 EC2 instances with configurable region and instance type. | Practical | [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md) |
+
+### Additional references for existing questions
+
+- Drift, state and provisioners: [TCS/SRE_2.md](../TCS/SRE_2.md); [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md); [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md)
+- Import, state recovery and pipeline integration: [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md); [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md)
