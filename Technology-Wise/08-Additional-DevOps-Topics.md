@@ -155,7 +155,7 @@ All original interview files remain authoritative. This companion index includes
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md); [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md) |
+| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. Explain branch-specific deployment, PR checks and approvals. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md); [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
 | 68 | Explain CI/CD briefly. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
 | 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md); [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md); [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md) |
 
@@ -165,7 +165,7 @@ All original interview files remain authoritative. This companion index includes
 | --- | --- | --- |
 | 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md); [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md) |
 | 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md); [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
-| 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
+| 72 | Describe your cloud architecture and organizational deployment setup. Draw end-to-end project architecture and explain personal responsibilities and SLA measures. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
 | 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Others/DevOps_Engineer_14.md](../Others/DevOps_Engineer_14.md) |
 | 74 | Describe infrastructure changes, optimizations and challenges you handled. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 75 | Describe your experience across Dev, QA and Prod. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
@@ -299,7 +299,7 @@ Reviewed paths: Amadeus_Labs/SRE.md, Amazon/DevOps_Consultant_1.md, Amazon/DevOp
 | --- | --- | --- |
 | 131 | How would you design a two-tier application architecture? Compare two-tier and three-tier architectures. | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md) |
 | 132 | Describe your day-to-day DevOps tasks and Kubernetes and Terraform integration experience. | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md) |
-| 133 | Describe cost optimization you implemented in your project. How do you reduce infrastructure costs without compromising performance? | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Others/DevOps_Engineer_behavioral.md](../Others/DevOps_Engineer_behavioral.md); [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md) |
+| 133 | Describe cost optimization you implemented in your project. How do you reduce infrastructure costs without compromising performance? Quantify savings and discuss Reserved Instances and Savings Plans. | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Others/DevOps_Engineer_behavioral.md](../Others/DevOps_Engineer_behavioral.md); [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md); [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
 | 134 | Have you provisioned RDS yourself or only managed existing instances? | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 
 Reviewed paths: CGI/DevOps_Engineer.md, CMT/SRE.md, CTS/DevOps_Engineer_1.md, CTS/DevOps_Engineer_2.md, CTS/DevOps_Engineer_3.md, Capgemini/DevOps_Engineer_1.md, Capgemini/DevOps_Engineer_2.md, Capgemini/DevOps_Engineer_3.md. Ten existing entries received additional references. Related Ansible variants consolidated; ambiguous encrypted MySQL dump wording retained. Questions already represented in the original seven categories were not intentionally repeated. Final cross-category audit pending.
@@ -347,7 +347,7 @@ Reviewed paths: CGI/DevOps_Engineer.md, CMT/SRE.md, CTS/DevOps_Engineer_1.md, CT
 | 154 | How do you migrate a Git repository from GitHub to GitLab while preserving commit history? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 155 | What is git cherry-pick and how do you use it? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
 | 156 | How do you resolve merge conflicts and inspect source and target commit history? How can conflict resolution be automated safely? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
-| 157 | Which CI/CD tools have you used? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [Infosys/SRE.md](../Infosys/SRE.md); [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md); [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md); [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md) |
+| 157 | Which CI/CD tools have you used? | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [Infosys/SRE.md](../Infosys/SRE.md); [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md); [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md); [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
 | 158 | Describe your experience writing Groovy scripts from scratch. | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 
 ### Behavioral and other topics
@@ -381,7 +381,7 @@ Reviewed paths: Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, De
 | No. | Question | Sources |
 | --- | --- | --- |
 | 171 | How do you implement centralized logging across multiple clouds and environments? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
-| 172 | Describe a disaster recovery strategy including RTO, RPO, failover and traffic redirection, including Kubernetes DR. | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md) |
+| 172 | Describe a disaster recovery strategy including RTO, RPO, failover and traffic redirection, including Kubernetes DR. Discuss regional outages and practical difficulties of multiregion infrastructure. | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Infinite_Solutions/DevOps_Engineer.md](../Infinite_Solutions/DevOps_Engineer.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
 | 173 | Which metrics validate a 10% canary release before full rollout, and how do you automate rollback? Which KPIs must be checked before removing old canary pods? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
 | 174 | Which metrics do you monitor using Prometheus? | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 175 | How do you integrate Grafana with Prometheus? | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
@@ -501,7 +501,7 @@ Reviewed paths: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/De
 | 231 | How do you disable SSH root login on a server? Specify the configuration file and path. | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
 | 232 | Describe Python scripting use cases and tasks you implemented. | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [Infosys/SRE.md](../Infosys/SRE.md); [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md); [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
 | 233 | How do you extract HTTP 200 status entries from a log file? | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
-| 234 | Write a script to delete files older than ten days. Variant: find and delete files older than 30 days. | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+| 234 | Write a script to delete files older than ten days. Variant: find and delete files older than 30 days. | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
 | 235 | Compare hard and symbolic links in Linux; give the command to create a symbolic link. | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md); [Morgan_Stanley/Release_Engineer.md](../Morgan_Stanley/Release_Engineer.md); [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
 | 236 | What is iptables in Linux? | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
 | 237 | Explain how Linux servers connect to each other. | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
@@ -511,7 +511,7 @@ Reviewed paths: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/De
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 239 | How do you diagnose application slowness reported by users? Variant: e-commerce application slowness. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Infosys/SRE.md](../Infosys/SRE.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md) |
+| 239 | How do you diagnose application slowness reported by users? Variant: e-commerce application slowness. Variant: latency increases from 5 ms to five minutes; perform urgent RCA. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Infosys/SRE.md](../Infosys/SRE.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
 | 240 | How do you troubleshoot a service with a memory leak? | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 241 | Explain Prometheus, Grafana and Loki and their respective roles. | [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
 | 242 | What is Kibana and how do you set it up? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
@@ -520,7 +520,7 @@ Reviewed paths: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/De
 | 245 | How do you configure and receive monitoring alerts? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md); [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md) |
 | 246 | What are Elasticsearch indices in Kibana? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
 | 247 | How do you respond to disk and CPU alerts? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
-| 248 | How do you monitor and troubleshoot pod or node failures using cluster and external monitoring tools? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
+| 248 | How do you monitor and troubleshoot pod or node failures using cluster and external monitoring tools? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
 
 ### Architecture and cloud
 
@@ -531,7 +531,7 @@ Reviewed paths: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/De
 | 251 | Design a CI/CD pipeline for a Node.js application and justify your tool selection. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 252 | How would you choose between AWS and Azure? | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 253 | Compare Terraform, CloudFormation and Azure ARM templates and justify your preference. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
-| 254 | How do you reduce excessive cloud billing for an existing application? | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md); [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
+| 254 | How do you reduce excessive cloud billing for an existing application? Variant: AWS bill suddenly triples. | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md); [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md); [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
 | 255 | How do you connect on-premises systems to AWS to share files? | [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
 | 256 | Explain platform as a service (PaaS); source does not specify further questions. | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
 
@@ -557,7 +557,7 @@ Reviewed paths: IBM/Cloud_Engineer.md, IBM/DevOps_Engineer_1.md, IBM/DevOps_Engi
 | 263 | How do you investigate periodic ten-second latency spikes every fifteen minutes in AKS without code changes? | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 264 | How do you monitor end-to-end SLA for a payments pipeline? | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 265 | Which agents and components are typically installed with Prometheus and what does each do? | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
-| 266 | Explain EFK/ELK components, log filtering and Elasticsearch indexing. Describe ELK setup and collection agents. | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+| 266 | Explain EFK/ELK components, log filtering and Elasticsearch indexing. Describe ELK setup and collection agents. | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
 | 267 | What lessons can you learn from recent AWS and Azure outages? | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
 | 268 | How do you protect data and recover backups if an entire region and multiple cloud providers experience outages? | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
 | 269 | How do you design disaster recovery for stateful containerized applications? | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
@@ -715,7 +715,7 @@ Reviewed paths: LTIMindtree/DevOps_Engineer_2.md, LTIMindtree/DevOps_Engineer_3.
 | 353 | Compare Terraform and Ansible and explain how they work together. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 354 | Compare Jenkins and GitHub Actions. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 355 | Explain pre-build, build and post-build stages and when to publish artifacts to Nexus or Artifactory. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
-| 356 | Describe specific pipeline optimizations that improved CI/CD efficiency by 60 percent (interviewer scenario). | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+| 356 | Describe specific pipeline optimizations that improved CI/CD efficiency by 60 percent (interviewer scenario). Variant: shorten a 45-minute pipeline. | [Nice/SRE_2.md](../Nice/SRE_2.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
 | 357 | How do you integrate automated testing into pipelines to ensure code quality? | [Nice/SRE_2.md](../Nice/SRE_2.md) |
 
 ### Linux, networking and scripting
@@ -768,7 +768,7 @@ Reviewed paths: NPCI/DevOps_Engineer.md, NUOS_INFO_Systems/DevOps_Engineer.md, N
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 375 | Design a three-tier microservices architecture, selecting tools, database, orchestration (Docker Swarm or Kubernetes), load balancing, reverse proxy, DNS, TLS, CI/CD, image updates and alerting. Explain security considerations for a highly available three-tier application. | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md); [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| 375 | Design a three-tier microservices architecture, selecting tools, database, orchestration (Docker Swarm or Kubernetes), load balancing, reverse proxy, DNS, TLS, CI/CD, image updates and alerting. Explain security considerations for a highly available three-tier application. Compare managed databases versus StatefulSets and static frontend hosting versus pods; justify IP sizing and security. | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md); [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
 | 376 | When would you choose on-premises Kubernetes instead of EKS, and vice versa? | [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md) |
 | 377 | How do you renew an expired TLS certificate on Azure Application Gateway? | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
 | 378 | Is Azure Application Gateway a Layer 4 or Layer 7 service? | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
@@ -799,7 +799,7 @@ Reviewed paths: Nitor_Infotech/DevOps_Engineer.md, OPT_IT/DevOps_Engineer.md, On
 | No. | Question | Sources |
 | --- | --- | --- |
 | 386 | Compare Python lists and tuples. | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
-| 387 | Write Python code to reverse a string and slice it from index 0 to 4. | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
+| 387 | Write Python code to reverse a string and slice it from index 0 to 4. Variants: reverse using a for loop; reverse without loops, slicing or built-in functions. | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md); [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md); [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
 | 388 | Create a custom Python module that prints Hello, World. | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
 | 389 | Explain inheritance in Python. | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
 | 390 | Reverse the words from a given list using Python. | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
@@ -853,7 +853,7 @@ Reviewed paths: Nitor_Infotech/DevOps_Engineer.md, OPT_IT/DevOps_Engineer.md, On
 | No. | Question | Sources |
 | --- | --- | --- |
 | 420 | Compare Azure managed identity and service principal. | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
-| 421 | How do you configure Azure VM CPU and memory alerts, action groups and monitoring automation? Include basic KQL troubleshooting in Log Analytics. | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| 421 | How do you configure Azure VM CPU and memory alerts, action groups and monitoring automation? Include basic KQL troubleshooting in Log Analytics. Variant: CPU or memory exceeds 75%. | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md); [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
 | 422 | How do you troubleshoot excessive Prometheus memory growth? | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
 | 423 | How do you configure a Grafana dashboard? | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md); [Others/DevOps_Engineer_2.md](../Others/DevOps_Engineer_2.md) |
 | 424 | How do you troubleshoot server performance problems? | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md) |
@@ -986,14 +986,14 @@ Reviewed paths: Others/DevOps_Engineer_16.md, Others/DevOps_Engineer_2.md, Other
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 491 | How do you implement rollback capability in a CI/CD pipeline? | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
+| 491 | How do you implement rollback capability in a CI/CD pipeline? Explain automatic rollback triggers and CI/CD versus Kubernetes responsibility. | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md); [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md); [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
 | 492 | Do you use separate pipelines for three environments or one shared pipeline? Write a Groovy build, test and deploy pipeline. | [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md) |
 | 493 | How do you automate provisioning the deployment platform to eliminate manual intervention after CI builds a package? | [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md) |
 | 494 | Which GitHub validations do you perform before and after a commit? | [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md) |
 | 495 | How does caching work in GitHub Actions? | [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md) |
 | 496 | What is a stale Git branch? | [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md) |
 | 497 | What is GitHub Actions and how does it work? | [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md) |
-| 498 | What are the steps to create an Azure DevOps pipeline? | [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md) |
+| 498 | What are the steps to create an Azure DevOps pipeline? | [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md); [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
 | 499 | Write a GitHub Actions workflow to build and test a Java Maven application, create a JAR artifact and upload it; where is the workflow stored? | [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md) |
 
 ### Azure and application architecture
@@ -1077,6 +1077,71 @@ Reviewed paths: Others/DevOps_Engineer_9.md, Others/DevOps_Engineer_behavioral.m
 | 540 | How do you stream logs from a specific path inside a Docker container to S3? | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
 
 Reviewed paths: Plansource_ValueLabs/DevOps_Engineer.md, Publicis_Global_Delivery/DevOps_Engineer.md, Qburst/DevOps_Engineer.md, Qentelli_Solutions/DevOps_Engineer.md, Rapidsoft/DevOps_Engineer.md, RelevantZ/DevOps_Engineer.md, SAP/DevOps_Engineer.md, Sapient/DevOps_Engineer.md. 12 existing rows received additional references or variants. PDP and iteration limit retained as ambiguous source prompts. Core seven-category questions generally left in existing categories without fresh question-by-question verification; comprehensive deduplication and coverage audit pending.
+
+## Additional extraction batch 16
+
+### Python and shell coding
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 541 | Check whether a string is a palindrome using a for loop. | [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md) |
+| 542 | Count occurrences of Hello in the string Hello World Hello. | [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md) |
+| 543 | Parse timestamped logs and alert when an identical error occurs more than three times; source timeout example is inconsistent with threshold. | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| 544 | Find the length of the longest substring without repeated characters in Python (abcabcbb -> 3, bbbbb -> 1, pwwkew -> 3). | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| 545 | Find and replace a name in a file using Bash or Python. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 546 | Extract the full line containing the first occurrence of a pattern in a file. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 547 | Find files recursively modified more than five hours ago but still within today. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 548 | Validate an integer of at least two digits; classify divisibility by 3, 5 or both; otherwise test primality and list nontrivial divisors. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 549 | Validate a single uppercase alphabet input; for matching letter-number records in a file calculate min, max and sum, then delete matching lines. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 550 | Extract unique IP addresses and their count from a continuously updated application log. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 551 | Explain Linux commands finger, comm, netstat, jq, yq, at, atq, shuf, lsblk, less, last, nc, mtr, iftop, lsof, blkid, mkfs and nice. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 552 | Compare single ampersand and double ampersand in shell scripting. | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| 553 | What is search in Python? Clarify whether re.search is intended. | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| 554 | Compare shallow copy and deep copy in Python. | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+
+### Monitoring, SRE and databases
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 555 | How do you detect data loss when switching back between databases after failover? | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| 556 | How do you proactively detect issues after a new web deployment before users notice? | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| 557 | Write a PromQL expression to alert when any node CPU usage exceeds 80%. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 558 | Configure an alert when CPU usage exceeds 90% for five minutes and running pod count is below five; specify metric scope. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 559 | Write a YAML snippet showing how Kibana connects to Elasticsearch. | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 560 | How do you respond to a production outage during peak hours? | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| 561 | How do you decide between rollback and a hotfix during a production issue? | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| 562 | How do you investigate user complaints when monitoring metrics show healthy systems? | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| 563 | How do you design alerts to avoid false positives, noise and alert fatigue? | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| 564 | How do you diagnose RDS slowness and relieve memory pressure without resizing or downtime? | [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
+
+### Azure and CI/CD
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 565 | Compare Azure Application Gateway and Front Door. | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| 566 | How do you protect AKS endpoints and which AKS networking model do you use? | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| 567 | How do you block a particular domain in Azure Application Gateway? | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| 568 | Where do you store Application Gateway TLS certificates? | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| 569 | Estimate the effort to write IaC and deploy an Azure App Service. | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| 570 | How do you scale an Azure SQL database when CPU exceeds 75%? | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| 571 | How do you deploy to AKS using Helm charts? | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| 572 | Explain GitLab CI rules and your GitLab experience. | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| 573 | How do you automate iOS builds in a CI/CD pipeline? | [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
+| 574 | What checks occur after deployment to each environment before promotion to the next? | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+
+### Ansible, networking and architecture
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 575 | How do you pass registered task outputs between Ansible blocks and subsequent tasks? | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 576 | What is a custom DNS resolver and how do you configure it? | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| 577 | How do you integrate a global load balancer with Kubernetes? | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| 578 | How do frontend API requests reach the correct backend and database using host/path routing rather than only Kubernetes Services? | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 579 | How do real-time multiplayer games or streaming applications handle heavy concurrent sessions with low latency? | [Sigmoid/DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md) |
+| 580 | How do you calculate CIDR membership? Test 10.11.7.44 in 10.11.0.0/16 and 10.11.44.76 in 10.1.0.0/16; explain /32. | [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
+| 581 | How does traffic flow between two applications behind public ALBs in the same VPC, and how does cost compare with internal ALBs? | [SquareOps/DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md) |
+
+Reviewed paths: Sigmoid/DevOps_Engineer_1.md, Sigmoid/DevOps_Engineer_2.md, Sigmoid/DevOps_Engineer_3.md, Sigmoid/DevOps_Engineer_4.md, Sonata_Software/DevOps_Engineer_1.md, Sonata_Software/DevOps_Engineer_2.md, Sony/DevOps_Engineer.md, SquareOps/DevOps_Engineer.md. 16 existing rows received additional references or variants. Original log example has inconsistent timeout counts; retained with caveat. Core seven-category questions generally left in existing categories without fresh question-by-question verification; comprehensive deduplication and coverage audit pending.
 
 ## Complete original interview source index
 
