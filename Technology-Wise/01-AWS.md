@@ -199,3 +199,15 @@ Initial curated classification from eight company interview files. Questions are
 
 - Private subnet migration and disaster recovery: [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md)
 - Cost optimization, EC2 pricing, NAT, Lambda and connectivity: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
+
+## Expansion batch 9
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare DNS A and CNAME records. | Intermediate | [Morgan_Stanley/Release_Engineer.md](../Morgan_Stanley/Release_Engineer.md) |
+| How do you control AWS costs for ML training and inference workloads? | Advanced | [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md) |
+| How do you install a package on an EC2 instance when SSH is unavailable? | Practical | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- AWS cost optimization: [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md)
