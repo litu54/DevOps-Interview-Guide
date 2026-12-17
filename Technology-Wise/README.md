@@ -109,9 +109,24 @@ Additional extraction batch 18: 144/151 files reviewed in this pass; 25 entries 
 
 Additional extraction batch 19: 151/151 files reviewed in this pass; 18 entries added, 656 total additional entries. 9 existing rows received source references or variants. Reviewed: Wipro/DevOps_Engineer_2.md, Wipro/DevOps_Engineer_3.md, Wipro/DevOps_Engineer_4.md, Wipro/DevOps_Engineer_5.md, ZS_Associates/DevOps_Engineer.md, Zensar/DevOps_Engineer.md, ZopSmart/DevOps_Engineer.md.
 
-## Current totals — second pass complete
 
-- Additional study entries: 656
-- Original seven categories: 654 study entries including eight supplementary prompts.
-- Combined study entries: 1310 (not a verified unique-question count).
-- File review coverage: 151/151 matched against main tree; exhaustive question-level coverage, source attribution and semantic deduplication audit remain pending.
+## Current totals — structural audit
+
+| Category | Numbered study entries |
+| --- | ---: |
+| 01-AWS | 159 |
+| 02-Terraform | 95 |
+| 03-Jenkins | 60 |
+| 04-Docker | 45 |
+| 05-Kubernetes | 176 |
+| 06-GitOps-ArgoCD | 11 |
+| 07-DevSecOps | 100 |
+| 08-Additional-DevOps-Topics | 643 |
+| Supplementary GitOps prompts | 8 |
+| Total | 1297 |
+
+- 11 normalized wording duplicates and two selected semantic overlaps consolidated; references retained.
+- Additional topics regrouped by subject; difficulty labels heuristic.
+- Historical review log matches 151/151 original paths. 2133 relative source-link occurrences checked; 0 invalid.
+- 82 numbered rows lack individual source links. Existing candidate references and frequency counts are not independently verified against source question text.
+- This structural audit does not constitute a fresh review of all 151 source contents. Missing-question detection, exhaustive semantic deduplication, and individual source attribution verification remain pending. Historical counts below or above are snapshots, not current totals.
