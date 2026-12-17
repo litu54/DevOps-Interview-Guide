@@ -30,3 +30,11 @@ Initial curated classification from eight company interview files. Questions are
 - [SquareOps — DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md)
 - [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
 - [Virtusa — Tech_Lead.md](../Virtusa/Tech_Lead.md)
+
+## Expansion batch 1
+
+| Question | Difficulty | Source |
+| --- | --- | --- |
+| How do you migrate an application from a public EC2 instance to private subnets with HTTPS and high availability? | Advanced | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| Compare public and private hosted zones. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
+| How do you configure a highly available VPC? | Intermediate | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
