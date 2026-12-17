@@ -9,7 +9,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 1 | Does S3 require a VPC? | Beginner | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
-| 2 | Can a NAT Gateway be created in a private subnet? | Intermediate | Category-level (see below) |
+| 2 | Can a NAT Gateway be created in a private subnet? | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 3 | How do users access applications deployed in private subnets? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 4 | How does traffic flow from Route 53 to backend pods? | Advanced | Category-level (see below) |
 | 5 | How do you migrate an application from a public EC2 instance to private subnets with HTTPS and high availability? How do you migrate an EC2 application from public to private subnets without downtime and with a rollback plan? | Advanced | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
@@ -33,7 +33,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 23 | Can a VPC have multiple CIDR blocks? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 24 | How do you configure API Gateway? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 25 | How can overlapping VPC CIDRs communicate without Transit Gateway? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
-| 26 | How do you securely access an RDS database in a private subnet? | Intermediate | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 26 | How do you securely access an RDS database in a private subnet? Exclude NAT gateways, NAT instances and bastion hosts in this scenario. | Intermediate | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 27 | How do you configure DNS failover when an endpoint becomes unreachable? | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
 | 28 | When would you attach an additional network interface to an EC2 instance? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
 | 29 | How do you securely access S3 from EC2 using an instance role and a VPC endpoint? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
@@ -69,7 +69,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 54 | How do you select an RDS instance size and storage configuration based on workload requirements? | Intermediate | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md) |
 | 55 | How do you grant a developer read-only access to an RDS database? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
 | 56 | How do you respond to RDS storage utilization reaching 95% and prevent recurrence? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
-| 57 | How do you migrate an RDS database with minimal downtime? | Advanced | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
+| 57 | How do you migrate an RDS database with minimal downtime? Explain ongoing data synchronization during migration. | Advanced | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 58 | How do you migrate an on-premises PostgreSQL database to the cloud? | Advanced | [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md) |
 | 59 | How do you verify data loss during database failback? | Advanced | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
 | 60 | How do you promote a cross-region RDS read replica during regional failure while controlling standby costs? | Advanced | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
@@ -81,8 +81,8 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 64 | How do you transfer EC2 logs to S3? | Intermediate | Category-level (see below) |
-| 65 | Why might an IAM administrator be denied S3 access? | Advanced | Category-level (see below) |
+| 64 | How do you transfer EC2 logs to S3? | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
+| 65 | Why might an IAM administrator be denied S3 access? | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 66 | Explain S3 lifecycle policies and versioning. | Intermediate | Category-level (see below) |
 | 67 | What is the difference between EBS and EFS? | Intermediate | Category-level (see below) |
 | 68 | Explain S3 cross-region replication (CRR). | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
@@ -107,7 +107,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 82 | How do you configure Auto Scaling based on memory and disk utilization? | Advanced | Category-level (see below) |
 | 83 | Explain ECS, EKS and Fargate. | Intermediate | Category-level (see below) |
 | 84 | What event sources can trigger AWS Lambda? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
-| 85 | How do you partition EC2 storage for an application and its observability stack? | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+| 85 | How do you partition EC2 storage for an application and its observability stack? Explain partitioning steps and AWS tools. | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | 86 | Compare Lambda and Step Functions and explain how they work together. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 87 | Explain Auto Scaling policy types and target tracking. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 88 | How do you migrate an EC2 instance between AWS regions? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
@@ -147,11 +147,11 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 120 | Explain a highly available three-tier architecture in AWS. | Advanced | Category-level (see below) |
+| 120 | Explain a highly available three-tier architecture in AWS. Include security protocols for each tier. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 121 | Design a two-tier application architecture in AWS. | Advanced | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 122 | Explain AWS Availability Zones and their physical isolation. | Beginner | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
 | 123 | How do you monitor load balancer target health? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
-| 124 | How do you configure CloudFront? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| 124 | How do you configure CloudFront? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 125 | How do you design disaster recovery with RTO, RPO, failover and traffic redirection? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 126 | Compare active-active and active-passive architectures. | Intermediate | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
 | 127 | Explain AWS Elastic Disaster Recovery architecture, failover and failback. | Advanced | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
@@ -166,13 +166,13 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 133 | How do you securely access multiple AWS accounts without access keys? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
-| 134 | What is the difference between NACL and Security Group? | Beginner | Category-level (see below) |
+| 134 | What is the difference between NACL and Security Group? | Beginner | Category-level (see below); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 135 | How do you implement AWS cost optimization? | Intermediate | Category-level (see below) |
 | 136 | Compare ALB and NLB and explain when to choose each. Discuss ACM certificates, routing and security groups. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
-| 137 | How do ALB sticky sessions work? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 137 | How do ALB sticky sessions work? Troubleshoot load-balancer sticky-session failures. | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 138 | How do you troubleshoot SQS processing slowness? | Advanced | [CMT/SRE.md](../CMT/SRE.md) |
 | 139 | What is connection draining or target deregistration delay? | Intermediate | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
-| 140 | How do you configure cross-account AWS resource access and network connectivity? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 140 | How do you configure cross-account AWS resource access and network connectivity? Scenario: connect 200 EC2 instances across ten accounts. | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 141 | Compare AWS Config and CloudTrail. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
 | 142 | How do you route different URL paths to different application targets? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 143 | Compare Spot and Reserved Instances. | Beginner | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
@@ -189,7 +189,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 154 | What is Amazon Athena and when would you use it? | Beginner | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
 | 155 | How do you build a CI/CD pipeline using CodeBuild, CodeDeploy and CodePipeline? | Intermediate | [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md) |
 | 156 | How do you investigate an unexpected spike in AWS billing? | Intermediate | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
-| 157 | What is AWS AppConfig and how is it used? | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| 157 | What is AWS AppConfig and how is it used? Discuss configuration storage for a migrated monolith. | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 158 | Compare CloudWatch and CloudFormation. | Beginner | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
 | 159 | How does HTTP-to-HTTPS redirection work, and where must a valid TLS certificate be configured? | Intermediate | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
 
@@ -198,6 +198,16 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 160 | What are the ways to sign in to an AWS account? | Beginner | [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
+
+## Source-content audit additions — Batch 2
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 161 | Can an S3 bucket be accessed from another AWS region? The source region us-south-1 is not a standard AWS region identifier. | Intermediate | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
+| 162 | Automate EC2 log delivery to S3 and send a CloudWatch CPU alarm notification. | Advanced | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
+| 163 | Which AWS filesystem would you choose when migrating a monolith that uses local filesystem storage? | Intermediate | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 164 | Design availability, scalability and security for a trading application onboarded to AWS. | Advanced | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 165 | Explain all AWS Elastic Load Balancing types and their use cases. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 
 ## Initial category-level sources
 
