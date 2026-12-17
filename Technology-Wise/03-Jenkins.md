@@ -93,3 +93,18 @@ Initial curated classification from eight company interview files. Questions are
 
 - Pipeline stages and branch-based deployments: [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md)
 - Build optimization, agents, triggers and parallel stages: [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md)
+
+## Expansion batch 7
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you diagnose memory issues in a Jenkins pipeline? | Advanced | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
+| What are the advantages and drawbacks of using Kubernetes pods as Jenkins agents? | Intermediate | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
+| How do you troubleshoot intermittent Jenkins artifact upload failures? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you handle a production pipeline blocked by missing approvals when approvers are unavailable? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+
+### Additional references for existing questions
+
+- End-to-end pipeline: [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/SRE.md](../Infosys/SRE.md)
+- Multibranch and pipeline types: [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
+- Pipeline performance optimization: [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md)
