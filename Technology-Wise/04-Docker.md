@@ -92,3 +92,18 @@ Initial curated classification from eight company interview files. Questions are
 
 - Dockerfile and CMD versus ENTRYPOINT: [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md)
 - Image size reduction: [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
+
+## Expansion batch 8
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare Docker volumes and explain safe use of docker prune. | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| Can Docker run inside a container? Compare Docker-in-Docker and socket mounting. | Intermediate | [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md) |
+| How do you containerize a legacy monolithic application? | Practical | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
+| How does Docker Compose depends_on work and how do you account for service readiness? | Intermediate | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- CMD versus ENTRYPOINT: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
+- Dockerfile: [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
+- Compose and virtualization comparison: [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
