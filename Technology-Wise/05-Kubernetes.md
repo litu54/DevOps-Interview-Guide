@@ -49,7 +49,7 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. Explicitly compare ReplicaSet and DaemonSet. Explicitly compare DaemonSet and StatefulSet. | Beginner | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. Explicitly compare ReplicaSet and DaemonSet. Explicitly compare DaemonSet and StatefulSet. Explicitly compare Deployment and StatefulSet. | Beginner | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 38 | How do multiple pods share persistent storage across nodes? | Advanced | Category-level (see below) |
 | 39 | Compare PersistentVolumes and PersistentVolumeClaims. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 40 | Compare stateful and stateless workloads and explain how stateless applications manage data. | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
@@ -85,8 +85,8 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 | --- | --- | --- | --- |
 | 66 | What are node affinity and pod affinity? Include node anti-affinity. | Intermediate | Category-level (see below); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 67 | Explain taints and tolerations. Explain why workers are tainted and how to prevent scheduling on a selected node. | Intermediate | Category-level (see below); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
-| 68 | Explain HPA and Cluster Autoscaler. Explain how to configure Cluster Autoscaler. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
-| 69 | Explain Custom Resources and CRDs. | Advanced | Category-level (see below) |
+| 68 | Explain HPA and Cluster Autoscaler. Explain how to configure Cluster Autoscaler. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 69 | Explain Custom Resources and CRDs. | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 70 | How do you limit resource usage at namespace level? Include storage quotas for five application teams. | Intermediate | Category-level (see below); [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 71 | How do you troubleshoot an HPA that suddenly stops scaling? | Intermediate | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
 | 72 | How do you identify and safely remove orphaned Kubernetes resources? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
@@ -114,14 +114,14 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 91 | What is a PodDisruptionBudget? | Intermediate | Category-level (see below) |
-| 92 | Explain Helm chart folder structure. Describe chart contents and integration in your project. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 92 | Explain Helm chart folder structure. Describe chart contents and integration in your project. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 93 | How do you securely inject secrets into Helm charts? | Advanced | Category-level (see below) |
 | 94 | How does `kubectl rollout undo` work internally? How do you roll back a Deployment to a specific revision using kubectl? | Advanced | Category-level (see below); [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md) |
 | 95 | Can a pod run with runAsNonRoot set to true and runAsUser set to 0? | Advanced | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
 | 96 | How do you troubleshoot a database connection failure from a pod? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 97 | How do you troubleshoot a pod stuck in Pending state? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 98 | How do you troubleshoot mismatched pod labels and selectors? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
-| 99 | What Helm commands do you use to install or upgrade an application? | Intermediate | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 99 | What Helm commands do you use to install or upgrade an application? | Intermediate | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 100 | What is the purpose of Helm template, install and _helpers.tpl? How do you render Helm manifests and inspect the generated output? | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
 | 101 | Compare a pod and a container. | Beginner | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 102 | Can a single running container belong to two pods? | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
@@ -163,11 +163,11 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 136 | Explain Kubernetes control plane components. Explain worker components as well as control plane components and their uses. Explain controller manager responsibilities. | Beginner | Category-level (see below); [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
-| 137 | How do you troubleshoot CrashLoopBackOff? | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
-| 138 | How do you troubleshoot ImagePullBackOff? | Intermediate | Category-level (see below) |
-| 139 | How do you upgrade an EKS cluster without downtime? Include updating worker nodes. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
-| 140 | How do you configure RBAC in EKS? | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
+| 136 | Explain Kubernetes control plane components. Explain worker components as well as control plane components and their uses. Explain controller manager responsibilities. Discuss creating clusters with Terraform. | Beginner | Category-level (see below); [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 137 | How do you troubleshoot CrashLoopBackOff? | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 138 | How do you troubleshoot ImagePullBackOff? | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 139 | How do you upgrade an EKS cluster without downtime? Include updating worker nodes. Include on-premises cluster upgrades and post-upgrade validation. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| 140 | How do you configure RBAC in EKS? | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 141 | Explain rolling updates, maxSurge and maxUnavailable. Explain how rolling updates reduce deployment downtime. | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 142 | What are Kubernetes operators? | Advanced | Category-level (see below) |
 | 143 | How do you respond to control plane or worker node failure? | Advanced | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
@@ -326,3 +326,9 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 - Can workloads run on a Kubernetes control plane node, and what controls scheduling? Why are application pods normally not scheduled on control-plane nodes? — 2 company folders
 - How does Karpenter provision and consolidate worker nodes based on workload requirements? How do you provision Karpenter and configure node pools and resource constraints? — 2 company folders
 - What is the purpose of Helm template, install and _helpers.tpl? How do you render Helm manifests and inspect the generated output? — 2 company folders
+
+## Source-content audit additions — Batch 4
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 184 | Which command accesses a running pod, and how do you define or create a Kubernetes object? | Intermediate | [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
