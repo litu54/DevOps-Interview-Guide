@@ -28,7 +28,7 @@ All original interview files remain authoritative. This companion index includes
 | 4 | How do you share custom plugins across roles? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
 | 5 | How do you use conditionals to make roles cloud-agnostic? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
 | 6 | How do you deploy an application to 100 servers using Ansible? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
-| 7 | Explain Ansible, its architecture and playbooks. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md) |
+| 7 | Explain Ansible, its architecture and playbooks. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md); [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
 | 8 | Write an Ansible playbook to install Docker on nodes. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
 
 ### Linux, scripting and Python
@@ -71,7 +71,7 @@ All original interview files remain authoritative. This companion index includes
 | No. | Question | Source |
 | --- | --- | --- |
 | 24 | What types of alerts are available in Dynatrace? | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
-| 25 | How do you install and use Dynatrace OneAgent? | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+| 25 | How do you install and use Dynatrace OneAgent? | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md); [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md) |
 
 ### Maven
 
@@ -107,7 +107,7 @@ All original interview files remain authoritative. This companion index includes
 | 36 | Compare monitoring and observability. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Commonwealth_Bank/SRE_principal.md](../Commonwealth_Bank/SRE_principal.md); [Infosys/SRE.md](../Infosys/SRE.md); [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
 | 37 | How do you identify the root cause of a cloud application outage? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 38 | Describe your alerting, logging and incident resolution experience. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
-| 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [Infosys/SRE.md](../Infosys/SRE.md) |
+| 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [Infosys/SRE.md](../Infosys/SRE.md); [Nice/SRE_1.md](../Nice/SRE_1.md) |
 | 40 | How do you configure dashboards and alerts using the four golden signals? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 41 | What is an error budget and how do you use SLO-based learning and alerting? | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Infosys/SRE.md](../Infosys/SRE.md) |
 | 42 | What is an ideal error-budget burn rate? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
@@ -147,26 +147,26 @@ All original interview files remain authoritative. This companion index includes
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 64 | Describe your Ansible experience and use cases. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| 64 | Describe your Ansible experience and use cases. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md); [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
 | 65 | Which tool automates configuration management and deployment across VMs and containers? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md); [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
-| 66 | Which Ansible module ensures a package such as nginx is installed on a new server? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+| 66 | Which Ansible module ensures a package such as nginx is installed on a new server? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md); [Nice/SRE_1.md](../Nice/SRE_1.md); [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
 
 ### Git and general CI/CD
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
+| 67 | Explain your branching strategy, why it was chosen, how it supports environments, releases and hotfixes, and how you prevent merges from breaking a release branch. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md); [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md) |
 | 68 | Explain CI/CD briefly. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
-| 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md) |
+| 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 
 ### Behavioral and architecture
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md); [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md) |
+| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md); [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md) |
 | 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
 | 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
-| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md) |
+| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [Elixr_Labs/DevOps_Engineer.md](../Elixr_Labs/DevOps_Engineer.md); [Nice/SRE_2.md](../Nice/SRE_2.md) |
 | 74 | Describe infrastructure changes, optimizations and challenges you handled. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 75 | Describe your experience across Dev, QA and Prod. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
@@ -183,7 +183,7 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 | No. | Question | Sources |
 | --- | --- | --- |
 | 80 | What is a leap second in Linux and how can it affect systems? | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
-| 81 | Compare a directory and a mount point. | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 81 | Compare a directory and a mount point. | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
 | 82 | How do you list and inspect Linux processes? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 83 | Explain the Linux boot sequence and what restarts during a reboot. | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 84 | How do you check system load in Linux? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
@@ -368,10 +368,10 @@ Reviewed paths: Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, De
 | No. | Question | Sources |
 | --- | --- | --- |
 | 163 | How do you design a scalable, highly available CI/CD system for microservices across multiple teams? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
-| 164 | What are best practices for pipeline as code in large distributed teams? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 164 | What are best practices for pipeline as code in large distributed teams? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
 | 165 | How do you dynamically provision ephemeral dev/test environments through pipelines? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 166 | How do you build and deploy only affected services in a monorepo? | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
-| 167 | Compare Git merge and rebase; explain when to use rebase, with main and feature branch examples. | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md) |
+| 167 | Compare Git merge and rebase; explain when to use rebase, with main and feature branch examples. | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md); [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md); [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md); [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
 | 168 | What is Git squash? | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md) |
 | 169 | Which source code management tools have you used? | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 170 | What is an application pipeline? | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
@@ -476,9 +476,9 @@ Reviewed paths: EPAM/DevOps_Engineer_3.md, EXL_Service/DevOps_Engineer.md, EY/De
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 223 | How do you integrate Azure Key Vault with Jenkins or Azure Pipelines? | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
+| 223 | How do you integrate Azure Key Vault with Jenkins or Azure Pipelines, including access policies? | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md); [Nice/SRE_2.md](../Nice/SRE_2.md) |
 | 224 | What is Azure Storage Explorer? | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
-| 225 | What is a variable group in Azure DevOps? | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
+| 225 | Explain Azure DevOps variable groups, environment variables and secrets. | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 226 | Compare Terraform and Terragrunt. | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 
 Reviewed paths: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/DevOps_Engineer.md, HCL/DevOps_Engineer_1.md, HCL/DevOps_Engineer_2.md, HCL/DevOps_Engineer_3.md, HCL/DevOps_Engineer_software.md, Hexaware/DevOps_Engineer.md. 9 existing rows received additional references. DNS AAA interpreted as AAAA with source caveat; PUT scenario retains resource-identity ambiguity. HCL Engineer 3 contained AWS/Kubernetes scope questions; no additional entries selected. Cross-category overlap and completeness remain subject to final audit.
@@ -515,7 +515,7 @@ Reviewed paths: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/De
 | 240 | How do you troubleshoot a service with a memory leak? | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 241 | Explain Prometheus, Grafana and Loki and their respective roles. | [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
 | 242 | What is Kibana and how do you set it up? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
-| 243 | How does Prometheus collect metrics and how do you configure it? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md) |
+| 243 | How does Prometheus collect metrics and how do you configure it to monitor Kubernetes clusters? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
 | 244 | What data sources do Grafana and Kibana use? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
 | 245 | How do you configure and receive monitoring alerts? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md) |
 | 246 | What are Elasticsearch indices in Kibana? | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
@@ -550,7 +550,7 @@ Reviewed paths: IBM/Cloud_Engineer.md, IBM/DevOps_Engineer_1.md, IBM/DevOps_Engi
 | No. | Question | Sources |
 | --- | --- | --- |
 | 258 | What is chaos engineering? | [Infosys/SRE.md](../Infosys/SRE.md) |
-| 259 | How do you set up Prometheus dashboards and configure Grafana alerts? | [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md) |
+| 259 | How do you set up Prometheus dashboards and configure Grafana alerts? | [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [Nice/SRE_1.md](../Nice/SRE_1.md) |
 | 260 | How do you monitor microservice health and enable Spring Boot Actuator? | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
 | 261 | Design a highly available logging system for 100+ microservices across three regions. | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 262 | How do you investigate high pod CPU usage when logs look normal? | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
@@ -688,6 +688,65 @@ Reviewed paths: Infosys/DevOps_Engineer_3.md, Infosys/SRE.md, Intact_Green_Servi
 | 340 | How do you manage and version ML container images in Amazon ECR? | [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md) |
 
 Reviewed paths: LTIMindtree/DevOps_Engineer_2.md, LTIMindtree/DevOps_Engineer_3.md, LTIMindtree/DevOps_Engineer_4.md, LTIMindtree/DevOps_Engineer_L2.md, L_and_T/DevOps_Engineer.md, Marsh_McLennan/DevOps_Engineer.md, Moodys/MLOps_Engineer.md, Morgan_Stanley/Release_Engineer.md. 15 existing rows received additional references or variants. Missing-file coding prompt retained with source ambiguity. MLOps and Azure-specific variants included; technical overlap and exhaustive coverage remain subject to final audit.
+
+## Additional extraction batch 10
+
+### Azure and hybrid cloud
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 341 | How do you export existing Azure resources into Terraform code? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 342 | How do you enforce Azure Policy tag and location restrictions using Terraform at scale? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 343 | How do you troubleshoot incomplete logs across AKS, ingress, application and infrastructure? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 344 | How do you monitor Azure VM memory and alert above 80 percent? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 345 | Which CI/CD, artifact storage, vulnerability scanning and registry tools would you choose for hybrid on-premises and Azure infrastructure? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 346 | How do you assess Azure DevOps migration readiness and plan the transition? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 347 | How do you manage AWS and Azure with a single DevOps process while controlling security and cost? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 348 | How do you use Azure DevOps REST APIs to apply security policies programmatically to all repositories? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 349 | Compare YAML and classic build pipelines in Azure DevOps, including practical advantages. | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+
+### Git and CI/CD
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 350 | How do you recover a main branch lost after a force push and safely push the recovered branch to the remote? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 351 | How do you troubleshoot a pipeline that fails only on Tuesdays despite no code changes? | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+| 352 | Compare continuous integration, continuous delivery and continuous deployment. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| 353 | Compare Terraform and Ansible and explain how they work together. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| 354 | Compare Jenkins and GitHub Actions. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| 355 | Explain pre-build, build and post-build stages and when to publish artifacts to Nexus or Artifactory. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| 356 | Describe specific pipeline optimizations that improved CI/CD efficiency by 60 percent (interviewer scenario). | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+| 357 | How do you integrate automated testing into pipelines to ensure code quality? | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+
+### Linux, networking and scripting
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 358 | How do you restart an HTTP service on a Linux VM? | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| 359 | Explain disk I/O and how to assess it. | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| 360 | What is CPU throttling? | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| 361 | What is NFS and how is it used? | [Netcracker/DevOps_Engineer.md](../Netcracker/DevOps_Engineer.md) |
+| 362 | Write a Python script to check disk usage and send an alert above a threshold. | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+
+### Maven and build management
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 363 | Explain the Maven release process. | [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md) |
+| 364 | What is the purpose of dependencyManagement in a Maven POM? | [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md) |
+| 365 | What happens when mvn install runs? | [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md) |
+| 366 | Where is pom.xml located in a Maven project? | [NatWest_Group/DevOps_Engineer.md](../NatWest_Group/DevOps_Engineer.md) |
+
+### Behavioral and other topics
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 367 | Describe whether your work is client-based or focused on deployment. | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+| 368 | Which cloud platforms or services other than AWS and Azure are you familiar with? | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+| 369 | What is a scraper? (Source does not specify whether it means metrics scraping or another type.) | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
+| 370 | What is the difference between content and tuple in Terraform? (Original wording unclear; retained for verification.) | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
+
+Reviewed paths: NPCI/DevOps_Engineer.md, NUOS_INFO_Systems/DevOps_Engineer.md, NatWest_Group/DevOps_Engineer.md, Netcracker/DevOps_Engineer.md, Nextturn/DevOps_Engineer.md, Nice/SRE_1.md, Nice/SRE_2.md, Nisum_Technologies/DevOps_Engineer.md. 16 existing rows received additional references or variants. NPCI questions fall within Docker and Kubernetes scope; no additional rows selected. Nisum scraper and content/tuple wording retained with caveats. Cross-category completeness and semantic deduplication remain subject to final audit.
 
 ## Complete original interview source index
 
