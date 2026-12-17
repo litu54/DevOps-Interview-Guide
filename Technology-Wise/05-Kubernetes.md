@@ -1,0 +1,40 @@
+# Kubernetes interview questions
+
+[Back to technology index](README.md)
+
+Initial curated classification from eight company interview files. Questions are paraphrased and consolidated; difficulty labels are editorial estimates. Sources below are category-level references, not individual question attributions.
+
+| No. | Question | Difficulty |
+| --- | --- | --- |
+| 1 | Explain Kubernetes control plane components. | Basic |
+| 2 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. | Basic |
+| 3 | What are node affinity and pod affinity? | Intermediate |
+| 4 | Explain taints and tolerations. | Intermediate |
+| 5 | How do you troubleshoot CrashLoopBackOff? | Practical |
+| 6 | How do you troubleshoot ImagePullBackOff? | Practical |
+| 7 | How do you upgrade an EKS cluster without downtime? | Advanced |
+| 8 | What is a PodDisruptionBudget? | Intermediate |
+| 9 | Explain HPA and Cluster Autoscaler. | Intermediate |
+| 10 | What is the purpose of CNI? | Intermediate |
+| 11 | How do you configure RBAC in EKS? | Practical |
+| 12 | Explain Helm chart folder structure. | Intermediate |
+| 13 | How do you securely inject secrets into Helm charts? | Advanced |
+| 14 | How do multiple pods share persistent storage across nodes? | Advanced |
+| 15 | How do you troubleshoot slow Ingress traffic? | Advanced |
+| 16 | Explain rolling updates, maxSurge and maxUnavailable. | Intermediate |
+| 17 | How does `kubectl rollout undo` work internally? | Advanced |
+| 18 | Explain Custom Resources and CRDs. | Advanced |
+| 19 | What are Kubernetes operators? | Advanced |
+| 20 | How do you implement Kubernetes network policies? | Practical |
+| 21 | How do you limit resource usage at namespace level? | Intermediate |
+| 22 | How do you implement blue-green deployments? | Advanced |
+
+## Source files
+
+- [SquareOps — DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md)
+- [EPAM — DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md)
+- [Deloitte — DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md)
+- [Amazon — DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md)
+- [Amazon — DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md)
+- [Virtusa — Tech_Lead.md](../Virtusa/Tech_Lead.md)
+- [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
