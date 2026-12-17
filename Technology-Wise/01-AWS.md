@@ -141,3 +141,28 @@ Initial curated classification from eight company interview files. Questions are
 - Three-tier architecture: [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md)
 - Security group versus NACL and Transit Gateway: [F5/Associate_Consultant.md](../F5/Associate_Consultant.md)
 - EC2 scaling and Lambda/API Gateway: [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md)
+
+## Expansion batch 6
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do AWS landing zones, Control Tower, guardrails and service control policies work together? | Advanced | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| How do you share a KMS-encrypted AMI across AWS accounts? | Practical | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| How do you troubleshoot an EC2 instance without internet connectivity? | Practical | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| When would you attach an additional network interface to an EC2 instance? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| How do you securely access S3 from EC2 using an instance role and a VPC endpoint? | Practical | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
+| How do you encrypt an EBS volume? | Practical | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| Design an event-driven data ingestion architecture using S3, Lambda and SNS. | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| How do you shift traffic between EKS clusters in different regions during an outage? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| How would you design a highly available application for Black Friday traffic? | Advanced | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+| How do Lambda retries and failure handling differ by invocation type? | Intermediate | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+| How do you run a container on an ECS cluster? | Practical | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
+| How do you connect a backend container on EC2 to a private RDS database? | Practical | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
+| How do you connect on-premises infrastructure to AWS for secure file transfers? | Advanced | [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- EC2 IAM roles, S3 lifecycle, Transit Gateway, ALB/NLB and NAT: [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md)
+- EKS application architecture: [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
+- Cost optimization and zero-downtime deployments: [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md)
+- EC2-to-S3 file uploads: [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md)
