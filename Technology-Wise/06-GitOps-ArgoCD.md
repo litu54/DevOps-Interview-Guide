@@ -68,3 +68,13 @@ Initial curated classification from eight company interview files. Questions are
 | Question | Difficulty | Sources |
 | --- | --- | --- |
 | Explain Argo CD architecture and the responsibilities of its core components. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+
+## Expansion batch 15
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you scope Argo CD deployments to selected workloads, clusters or regions without updating other destinations? | Advanced | [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Argo CD versus direct CI deployment: [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md)
