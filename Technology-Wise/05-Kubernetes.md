@@ -85,3 +85,25 @@ Initial curated classification from eight company interview files. Questions are
 - Architecture, affinity, taints, resource limits and blue-green deployments: [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md)
 - Zero-downtime upgrades and restarting pods: [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md)
 - DaemonSet versus StatefulSet: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
+
+## Expansion batch 4
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How is traffic load-balanced across multiple pods? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| What are Kubernetes namespaces? | Basic | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| How do you expose an application internally without NodePort or LoadBalancer? | Practical | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| How do you isolate communication between namespaces using NetworkPolicy? | Practical | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| How do you route 10% of traffic to a canary and evaluate its health before promotion? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| How does pod-to-pod communication work? | Intermediate | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| What Helm commands do you use to install or upgrade an application? | Practical | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| What is a ConfigMap? | Basic | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| What is a service mesh and how does it work? | Intermediate | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Architecture and Helm charts: [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md)
+- Zero-downtime EKS upgrade: [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md)
+- CRDs, RBAC and autoscaling: [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md)
+- Deployment strategies and ingress request flow: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
+- PDB and CrashLoopBackOff: [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md)
