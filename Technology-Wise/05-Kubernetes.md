@@ -38,3 +38,14 @@ Initial curated classification from eight company interview files. Questions are
 - [Amazon — DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md)
 - [Virtusa — Tech_Lead.md](../Virtusa/Tech_Lead.md)
 - [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
+
+## Expansion batch 1
+
+| Question | Difficulty | Source |
+| --- | --- | --- |
+| How do you respond to control plane or worker node failure? | Advanced | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| How do you troubleshoot an HPA that suddenly stops scaling? | Intermediate | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
+| How does Kubernetes service discovery work? | Intermediate | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
+| Can a pod run with runAsNonRoot set to true and runAsUser set to 0? | Advanced | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
+| How does Kubernetes API endpoint authentication work? | Intermediate | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| How do you ensure high availability in Kubernetes? | Advanced | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
