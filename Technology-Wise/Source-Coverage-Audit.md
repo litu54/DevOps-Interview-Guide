@@ -144,3 +144,164 @@ Batch 1: eight original files read. Mapping units group continuations and coding
 | postmortem | [08-Additional-DevOps-Topics #567](08-Additional-DevOps-Topics.md) |
 | MTTR | [08-Additional-DevOps-Topics #568](08-Additional-DevOps-Topics.md) |
 
+
+## Batch 2
+
+Reviewer-selected grouped mappings; unmatched historical attributions retained. No exhaustive semantic deduplication performed. Region identifier and C name ambiguity flagged.
+
+### [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| HPA not scaling | [05-Kubernetes #71](05-Kubernetes.md) |
+| HPA suddenly stops | [05-Kubernetes #71](05-Kubernetes.md) |
+| Ingress inaccessible | [05-Kubernetes #181](05-Kubernetes.md) |
+| Service discovery | [05-Kubernetes #5](05-Kubernetes.md) |
+| Five teams storage quota | [05-Kubernetes #70](05-Kubernetes.md) |
+| Leap second | [08-Additional-DevOps-Topics #465](08-Additional-DevOps-Topics.md) |
+| Kubernetes automation | [08-Additional-DevOps-Topics #62](08-Additional-DevOps-Topics.md) |
+| Time savings | [08-Additional-DevOps-Topics #62](08-Additional-DevOps-Topics.md) |
+| Conflicting security context | [05-Kubernetes #95](05-Kubernetes.md) |
+
+### [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| EC2 logs to S3 | [01-AWS #64](01-AWS.md) |
+| Namespace resource limits | [05-Kubernetes #70](05-Kubernetes.md) |
+| Three tier architecture | [01-AWS #120](01-AWS.md) |
+| Worker node updates | [05-Kubernetes #139](05-Kubernetes.md) |
+| Admin denied S3 | [01-AWS #65](01-AWS.md) |
+| CI/CD stages | [08-Additional-DevOps-Topics #357](08-Additional-DevOps-Topics.md) |
+| Build and manage CI image | [04-Docker #9](04-Docker.md) |
+| Cross-region S3 access | [01-AWS #161](01-AWS.md) |
+| Terraform VPC subnet EC2 S3 | [02-Terraform #43](02-Terraform.md) |
+| Log automation CPU alarm | [01-AWS #162](01-AWS.md) |
+| Private NAT gateway | [01-AWS #2](01-AWS.md) |
+| Cluster autoscaling configuration | [05-Kubernetes #68](05-Kubernetes.md) |
+
+### [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| Monolith local filesystem migration | [01-AWS #163](01-AWS.md) |
+| Monolith configuration storage | [01-AWS #157](01-AWS.md) |
+| Observability and remediation | [08-Additional-DevOps-Topics #569](08-Additional-DevOps-Topics.md) |
+| Filebeat alternative | [08-Additional-DevOps-Topics #61](08-Additional-DevOps-Topics.md) |
+| Three-tier security protocols | [01-AWS #120](01-AWS.md) |
+| Database migration sync | [01-AWS #57](01-AWS.md) |
+| DB pod failure data | [05-Kubernetes #182](05-Kubernetes.md) |
+| Sticky session loss | [08-Additional-DevOps-Topics #64](08-Additional-DevOps-Topics.md) |
+| Redis session alternative | [08-Additional-DevOps-Topics #64](08-Additional-DevOps-Topics.md) |
+| Load balancer sticky session causes | [01-AWS #137](01-AWS.md) |
+| Multi-region cluster management | [05-Kubernetes #183](05-Kubernetes.md) |
+| Trading app HA scalability security | [01-AWS #164](01-AWS.md) |
+| Regular cluster backup | [05-Kubernetes #43](05-Kubernetes.md) |
+| Python PROD EC2 listing | [08-Additional-DevOps-Topics #473](08-Additional-DevOps-Topics.md) |
+| Connect 200 EC2 across ten accounts | [01-AWS #140](01-AWS.md) |
+| Private DB without NAT or bastion | [01-AWS #26](01-AWS.md) |
+| OSI | [08-Additional-DevOps-Topics #53](08-Additional-DevOps-Topics.md) |
+| Directory vs mount | [08-Additional-DevOps-Topics #60](08-Additional-DevOps-Topics.md) |
+| Locals vs variables | [02-Terraform #22](02-Terraform.md) |
+| Prevent console drift and automate checks | [02-Terraform #1](02-Terraform.md) |
+
+### [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| Three-tier architecture | [01-AWS #120](01-AWS.md) |
+| ALB vs NLB | [01-AWS #136](01-AWS.md) |
+| AWS IBM VPC | [01-AWS #8](01-AWS.md) |
+| Public private subnet | [01-AWS #9](01-AWS.md) |
+| Private subnet internet | [01-AWS #9](01-AWS.md) |
+| NAT placement | [01-AWS #2](01-AWS.md) |
+| Kubernetes architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| CoreDNS | [05-Kubernetes #6](05-Kubernetes.md) |
+| CNI | [05-Kubernetes #1](05-Kubernetes.md) |
+| kube-proxy communication | [05-Kubernetes #6](05-Kubernetes.md) |
+| Scheduler | [05-Kubernetes #6](05-Kubernetes.md) |
+| Docker layers | [04-Docker #3](04-Docker.md) |
+| VM vs Docker | [04-Docker #32](04-Docker.md) |
+| Storage drivers | [04-Docker #24](04-Docker.md) |
+| Docker networks | [04-Docker #25](04-Docker.md) |
+| Docker kernel | [04-Docker #32](04-Docker.md) |
+| C name and namespace (ambiguous) | [04-Docker #33](04-Docker.md) |
+| Container isolation network | [04-Docker #25](04-Docker.md) |
+| Linux process | [08-Additional-DevOps-Topics #466](08-Additional-DevOps-Topics.md) |
+| Linux boot | [08-Additional-DevOps-Topics #467](08-Additional-DevOps-Topics.md) |
+| Linux load | [08-Additional-DevOps-Topics #468](08-Additional-DevOps-Topics.md) |
+| Reboot stages | [08-Additional-DevOps-Topics #467](08-Additional-DevOps-Topics.md) |
+| Kernel logs | [08-Additional-DevOps-Topics #469](08-Additional-DevOps-Topics.md) |
+| Kill process | [08-Additional-DevOps-Topics #470](08-Additional-DevOps-Topics.md) |
+| Linux states | [08-Additional-DevOps-Topics #471](08-Additional-DevOps-Topics.md) |
+| Browser request | [08-Additional-DevOps-Topics #604](08-Additional-DevOps-Topics.md) |
+| CloudFront | [01-AWS #124](01-AWS.md) |
+| Client remote certificates | [07-DevSecOps #22](07-DevSecOps.md) |
+| SSL certificates | [07-DevSecOps #22](07-DevSecOps.md) |
+
+### [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| ReplicaSet vs DaemonSet | [05-Kubernetes #37](05-Kubernetes.md) |
+| PV PVC | [05-Kubernetes #39](05-Kubernetes.md) |
+| Git pull fetch | [08-Additional-DevOps-Topics #429](08-Additional-DevOps-Topics.md) |
+| Stash pop | [08-Additional-DevOps-Topics #427](08-Additional-DevOps-Topics.md) |
+| NACL SG | [01-AWS #134](01-AWS.md) |
+| Terraform fmt | [02-Terraform #70](02-Terraform.md) |
+| Terraform import | [02-Terraform #5](02-Terraform.md) |
+| Provider provisioner | [02-Terraform #46](02-Terraform.md) |
+| S3 CRR | [01-AWS #68](01-AWS.md) |
+| HTTP 503 | [08-Additional-DevOps-Topics #605](08-Additional-DevOps-Topics.md) |
+| Lambda triggers | [01-AWS #84](01-AWS.md) |
+| NAT gateway instance | [01-AWS #10](01-AWS.md) |
+| Orphan resources | [05-Kubernetes #72](05-Kubernetes.md) |
+| ALB sticky session | [01-AWS #137](01-AWS.md) |
+
+### [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| Introduction | [08-Additional-DevOps-Topics #316](08-Additional-DevOps-Topics.md) |
+| EC2 vulnerability | [07-DevSecOps #67](07-DevSecOps.md) |
+| EC2 patching | [07-DevSecOps #67](07-DevSecOps.md) |
+| Separate disks | [01-AWS #85](01-AWS.md) |
+| Partition steps tools | [01-AWS #85](01-AWS.md) |
+| Migration project | [08-Additional-DevOps-Topics #56](08-Additional-DevOps-Topics.md) |
+| Containerized app | [08-Additional-DevOps-Topics #63](08-Additional-DevOps-Topics.md) |
+| Built pipeline | [08-Additional-DevOps-Topics #358](08-Additional-DevOps-Topics.md) |
+| Vault | [07-DevSecOps #2](07-DevSecOps.md) |
+| Java experience | [08-Additional-DevOps-Topics #320](08-Additional-DevOps-Topics.md) |
+
+### [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| Write Jenkins pipeline | [03-Jenkins #6](03-Jenkins.md) |
+| Agent post environment | [03-Jenkins #6](03-Jenkins.md) |
+| Jenkins backup | [03-Jenkins #49](03-Jenkins.md) |
+| Pipeline triggers | [03-Jenkins #7](03-Jenkins.md) |
+| View-only jobs | [03-Jenkins #50](03-Jenkins.md) |
+| AWS load balancer types | [01-AWS #165](01-AWS.md) |
+| Elastic vs public IP | [01-AWS #11](01-AWS.md) |
+| Daily Git commands | [08-Additional-DevOps-Topics #426](08-Additional-DevOps-Topics.md) |
+| Push local changes | [08-Additional-DevOps-Topics #430](08-Additional-DevOps-Topics.md) |
+| Git stash | [08-Additional-DevOps-Topics #427](08-Additional-DevOps-Topics.md) |
+| Terraform state | [02-Terraform #6](02-Terraform.md) |
+| Terraform commands | [02-Terraform #99](02-Terraform.md) |
+
+### [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| AKS Key Vault | [07-DevSecOps #21](07-DevSecOps.md) |
+| Rotated secrets | [07-DevSecOps #21](07-DevSecOps.md) |
+| SonarQube Snyk Azure | [07-DevSecOps #47](07-DevSecOps.md) |
+| Secure AKS | [07-DevSecOps #3](07-DevSecOps.md) |
+| AKS HA | [08-Additional-DevOps-Topics #224](08-Additional-DevOps-Topics.md) |
+| AKS cost | [05-Kubernetes #146](05-Kubernetes.md) |
+| HPA triggers | [05-Kubernetes #73](05-Kubernetes.md) |
+| Stateful stateless | [05-Kubernetes #40](05-Kubernetes.md) |
+| Stateless data | [05-Kubernetes #40](05-Kubernetes.md) |
+| Entra ID AKS | [07-DevSecOps #3](07-DevSecOps.md) |
+
