@@ -53,3 +53,16 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - Multibranch pipelines: [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md)
+
+## Expansion batch 4
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you configure a new Jenkins installation to connect to GitHub, including credentials and webhooks? | Practical | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| How do you run pipeline stages in parallel? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| Compare declarative and scripted Jenkins pipelines. | Basic | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| How do you manage concurrent Jenkins builds without degrading performance? | Advanced | [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- End-to-end CI/CD and branch-specific deployment: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
