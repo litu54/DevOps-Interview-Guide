@@ -1,0 +1,35 @@
+# Terraform interview questions
+
+[Back to technology index](README.md)
+
+Initial curated classification from eight company interview files. Questions are paraphrased and consolidated; difficulty labels are editorial estimates. Sources below are category-level references, not individual question attributions.
+
+| No. | Question | Difficulty |
+| --- | --- | --- |
+| 1 | What happens when you execute `terraform init`? | Basic |
+| 2 | How do you provision EC2 instances in multiple regions? | Intermediate |
+| 3 | Write Terraform code to create a VPC, subnet, EC2 and S3 bucket. | Practical |
+| 4 | What is the difference between locals and variables? | Basic |
+| 5 | How do you detect Terraform drift? | Intermediate |
+| 6 | Explain Terraform modules and their folder structure. | Intermediate |
+| 7 | How do you configure a remote backend? | Intermediate |
+| 8 | How does Terraform state locking work? | Intermediate |
+| 9 | How do you recover a corrupted remote state file? | Advanced |
+| 10 | Explain Terraform dependency graph building. | Advanced |
+| 11 | What is the difference between data and resource blocks? | Intermediate |
+| 12 | How do you remove resources from Terraform management without destroying them? | Advanced |
+| 13 | What are Terraform workspaces? | Intermediate |
+| 14 | How do you import manually created EC2 instances? | Practical |
+| 15 | How do you minimize downtime during Terraform resource replacement? | Advanced |
+| 16 | How do you implement policy-as-code using Sentinel or OPA? | Advanced |
+| 17 | What is the difference between CloudFormation and Terraform? | Basic |
+
+## Source files
+
+- [Accenture — DevOps_Engineer.md](../Accenture/DevOps_Engineer.md)
+- [Amazon — DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md)
+- [Amazon — DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md)
+- [EPAM — DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md)
+- [SquareOps — DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md)
+- [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
+- [Virtusa — Tech_Lead.md](../Virtusa/Tech_Lead.md)
