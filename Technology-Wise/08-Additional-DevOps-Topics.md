@@ -69,7 +69,7 @@ Second-pass file review complete. Difficulty and topic labels are heuristic stud
 | 49 | How do you measure node recovery time after failure or restart? | Intermediate | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 50 | Compare IPv4 and IPv6; explain IPv4 address ranges. | Beginner | [Akamai/SRE.md](../Akamai/SRE.md); [CMT/SRE.md](../CMT/SRE.md) |
 | 51 | Find files larger than 1 GB using Unix commands. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
-| 52 | Find the keyword ERROR in a text file using a case-insensitive search. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 52 | Find the keyword ERROR in a text file using a case-insensitive search. Source wording about case sensitivity is ambiguous; explain both case-sensitive and case-insensitive searches. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 53 | Explain the OSI model. | Beginner | [Akamai/SRE.md](../Akamai/SRE.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md) |
 | 54 | Which command monitors disk reads and writes? | Intermediate | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 55 | Given a = [0] and b = {0}, what happens when evaluating a[0] and b[0]? | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
