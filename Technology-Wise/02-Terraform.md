@@ -13,14 +13,14 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 3 | How does Terraform state locking work? Discuss concurrent engineers and drift prevention. | Intermediate | Category-level (see below); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 4 | How do you recover a corrupted remote state file? Include deleted remote state and preventive controls. | Advanced | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
-| 6 | What is a Terraform state file? Explain how you manage state securely. | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 6 | What is a Terraform state file? Explain how you manage state securely. | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 7 | Why might Terraform state not appear in the configured Azure Storage backend? | Advanced | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 8 | How do you safely force-unlock a stale Terraform state lock? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 9 | Compare Terraform import and data sources. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 10 | How do you migrate local Terraform state to an S3 backend, including locking? Include recovery if the migrated state is lost. | Intermediate | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 11 | How do you protect secrets in Terraform configuration, plans and state? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 12 | How do you secure Terraform state and isolate environments? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
-| 13 | How do you reconstruct deleted Terraform state when no remote backend or backup exists? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
+| 13 | How do you reconstruct deleted Terraform state when no remote backend or backup exists? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md); [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
 | 14 | What happens if an instance is manually deleted when local and remote Terraform state copies exist, and how do you reconcile safely? | Advanced | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
 | 15 | How do you configure S3 lifecycle retention for Terraform state versions without expiring active state? | Advanced | [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md) |
 | 16 | How do you reconcile existing Azure resources with Terraform using state removal, import and plan? | Intermediate | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
@@ -35,8 +35,8 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 22 | What is the difference between locals and variables? | Beginner | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
-| 23 | Explain Terraform modules and their folder structure. Describe VPC and EKS Terraform file structure. Explain how to create and reference a module. | Intermediate | Category-level (see below); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
-| 24 | Explain Terraform dependency graph building. | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
+| 23 | Explain Terraform modules and their folder structure. Describe VPC and EKS Terraform file structure. Explain how to create and reference a module. | Intermediate | Category-level (see below); [CMT/SRE.md](../CMT/SRE.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| 24 | Explain Terraform dependency graph building. | Advanced | Category-level (see below); [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md); [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 25 | How do you organize shared Terraform modules and separate dev, QA and production environments? | Advanced | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 26 | Compare count and for_each with examples. | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 27 | How do you use locals and cidrsubnet to divide a /16 network into /21 subnets? | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
@@ -65,7 +65,7 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 45 | Provision an Azure VNet, tiered subnets, NICs, VMs, Bastion and load balancer using Terraform. Include VM authentication, public IPs where required, and correct NIC-to-subnet associations. | Intermediate | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 46 | Compare Terraform providers and provisioners. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 47 | Write Terraform code for an EC2 instance with SSH access restricted to an approved CIDR. | Intermediate | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
-| 48 | Explain local-exec, remote-exec and file provisioners and when to avoid them. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 48 | Explain local-exec, remote-exec and file provisioners and when to avoid them. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md); [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
 | 49 | Write Terraform configuration for EC2 with an attached EBS volume. | Intermediate | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
 | 50 | Compare EC2 user data and Terraform remote-exec provisioners. | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
 | 51 | How do you onboard a large manually provisioned production infrastructure into Terraform without unintended changes? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
@@ -102,11 +102,11 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 77 | What is the purpose of .terraform.lock.hcl? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
 | 78 | What Terraform best practices do you follow? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
 | 79 | Compare Terraform and Terragrunt. | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
-| 80 | How do you recover from unexpected changes after terraform apply? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| 80 | How do you recover from unexpected changes after terraform apply? Explain rollback after problematic changes. | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 81 | How do you safely destroy only a specific load balancer managed by Terraform? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 82 | What is terraform apply -auto-approve and when should it be avoided? | Beginner | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
 | 83 | What do the plus and minus symbols in a Terraform plan mean? | Beginner | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
-| 84 | What happens when terraform apply runs without a preceding explicit plan after a console change? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| 84 | What happens when terraform apply runs without a preceding explicit plan after a console change? Consider manually resizing EC2 from t3.medium to t3.large and committing matching configuration before the next pipeline run. | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
 | 85 | Design blue-green deployment and rollback on Azure using Terraform and pipelines. | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 86 | How do you optimize a Terraform pipeline that takes more than 25 minutes? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
 | 87 | Compare Terraform and Ansible and explain how they complement each other. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
@@ -220,3 +220,11 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 | 101 | How do you manage cross-region deployments with Terraform in a multicloud environment? | Advanced | [EPAM/DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md) |
 | 102 | Explain Terraform fundamentals. (EY source specifies only the topic.) | Beginner | [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md) |
 | 103 | Which Terraform resources and components are needed to provision a three-tier architecture? | Intermediate | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+
+## Source-content audit additions — Batch 6
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 104 | Where can Terraform execution logs be stored besides S3? Distinguish logs from state (source says logs). | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
+| 105 | Describe a virtual machine you provisioned using Terraform. | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
+| 106 | Write a sample Terraform configuration showing its overall skeleton. | Beginner | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
