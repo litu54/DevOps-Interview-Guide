@@ -8,12 +8,12 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | How do you detect Terraform drift? Explain automated drift checks and preventive controls against console changes. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 1 | How do you detect Terraform drift? Explain automated drift checks and preventive controls against console changes. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 2 | How do you configure a remote backend? | Intermediate | Category-level (see below) |
 | 3 | How does Terraform state locking work? | Intermediate | Category-level (see below) |
 | 4 | How do you recover a corrupted remote state file? | Advanced | Category-level (see below) |
-| 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
-| 6 | What is a Terraform state file? | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 5 | How do you import manually created EC2 instances? Include manually created AWS or GCP resources and the import command. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 6 | What is a Terraform state file? Explain how you manage state securely. | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 7 | Why might Terraform state not appear in the configured Azure Storage backend? | Advanced | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 8 | How do you safely force-unlock a stale Terraform state lock? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 9 | Compare Terraform import and data sources. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
@@ -35,7 +35,7 @@ Audited question groups: 98. Difficulty: Beginner, Intermediate, Advanced; Pract
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 22 | What is the difference between locals and variables? | Beginner | Category-level (see below); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
-| 23 | Explain Terraform modules and their folder structure. | Intermediate | Category-level (see below) |
+| 23 | Explain Terraform modules and their folder structure. | Intermediate | Category-level (see below); [CMT/SRE.md](../CMT/SRE.md) |
 | 24 | Explain Terraform dependency graph building. | Advanced | Category-level (see below) |
 | 25 | How do you organize shared Terraform modules and separate dev, QA and production environments? | Advanced | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 26 | Compare count and for_each with examples. | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
