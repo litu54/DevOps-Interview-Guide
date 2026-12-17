@@ -58,3 +58,15 @@ Initial curated classification from eight company interview files. Questions are
 
 - CMD versus ENTRYPOINT: [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md)
 - Docker purpose: [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md)
+
+## Expansion batch 5
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Which registry does docker pull use by default, and how do you pull from a private registry? | Basic | [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md) |
+| Compare a Docker image and a container. | Basic | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Dockerfile construction: [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md)
+- Multi-stage builds: [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md)
