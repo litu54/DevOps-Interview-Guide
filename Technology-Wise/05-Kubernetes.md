@@ -8,7 +8,7 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | What is the purpose of CNI? | Intermediate | Category-level (see below) |
+| 1 | What is the purpose of CNI? | Intermediate | Category-level (see below); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 2 | How do you troubleshoot slow Ingress traffic? | Advanced | Category-level (see below) |
 | 3 | How do you implement Kubernetes network policies? | Intermediate | Category-level (see below) |
 | 4 | How do you implement blue-green deployments? How do you implement blue-green deployments in the same namespace and switch traffic using Service selectors? | Advanced | Category-level (see below); [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
@@ -49,13 +49,13 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. | Beginner | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
+| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. Explicitly compare ReplicaSet and DaemonSet. | Beginner | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 38 | How do multiple pods share persistent storage across nodes? | Advanced | Category-level (see below) |
 | 39 | Compare PersistentVolumes and PersistentVolumeClaims. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 40 | Compare stateful and stateless workloads and explain how stateless applications manage data. | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 41 | What is the Container Storage Interface (CSI)? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 42 | Compare static and dynamic persistent storage provisioning. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
-| 43 | How do you back up a Kubernetes cluster and restore etcd onto a replacement control plane? How do you back up Kubernetes workloads and persistent data? | Advanced | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md); [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md) |
+| 43 | How do you back up a Kubernetes cluster and restore etcd onto a replacement control plane? How do you back up Kubernetes workloads and persistent data? | Advanced | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md); [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 44 | What name does a replacement StatefulSet pod receive when mongo-0 fails? | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
 | 45 | Compare rolling updates for Deployments and StatefulSets. | Advanced | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
 | 46 | How do you respond to an etcd outage in managed EKS? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
@@ -85,9 +85,9 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 | --- | --- | --- | --- |
 | 66 | What are node affinity and pod affinity? | Intermediate | Category-level (see below) |
 | 67 | Explain taints and tolerations. | Intermediate | Category-level (see below) |
-| 68 | Explain HPA and Cluster Autoscaler. | Intermediate | Category-level (see below) |
+| 68 | Explain HPA and Cluster Autoscaler. Explain how to configure Cluster Autoscaler. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 69 | Explain Custom Resources and CRDs. | Advanced | Category-level (see below) |
-| 70 | How do you limit resource usage at namespace level? | Intermediate | Category-level (see below) |
+| 70 | How do you limit resource usage at namespace level? Include storage quotas for five application teams. | Intermediate | Category-level (see below); [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 71 | How do you troubleshoot an HPA that suddenly stops scaling? | Intermediate | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
 | 72 | How do you identify and safely remove orphaned Kubernetes resources? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 73 | Which metrics can trigger HPA scaling? | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
@@ -163,10 +163,10 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 136 | Explain Kubernetes control plane components. Explain worker components as well as control plane components and their uses. | Beginner | Category-level (see below); [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
+| 136 | Explain Kubernetes control plane components. Explain worker components as well as control plane components and their uses. | Beginner | Category-level (see below); [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 137 | How do you troubleshoot CrashLoopBackOff? | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 138 | How do you troubleshoot ImagePullBackOff? | Intermediate | Category-level (see below) |
-| 139 | How do you upgrade an EKS cluster without downtime? | Advanced | Category-level (see below) |
+| 139 | How do you upgrade an EKS cluster without downtime? Include updating worker nodes. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 140 | How do you configure RBAC in EKS? | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 141 | Explain rolling updates, maxSurge and maxUnavailable. Explain how rolling updates reduce deployment downtime. | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 142 | What are Kubernetes operators? | Advanced | Category-level (see below) |
@@ -213,6 +213,14 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 178 | What is defined in a Helm values.yaml file? | Beginner | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 179 | How do you troubleshoot a failing or terminating application pod in GKE during deployment? | Advanced | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 180 | Describe how you optimized Kubernetes deployment configurations and your role. | Advanced | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+
+## Source-content audit additions — Batch 2
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 181 | How do you troubleshoot an application inaccessible to end users despite configured Ingress? | Advanced | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
+| 182 | What happens to stored database data when a database pod fails, with and without persistent storage? | Intermediate | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 183 | How do you create and manage Kubernetes clusters across multiple regions? | Intermediate | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 
 ## Initial category-level sources
 
