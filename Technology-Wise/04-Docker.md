@@ -2,26 +2,26 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 45. Difficulty: Basic, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 45. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Images and Dockerfiles
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | What is the difference between CMD and ENTRYPOINT? | Basic | Category-level (see below) |
+| 1 | What is the difference between CMD and ENTRYPOINT? | Beginner | Category-level (see below) |
 | 2 | Write a three-stage Dockerfile. | Intermediate | Category-level (see below) |
 | 3 | How are Docker image layers created? | Intermediate | Category-level (see below) |
 | 4 | What happens to intermediate images in a multi-stage build? | Advanced | Category-level (see below) |
 | 5 | What happens when multiple CMD or ENTRYPOINT instructions are defined? | Intermediate | Category-level (see below) |
 | 6 | How do you pass environment variables during Docker builds? | Intermediate | Category-level (see below) |
 | 7 | How do you build, tag and push an image to Docker Hub? | Intermediate | Category-level (see below) |
-| 8 | What is the difference between COPY and RUN? | Basic | Category-level (see below) |
+| 8 | What is the difference between COPY and RUN? | Beginner | Category-level (see below) |
 | 9 | How do you manage container images during CI? | Intermediate | Category-level (see below) |
 | 10 | How do you scan Docker images during build and at registry level? | Advanced | Category-level (see below) |
 | 11 | How do you reduce Docker image size? How do you optimize container images for fast cold starts? | Intermediate | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
-| 12 | Compare Dockerfile COPY and ADD. | Basic | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
-| 13 | Which registry does docker pull use by default, and how do you pull from a private registry? | Basic | [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md) |
-| 14 | Compare a Docker image and a container. | Basic | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| 12 | Compare Dockerfile COPY and ADD. | Beginner | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 13 | Which registry does docker pull use by default, and how do you pull from a private registry? | Beginner | [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md) |
+| 14 | Compare a Docker image and a container. | Beginner | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 15 | How do you troubleshoot Docker image build failures? | Intermediate | [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md) |
 | 16 | How do you configure Docker build caching and explain what happens to layers 6–10 when layer 5 changes? | Advanced | [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 17 | How do you manage image versions and tags in Amazon ECR? | Intermediate | [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md) |
@@ -30,7 +30,7 @@ Audited question groups: 45. Difficulty: Basic, Intermediate, Advanced; Practica
 | 20 | What is a Docker base image and when can FROM scratch be used? | Intermediate | [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md) |
 | 21 | How do you build, authenticate and push a Docker image to Azure Container Registry? | Intermediate | [Others/DevOps_Engineer_6.md](../Others/DevOps_Engineer_6.md) |
 | 22 | How do you create a non-root user in a Dockerfile and run the application as that user? | Intermediate | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
-| 23 | How do you remove Docker containers and images? | Basic | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+| 23 | How do you remove Docker containers and images? | Beginner | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
 
 ## Networking and storage
 
@@ -48,10 +48,10 @@ Audited question groups: 45. Difficulty: Basic, Intermediate, Advanced; Practica
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 31 | What is the difference between Docker and Kubernetes? | Basic | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
-| 32 | Compare virtual machines and Docker containers, including kernel sharing. | Basic | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 31 | What is the difference between Docker and Kubernetes? | Beginner | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| 32 | Compare virtual machines and Docker containers, including kernel sharing. | Beginner | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 33 | Explain Linux cgroups and namespaces in Docker. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
-| 34 | Compare docker run and docker exec. | Basic | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 34 | Compare docker run and docker exec. | Beginner | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
 | 35 | What is Docker Compose and how do you use it for multi-container applications? Compare Docker and Docker Compose. | Intermediate | [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md); [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
 | 36 | Which alternative container registries can you use when Docker Hub access fails, and how do you authenticate and push? | Intermediate | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
 | 37 | How do you containerize a legacy monolithic application? | Intermediate | [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md) |
@@ -62,7 +62,7 @@ Audited question groups: 45. Difficulty: Basic, Intermediate, Advanced; Practica
 | 42 | How do you stream logs from a specific path inside a Docker container to S3? | Intermediate | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
 | 43 | Why might a container exit immediately in production even though the application works locally? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
 | 44 | What does privileged mode in Docker do, and what risks does it introduce? | Intermediate | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
-| 45 | Which Docker commands list running and stopped containers? | Basic | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+| 45 | Which Docker commands list running and stopped containers? | Beginner | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
 
 ## Initial category-level sources
 
@@ -108,11 +108,11 @@ Audited question groups: 45. Difficulty: Basic, Intermediate, Advanced; Practica
 
 ## Frequently referenced question groups
 
-Counts reflect distinct company folders in explicit row references only, not interview frequency across the entire repository.
+Candidate distinct company-folder counts from explicit links only; not verified interview frequency.
 
-- Explain Docker network types and how to isolate communication between containers. What is the default Docker network when running a standalone container? — 2 companies
-- How do you reduce Docker image size? How do you optimize container images for fast cold starts? — 2 companies
-- What is Docker Compose and how do you use it for multi-container applications? Compare Docker and Docker Compose. — 2 companies
-- Compare Docker volumes and explain safe use of docker prune. How do you investigate and reclaim excessive Docker disk usage without deleting required data? — 2 companies
-- How do you configure Docker build caching and explain what happens to layers 6–10 when layer 5 changes? — 2 companies
-- Compare Docker bind mounts and managed volumes. — 2 companies
+- How do you reduce Docker image size? How do you optimize container images for fast cold starts? — 2 company folders
+- How do you configure Docker build caching and explain what happens to layers 6–10 when layer 5 changes? — 2 company folders
+- Explain Docker network types and how to isolate communication between containers. What is the default Docker network when running a standalone container? — 2 company folders
+- Compare Docker volumes and explain safe use of docker prune. How do you investigate and reclaim excessive Docker disk usage without deleting required data? — 2 company folders
+- Compare Docker bind mounts and managed volumes. — 2 company folders
+- What is Docker Compose and how do you use it for multi-container applications? Compare Docker and Docker Compose. — 2 company folders
