@@ -196,3 +196,22 @@ Initial curated classification from eight company interview files. Questions are
 - State locking: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md)
 - Provisioners and EC2 provisioning: [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md)
 - State storage and lifecycle: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+
+## Expansion batch 12
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Can the same Terraform configuration provision resources across different cloud providers? | Intermediate | [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md) |
+| How do you use dynamic blocks in an Azure resource configuration? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| How do you pass a subnet ID output from a VNet module to a VM module? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| How do you add a second EC2 instance without replacing the first? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| How do you configure a null_resource to rerun on every apply, and what are the tradeoffs? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| How do you define and use a map of objects? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| Write Terraform configuration for an EventBridge rule and target. | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+
+### Additional references for existing questions
+
+- State recovery and provisioners: [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md)
+- Remote state management: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
+- EC2 provisioning: [Others/DevOps_Engineer_2.md](../Others/DevOps_Engineer_2.md)
+- CloudFormation comparison: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
