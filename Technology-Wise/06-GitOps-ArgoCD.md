@@ -53,3 +53,9 @@ Audited question groups: 11. Difficulty: Beginner, Intermediate, Advanced; Pract
 Candidate distinct company-folder counts from explicit links only; not verified interview frequency.
 
 
+
+## Source-content audit additions — Batch 6
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 12 | Describe your practical experience using Argo CD and Helm. | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
