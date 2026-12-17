@@ -312,3 +312,19 @@ Initial curated classification from eight company interview files. Questions are
 - ImagePullBackOff and scheduler: [Others/SRE.md](../Others/SRE.md)
 - ClusterIP versus NodePort and zero-downtime upgrades: [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md)
 - Cluster upgrades, affinity, HPA and VPA: [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md)
+
+## Expansion batch 14
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What are Kubernetes persistent volume access modes and when do you use each? | Intermediate | [Publicis_Global_Delivery/DevOps_Engineer.md](../Publicis_Global_Delivery/DevOps_Engineer.md) |
+| How do you schedule a stateful application on a specified Kubernetes node? | Practical | [Publicis_Global_Delivery/DevOps_Engineer.md](../Publicis_Global_Delivery/DevOps_Engineer.md) |
+| How do you list pods running on a particular node using kubectl? | Practical | [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
+| How do you migrate workloads between GKE node pools safely? | Practical | [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Pod communication and EKS scaling: [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md)
+- Cluster upgrade and disruption budgets (source says PDP): [Publicis_Global_Delivery/DevOps_Engineer.md](../Publicis_Global_Delivery/DevOps_Engineer.md)
+- Service types: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
+- CrashLoopBackOff and Deployment versus StatefulSet: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
