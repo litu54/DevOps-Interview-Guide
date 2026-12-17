@@ -137,3 +137,16 @@ Initial curated classification from eight company interview files. Questions are
 
 - Credentials management: [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md)
 - End-to-end pipeline and stages: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
+
+## Expansion batch 10
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you implement dependency and build caching in Jenkins? | Practical | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md) |
+| How do you integrate automated tests into CI/CD pipelines? | Practical | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+
+### Additional references for existing questions
+
+- Pipeline efficiency and SonarQube: [Nice/SRE_2.md](../Nice/SRE_2.md)
+- Shared libraries, parallel stages and pipeline runtime: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
+- End-to-end CI/CD: [Nice/SRE_1.md](../Nice/SRE_1.md); [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md); [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md); [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md)
