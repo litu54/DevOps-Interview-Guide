@@ -23,7 +23,7 @@ Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 13 | How do you configure a new Jenkins installation to connect to GitHub, including credentials and webhooks? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 14 | How do you run pipeline stages in parallel? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 15 | Compare declarative and scripted Jenkins pipelines. | Beginner | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
-| 16 | How do you supply environment-specific tfvars securely to a Jenkins pipeline? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| 16 | How do you supply environment-specific tfvars securely to a Jenkins pipeline? Discuss whether tfvars should be committed. | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 17 | How do you schedule a Jenkins pipeline for a specific branch? | Intermediate | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
 | 18 | How do you implement manual approval gates before production deployment? How do you handle a production pipeline blocked by missing approvals when approvers are unavailable? | Intermediate | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 19 | How do you troubleshoot intermittent kubectl apply timeouts during Jenkins deployment to EKS? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
@@ -61,7 +61,7 @@ Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Pract
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 43 | What are Jenkins shared libraries? Explain library structure, definition and invocation. | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
-| 44 | How do you integrate quality checks into Jenkins? How do you integrate SonarQube into Jenkins? | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
+| 44 | How do you integrate quality checks into Jenkins? How do you integrate SonarQube into Jenkins? | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
 | 45 | How do you implement automatic rollback in CI/CD? | Advanced | Category-level (see below) |
 | 46 | How do you troubleshoot a stuck Jenkins job? | Advanced | Category-level (see below) |
 | 47 | What is a publisher in Jenkins? | Beginner | Category-level (see below) |
