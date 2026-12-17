@@ -38,3 +38,12 @@ Initial curated classification from eight company interview files. Questions are
 | How do you secure AKS and integrate Microsoft Entra ID authentication? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | What are CVEs, and which tools identify and remediate them? | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | How do TLS certificates authenticate and secure communication between a client and server? | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+
+## Expansion batch 3
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you privately integrate a MySQL workload with Azure Key Vault without public traffic? | Advanced | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
+| How do you configure AWS IAM permissions for Kubernetes service accounts? | Practical | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| How do you secure a publicly exposed API in an on-premises environment? | Advanced | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
+| What is a web application firewall and how does it protect applications? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
