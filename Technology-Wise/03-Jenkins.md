@@ -162,3 +162,16 @@ Initial curated classification from eight company interview files. Questions are
 - Declarative and scripted pipelines: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
 - Pipeline stages: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md)
 - Manual approval gates: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+
+## Expansion batch 12
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you design reusable Jenkins pipelines for ten frontend and ten backend microservices? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How do you move build execution between Jenkins agents without losing required artifacts? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| How do you establish connectivity and authentication between Jenkins and Kubernetes? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+
+### Additional references for existing questions
+
+- Pipeline syntax, backup, triggers and view-only access: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
+- Delivery versus deployment: [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md)
