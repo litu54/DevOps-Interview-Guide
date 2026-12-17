@@ -45,3 +45,16 @@ Initial curated classification from eight company interview files. Questions are
 | Question | Difficulty | Sources |
 | --- | --- | --- |
 | How do you reduce Docker image size? | Practical | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+
+## Expansion batch 4
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you publish a Tomcat container port 8080 on host port 9090? | Practical | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| Compare Dockerfile COPY and ADD. | Basic | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| Compare docker run and docker exec. | Basic | [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+
+### Additional references for existing questions
+
+- CMD versus ENTRYPOINT: [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md)
+- Docker purpose: [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md)
