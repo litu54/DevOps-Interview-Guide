@@ -66,3 +66,7 @@ Directory tree: 151 original interview Markdown files (root README excluded). Re
 ## Final quality audit
 
 All seven files reorganized by subtopic and numbered continuously within each technology. 677 source-derived rows before audit; 646 study groups after consolidation; eight supplementary GitOps prompts retained separately. Total study entries: 654. Merged groups can contain multiple related prompts; counts refer to rows, not individual interrogative sentences. Difficulty standardized to Basic, Intermediate and Advanced (former Practical mapped to Intermediate). All 996 relative source-link occurrences checked against original main tree; invalid targets: 0. This validates paths, not individual attribution accuracy. Initial category-level references and additional topic-level references remain separately labeled. Frequently referenced groups use distinct company folders explicitly linked to a row, not comprehensive interview frequency. Selected semantic merges completed; residual overlap across technologies and supplementary prompts may remain. Original company files unchanged; no merge into main.
+
+## Additional DevOps topics
+
+[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 31 initial extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
