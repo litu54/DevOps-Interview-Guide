@@ -47,3 +47,16 @@ Initial curated classification from eight company interview files. Questions are
 | How do you configure AWS IAM permissions for Kubernetes service accounts? | Practical | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | How do you secure a publicly exposed API in an on-premises environment? | Advanced | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | What is a web application firewall and how does it protect applications? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+
+## Expansion batch 4
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you harden an AWS load balancer and customize WAF rules? | Practical | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| Where should CI/CD credentials and application secrets be stored? | Intermediate | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| How do you respond when a developer accidentally commits AWS credentials to Git? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- SonarQube integration: [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md)
+- Pipeline security integrations: [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md)
