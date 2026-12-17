@@ -371,3 +371,26 @@ Initial curated classification from eight company interview files. Questions are
 - Architecture and Helm: [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md); [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md)
 - Canary and blue-green: [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md)
 - PV/PVC, CrashLoopBackOff, Pending pods and revision rollback: [TCS/SRE_1.md](../TCS/SRE_1.md)
+
+## Expansion batch 17
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Why use a StatefulSet instead of a Deployment with a PVC for MySQL? | Intermediate | [TCS/SRE_2.md](../TCS/SRE_2.md) |
+| Does a StatefulSet guarantee that a replacement pod runs on the same node? | Intermediate | [TCS/SRE_2.md](../TCS/SRE_2.md) |
+| What happens when a Deployment sharing one PVC scales from one to three replicas? | Advanced | [TCS/SRE_2.md](../TCS/SRE_2.md) |
+| Explain ExternalName and headless Services and their use cases. | Intermediate | [TCS/SRE_2.md](../TCS/SRE_2.md) |
+| Why do Deployment pod names contain a ReplicaSet hash and a generated suffix? | Intermediate | [TCS/SRE_2.md](../TCS/SRE_2.md) |
+| Which Kubernetes components typically run outside pods? | Intermediate | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+| Explain Kubernetes Guaranteed, Burstable and BestEffort QoS classes. | Intermediate | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+| What limitations arise when using EBS volumes with EKS? | Intermediate | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+| Why are application pods normally not scheduled on control-plane nodes? | Intermediate | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+| What is a kubeconfig context and how do you switch between clusters? | Practical | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+| What type of database is etcd and why does Kubernetes use it? | Intermediate | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+| Compare init containers and sidecar containers. | Intermediate | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Architecture and Deployment versus StatefulSet: [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md)
+- Requests, limits, OOM, probes and upgrades: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
+- Production troubleshooting and manifests: [Volkswagen_Group_Digital/DevOps_Engineer.md](../Volkswagen_Group_Digital/DevOps_Engineer.md); [Wipro/DevOps_Engineer_1.md](../Wipro/DevOps_Engineer_1.md)
