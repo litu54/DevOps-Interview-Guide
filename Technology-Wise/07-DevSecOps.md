@@ -97,3 +97,17 @@ Initial curated classification from eight company interview files. Questions are
 - OWASP risks: [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md)
 - SonarQube: [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md)
 - Secure credentials: [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
+
+## Expansion batch 7
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you integrate Okta for application identity and access management? | Intermediate | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
+| How do you secure Spring Boot Actuator endpoints? | Intermediate | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
+| How do you implement dynamic secret rotation in Azure DevOps pipelines? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+| How do you configure Azure Application Gateway with WAF for a sensitive banking application? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
+
+### Additional references for existing questions
+
+- Cloud security and S3 security: [Infosys/SRE.md](../Infosys/SRE.md)
+- Code coverage and secure microservice communication: [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md)
