@@ -166,3 +166,20 @@ Fresh source review: 8/151 files; 102 grouped prompt mappings; 9 additions; 16 n
 | Total | 1315 |
 
 Fresh review: 16/151 files; 218 cumulative grouped prompt mappings. Batch 2: 116 mappings, 9 additions, 28 additional existing-row references. 54 rows lack individual source links. Unmatched historical attributions retained; exhaustive semantic deduplication, frequency refresh and mapping precision checks pending. Next: CGI through Capgemini DevOps Engineer 3.
+
+## Current totals — source-content audit batch 2
+
+| Category | Numbered entries |
+| --- | ---: |
+| 01-AWS | 165 |
+| 02-Terraform | 99 |
+| 03-Jenkins | 60 |
+| 04-Docker | 45 |
+| 05-Kubernetes | 183 |
+| 06-GitOps-ArgoCD | 11 |
+| 07-DevSecOps | 101 |
+| 08-Additional-DevOps-Topics | 643 |
+| Supplementary GitOps | 8 |
+| Total | 1315 |
+
+Fresh source review: 16/151 files; batch 2 coverage record contains 116 grouped mappings. Nine additional numbered entries compared with batch 1. 54 numbered rows lack individual source links. Historical unmatched attributions retained; exhaustive semantic deduplication and attribution verification pending. Next: CGI through Capgemini DevOps Engineer 3.
