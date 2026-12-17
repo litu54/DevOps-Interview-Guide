@@ -41,3 +41,13 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - GitOps drift detection and secure secrets: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
+
+## Expansion batch 9
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare push-based and pull-based GitOps deployment approaches. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Pull-based deployment practice question: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
