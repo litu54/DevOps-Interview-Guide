@@ -1,17 +1,17 @@
 # Technology-wise DevOps interview guide
 
-Curated classification of 677 questions from 151 reviewed company interview files, plus eight supplementary GitOps practice questions. All original interview files have been reviewed across the initial review and 18 batches; question selection is limited to the seven categories. Comprehensive semantic deduplication remains pending. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
+Audited classification of 646 numbered source-derived study groups from 151 reviewed company interview files, plus eight supplementary GitOps practice questions. All original interview files have been reviewed across the initial review and 18 batches; question selection is limited to the seven categories. Selected semantic overlaps and exact duplicate rows have been consolidated; distinct scenarios remain. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
 
 | Technology | Questions |
 | --- | ---: |
-| [AWS](01-AWS.md) | 161 |
-| [Terraform](02-Terraform.md) | 100 |
-| [Jenkins](03-Jenkins.md) | 62 |
-| [Docker](04-Docker.md) | 49 |
-| [Kubernetes](05-Kubernetes.md) | 187 |
+| [AWS](01-AWS.md) | 159 |
+| [Terraform](02-Terraform.md) | 95 |
+| [Jenkins](03-Jenkins.md) | 60 |
+| [Docker](04-Docker.md) | 45 |
+| [Kubernetes](05-Kubernetes.md) | 176 |
 | [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 11 |
-| [DevSecOps](07-DevSecOps.md) | 107 |
-| Total | 677 |
+| [DevSecOps](07-DevSecOps.md) | 100 |
+| Total | 646 |
 
 The GitOps file also contains eight separately labeled supplementary questions.
 
@@ -62,3 +62,7 @@ Initial review: Amazon/DevOps_Consultant_1.md, Amazon/DevOps_Consultant_2.md, Ac
 Batch 1 exact paths: AMEX/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md, Amadeus_Labs/SRE.md.
 
 Directory tree: 151 original interview Markdown files (root README excluded). Review log matched 151 paths. Missing: none. Comprehensive semantic deduplication and source-link audit remain pending. Original files preserved.
+
+## Final quality audit
+
+All seven files reorganized by subtopic and numbered continuously within each technology. 677 source-derived rows before audit; 646 study groups after consolidation; eight supplementary GitOps prompts retained separately. Total study entries: 654. Merged groups can contain multiple related prompts; counts refer to rows, not individual interrogative sentences. Difficulty standardized to Basic, Intermediate and Advanced (former Practical mapped to Intermediate). All 996 relative source-link occurrences checked against original main tree; invalid targets: 0. This validates paths, not individual attribution accuracy. Initial category-level references and additional topic-level references remain separately labeled. Frequently referenced groups use distinct company folders explicitly linked to a row, not comprehensive interview frequency. Selected semantic merges completed; residual overlap across technologies and supplementary prompts may remain. Original company files unchanged; no merge into main.
