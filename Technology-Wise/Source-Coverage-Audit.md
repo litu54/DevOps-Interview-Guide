@@ -305,3 +305,178 @@ Reviewer-selected grouped mappings; unmatched historical attributions retained. 
 | Stateless data | [05-Kubernetes #40](05-Kubernetes.md) |
 | Entra ID AKS | [07-DevSecOps #3](07-DevSecOps.md) |
 
+
+## Batch 3
+
+Grouped reviewer mappings; headings and answer suggestions excluded. Ambiguous source fragments retained. Historical unmatched references not removed; semantic equivalence and cross-category duplicates require further review.
+
+### [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| pipeline speed | [03-Jenkins #8](03-Jenkins.md) |
+| checkout credentials | [03-Jenkins #9](03-Jenkins.md) |
+| shared variables | [03-Jenkins #10](03-Jenkins.md) |
+| reference variables | [03-Jenkins #10](03-Jenkins.md) |
+| agent | [03-Jenkins #6](03-Jenkins.md) |
+| sample Dockerfile | [04-Docker #2](04-Docker.md) |
+| personal DB connection | [05-Kubernetes #96](05-Kubernetes.md) |
+| missing DB logs | [08-Additional-DevOps-Topics #410](08-Additional-DevOps-Topics.md) |
+| CVEs | [07-DevSecOps #68](07-DevSecOps.md) |
+| production CVEs | [07-DevSecOps #68](07-DevSecOps.md) |
+| five tools | [07-DevSecOps #68](07-DevSecOps.md) |
+| multi-stage Dockerfile | [04-Docker #2](04-Docker.md) |
+| detailed stages | [03-Jenkins #6](03-Jenkins.md) |
+
+### [CMT/SRE.md](../CMT/SRE.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| AWS services used | [01-AWS #166](01-AWS.md) |
+| HA fault tolerant design | [01-AWS #167](01-AWS.md) |
+| DNS | [08-Additional-DevOps-Topics #606](08-Additional-DevOps-Topics.md) |
+| TCP UDP | [08-Additional-DevOps-Topics #607](08-Additional-DevOps-Topics.md) |
+| IPv4 IPv6 | [08-Additional-DevOps-Topics #50](08-Additional-DevOps-Topics.md) |
+| PID | [08-Additional-DevOps-Topics #67](08-Additional-DevOps-Topics.md) |
+| Linux outage | [08-Additional-DevOps-Topics #474](08-Additional-DevOps-Topics.md) |
+| production incidents | [08-Additional-DevOps-Topics #57](08-Additional-DevOps-Topics.md) |
+| Kubernetes architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| Terraform structure | [02-Terraform #23](02-Terraform.md) |
+| ECS Fargate EKS HA | [01-AWS #167](01-AWS.md) |
+| ALB NLB | [01-AWS #136](01-AWS.md) |
+| web metrics | [08-Additional-DevOps-Topics #69](08-Additional-DevOps-Topics.md) |
+| daily automation | [08-Additional-DevOps-Topics #464](08-Additional-DevOps-Topics.md) |
+| EC2 metrics | [01-AWS #168](01-AWS.md) |
+| SQS slowness | [01-AWS #138](01-AWS.md) |
+| HA best practices | [08-Additional-DevOps-Topics #70](08-Additional-DevOps-Topics.md) |
+
+### [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| connection drain | [01-AWS #139](01-AWS.md) |
+| Azure backend state | [02-Terraform #7](02-Terraform.md) |
+| private VM | [08-Additional-DevOps-Topics #68](08-Additional-DevOps-Topics.md) |
+| app outage with networking fine | [08-Additional-DevOps-Topics #608](08-Additional-DevOps-Topics.md) |
+| LB types | [01-AWS #165](01-AWS.md) |
+| Azure gateway | [08-Additional-DevOps-Topics #225](08-Additional-DevOps-Topics.md) |
+| HTTP 503 | [08-Additional-DevOps-Topics #605](08-Additional-DevOps-Topics.md) |
+
+### [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| state management | [02-Terraform #6](02-Terraform.md) |
+| two tier | [01-AWS #121](01-AWS.md) |
+| subnet NACL | [01-AWS #13](01-AWS.md) |
+| NAT IGW | [01-AWS #12](01-AWS.md) |
+| downstream pipeline (source repeats B) | [03-Jenkins #11](03-Jenkins.md) |
+| network policy | [05-Kubernetes #7](05-Kubernetes.md) |
+| cluster role binding | [05-Kubernetes #147](05-Kubernetes.md) |
+| manual drift | [02-Terraform #1](02-Terraform.md) |
+| DaemonSet StatefulSet | [05-Kubernetes #37](05-Kubernetes.md) |
+| VPC networking | [01-AWS #169](01-AWS.md) |
+| private instance traffic | [01-AWS #9](01-AWS.md) |
+
+### [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| daily tasks | [08-Additional-DevOps-Topics #321](08-Additional-DevOps-Topics.md) |
+| image size | [04-Docker #11](04-Docker.md) |
+| CI/CD | [08-Additional-DevOps-Topics #357](08-Additional-DevOps-Topics.md) |
+| Kubernetes experience | [08-Additional-DevOps-Topics #321](08-Additional-DevOps-Topics.md) |
+| microservice manifests | [05-Kubernetes #8](05-Kubernetes.md) |
+| ingress egress rules | [08-Additional-DevOps-Topics #128](08-Additional-DevOps-Topics.md) |
+| Terraform integration | [08-Additional-DevOps-Topics #321](08-Additional-DevOps-Topics.md) |
+| destroy refresh | [02-Terraform #71](02-Terraform.md) |
+| prevent destroy | [02-Terraform #72](02-Terraform.md) |
+| cost | [08-Additional-DevOps-Topics #72](08-Additional-DevOps-Topics.md) |
+| Python list | [08-Additional-DevOps-Topics #475](08-Additional-DevOps-Topics.md) |
+| Ansible experience | [08-Additional-DevOps-Topics #8](08-Additional-DevOps-Topics.md) |
+| slow playbook | [08-Additional-DevOps-Topics #10](08-Additional-DevOps-Topics.md) |
+| Tower | [08-Additional-DevOps-Topics #11](08-Additional-DevOps-Topics.md) |
+
+### [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| pod memory | [05-Kubernetes #74](05-Kubernetes.md) |
+| Azure parameters | [08-Additional-DevOps-Topics #226](08-Additional-DevOps-Topics.md) |
+| AZ physical layout | [01-AWS #122](01-AWS.md) |
+| private MySQL Key Vault | [07-DevSecOps #23](07-DevSecOps.md) |
+| fetch pull | [08-Additional-DevOps-Topics #429](08-Additional-DevOps-Topics.md) |
+| git add internals | [08-Additional-DevOps-Topics #431](08-Additional-DevOps-Topics.md) |
+
+### [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| playbook | [08-Additional-DevOps-Topics #6](08-Additional-DevOps-Topics.md) |
+| installation | [08-Additional-DevOps-Topics #12](08-Additional-DevOps-Topics.md) |
+| users groups | [08-Additional-DevOps-Topics #65](08-Additional-DevOps-Topics.md) |
+| parameters | [08-Additional-DevOps-Topics #66](08-Additional-DevOps-Topics.md) |
+| roles | [08-Additional-DevOps-Topics #13](08-Additional-DevOps-Topics.md) |
+| templates | [08-Additional-DevOps-Topics #13](08-Additional-DevOps-Topics.md) |
+| templates vs roles | [08-Additional-DevOps-Topics #13](08-Additional-DevOps-Topics.md) |
+| Galaxy | [08-Additional-DevOps-Topics #14](08-Additional-DevOps-Topics.md) |
+| encrypt | [08-Additional-DevOps-Topics #15](08-Additional-DevOps-Topics.md) |
+| execute vault | [08-Additional-DevOps-Topics #15](08-Additional-DevOps-Topics.md) |
+| env passwords | [08-Additional-DevOps-Topics #16](08-Additional-DevOps-Topics.md) |
+| encrypted MySQL dump | [08-Additional-DevOps-Topics #17](08-Additional-DevOps-Topics.md) |
+| exclude DB host | [08-Additional-DevOps-Topics #409](08-Additional-DevOps-Topics.md) |
+| shutdown | [08-Additional-DevOps-Topics #18](08-Additional-DevOps-Topics.md) |
+| reduce RDBMS time | [08-Additional-DevOps-Topics #19](08-Additional-DevOps-Topics.md) |
+| Ansible file | [08-Additional-DevOps-Topics #19](08-Additional-DevOps-Topics.md) |
+| verbosity | [08-Additional-DevOps-Topics #20](08-Additional-DevOps-Topics.md) |
+| inventory | [08-Additional-DevOps-Topics #21](08-Additional-DevOps-Topics.md) |
+| architecture | [05-Kubernetes #136](05-Kubernetes.md) |
+| apply | [05-Kubernetes #149](05-Kubernetes.md) |
+| deployment YAML | [05-Kubernetes #8](05-Kubernetes.md) |
+| labels annotations | [05-Kubernetes #148](05-Kubernetes.md) |
+| external traffic | [05-Kubernetes #22](05-Kubernetes.md) |
+| controller manager | [05-Kubernetes #136](05-Kubernetes.md) |
+| affinity anti-affinity | [05-Kubernetes #66](05-Kubernetes.md) |
+| dependent pods | [05-Kubernetes #150](05-Kubernetes.md) |
+| taints tolerations | [05-Kubernetes #67](05-Kubernetes.md) |
+| worker taint | [05-Kubernetes #67](05-Kubernetes.md) |
+| resource limits | [05-Kubernetes #70](05-Kubernetes.md) |
+| blue green | [05-Kubernetes #4](05-Kubernetes.md) |
+| canary | [05-Kubernetes #9](05-Kubernetes.md) |
+| CSI | [05-Kubernetes #41](05-Kubernetes.md) |
+| Lambda Step Functions | [01-AWS #86](01-AWS.md) |
+| scaling policies | [01-AWS #87](01-AWS.md) |
+| target probe | [01-AWS #123](01-AWS.md) |
+| AWS role | [07-DevSecOps #4](07-DevSecOps.md) |
+| service account role | [07-DevSecOps #4](07-DevSecOps.md) |
+| end to end service account | [07-DevSecOps #4](07-DevSecOps.md) |
+| service account secret | [07-DevSecOps #35](07-DevSecOps.md) |
+| static dynamic storage | [05-Kubernetes #42](05-Kubernetes.md) |
+| label error | [05-Kubernetes #98](05-Kubernetes.md) |
+
+### [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md)
+
+| Source prompt / unit | Target study group |
+| --- | --- |
+| NAT IGW | [01-AWS #12](01-AWS.md) |
+| Pending | [05-Kubernetes #97](05-Kubernetes.md) |
+| RDS standby replica | [01-AWS #45](01-AWS.md) |
+| RDS experience | [08-Additional-DevOps-Topics #73](08-Additional-DevOps-Topics.md) |
+| one user | [01-AWS #46](01-AWS.md) |
+| RDS placement | [01-AWS #170](01-AWS.md) |
+| engine upgrade | [01-AWS #47](01-AWS.md) |
+| cross account IAM | [01-AWS #140](01-AWS.md) |
+| cross account VPC | [01-AWS #140](01-AWS.md) |
+| EC2 region migration | [01-AWS #88](01-AWS.md) |
+| IP exhaustion | [01-AWS #14](01-AWS.md) |
+| extend CIDR | [01-AWS #14](01-AWS.md) |
+| old instance connectivity | [01-AWS #14](01-AWS.md) |
+| provisioners | [02-Terraform #48](02-Terraform.md) |
+| unlock | [02-Terraform #8](02-Terraform.md) |
+| import EC2 | [02-Terraform #5](02-Terraform.md) |
+| resources (fragment) | [02-Terraform #9](02-Terraform.md) |
+| services | [05-Kubernetes #151](05-Kubernetes.md) |
+| block node scheduling | [05-Kubernetes #67](05-Kubernetes.md) |
+| PVC | [05-Kubernetes #39](05-Kubernetes.md) |
+| import vs data source | [02-Terraform #9](02-Terraform.md) |
+
