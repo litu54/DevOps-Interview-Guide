@@ -11,7 +11,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 1 | Does S3 require a VPC? | Beginner | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 2 | Can a NAT Gateway be created in a private subnet? | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 3 | How do users access applications deployed in private subnets? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
-| 4 | How does traffic flow from Route 53 to backend pods? | Advanced | Category-level (see below) |
+| 4 | How does traffic flow from Route 53 to backend pods? | Advanced | Category-level (see below); [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
 | 5 | How do you migrate an application from a public EC2 instance to private subnets with HTTPS and high availability? How do you migrate an EC2 application from public to private subnets without downtime and with a rollback plan? | Advanced | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
 | 6 | Compare public and private hosted zones. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 7 | How do you configure a highly available VPC? | Intermediate | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
@@ -36,7 +36,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 26 | How do you securely access an RDS database in a private subnet? Exclude NAT gateways, NAT instances and bastion hosts in this scenario. | Intermediate | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 27 | How do you configure DNS failover when an endpoint becomes unreachable? | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
 | 28 | When would you attach an additional network interface to an EC2 instance? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
-| 29 | How do you securely access S3 from EC2 using an instance role and a VPC endpoint? Clarify that S3 is not deployed inside an EC2 subnet. | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
+| 29 | How do you securely access S3 from EC2 using an instance role and a VPC endpoint? Clarify that S3 is not deployed inside an EC2 subnet. Include uploading files generated daily by an EC2 script. | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
 | 30 | How do you patch EC2 instances in private subnets without exposing them publicly? | Intermediate | [Infosys/SRE.md](../Infosys/SRE.md) |
 | 31 | How do you allow VPC A to initiate connections to VPC B while preventing B from initiating connections to A? | Advanced | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
 | 32 | How does Route 53 latency-based routing work? | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
@@ -315,3 +315,9 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 | 176 | Compare an AWS Transit Gateway with a VPC itself, rather than VPC peering. | Beginner | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
 | 177 | Describe what you implemented using Lambda and API Gateway in your project. | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 178 | Can an AWS CodeBuild buildspec be reused? Explain the context and constraints (source mentions Terraform). | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+
+## Source-content audit additions — Batch 7
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 179 | Describe how you deploy applications on AWS, including supporting services used with EKS. | Intermediate | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
