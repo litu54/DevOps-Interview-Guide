@@ -201,3 +201,21 @@ Initial curated classification from eight company interview files. Questions are
 
 - Node.js build, image push and Kubernetes deployment: [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md)
 - Pipeline failure investigation: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
+
+## Expansion batch 16
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you trigger a Jenkins pipeline only after a specified number of commits have been pushed? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+| What is Jenkins Blue Ocean? | Basic | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
+| How do you configure a Jenkins pipeline for a Flask application? | Practical | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
+| Compare AWS CodePipeline and Jenkins and explain when to choose each. | Intermediate | [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md) |
+| How do you design a CI/CD pipeline for both cloud and on-premises deployments? | Advanced | [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md) |
+| How do you integrate Jenkins monitoring with Nagios? | Practical | [TCS/DevOps_Engineer_1.md](../TCS/DevOps_Engineer_1.md) |
+
+### Additional references for existing questions
+
+- Pipeline optimization and security: [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md)
+- Environment variables, feature branches and deployment verification: [Synechron/DevOps_Engineer_3.md](../Synechron/DevOps_Engineer_3.md)
+- Artifact publishing: [TCS/DevOps_Engineer_1.md](../TCS/DevOps_Engineer_1.md)
+- Approvals and environment promotion: [TCS/DevOps_Engineer_2.md](../TCS/DevOps_Engineer_2.md)
