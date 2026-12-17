@@ -28,7 +28,7 @@ All original interview files remain authoritative. This companion index includes
 | 4 | How do you share custom plugins across roles? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
 | 5 | How do you use conditionals to make roles cloud-agnostic? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
 | 6 | How do you deploy an application to 100 servers using Ansible? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
-| 7 | Explain Ansible, its architecture and playbooks. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+| 7 | Explain Ansible, its architecture and playbooks. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 8 | Write an Ansible playbook to install Docker on nodes. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
 
 ### Linux, scripting and Python
@@ -105,7 +105,7 @@ All original interview files remain authoritative. This companion index includes
 | 34 | How do you analyze logs across 100 applications? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 35 | Which monitoring agents have you deployed and for which customers? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 36 | Compare monitoring and observability. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
-| 37 | How do you identify the root cause of a cloud application outage? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 37 | How do you identify the root cause of a cloud application outage? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md); [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 38 | Describe your alerting, logging and incident resolution experience. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 40 | How do you configure dashboards and alerts using the four golden signals? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
@@ -120,7 +120,7 @@ All original interview files remain authoritative. This companion index includes
 | No. | Question | Sources |
 | --- | --- | --- |
 | 46 | Which Linux command mounts a filesystem? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
-| 47 | Compare IPv4 and IPv6; explain IPv4 address ranges. | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 47 | Compare IPv4 and IPv6; explain IPv4 address ranges. | [Akamai/SRE.md](../Akamai/SRE.md); [CMT/SRE.md](../CMT/SRE.md) |
 | 48 | Write a script to validate an IPv4 address. | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 49 | Find files larger than 1 GB using Unix commands. | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 50 | Find the keyword ERROR in a text file using a case-insensitive search. | [Akamai/SRE.md](../Akamai/SRE.md) |
@@ -141,13 +141,13 @@ All original interview files remain authoritative. This companion index includes
 | 60 | Write a Python function returning job IDs with FAILED status from a list of job-log dictionaries. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
 | 61 | What are the results of Python 5/2 and 5//2? | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 62 | Given a = [0] and b = {0}, what happens when evaluating a[0] and b[0]? | [Akamai/SRE.md](../Akamai/SRE.md) |
-| 63 | Describe scripting tools you have used and an automation you implemented. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 63 | Describe scripting tools you have used and an automation you implemented. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [CMT/SRE.md](../CMT/SRE.md) |
 
 ### Ansible
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 64 | Describe your Ansible experience and use cases. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 64 | Describe your Ansible experience and use cases. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
 | 65 | Which tool automates configuration management and deployment across VMs and containers? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 66 | Which Ansible module ensures a package such as nginx is installed on a new server? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 
@@ -157,16 +157,16 @@ All original interview files remain authoritative. This companion index includes
 | --- | --- | --- |
 | 67 | Explain your branching strategy, why it was chosen, and how it supports environments, releases and hotfixes. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
 | 68 | Explain CI/CD briefly. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
-| 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
 
 ### Behavioral and architecture
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
 | 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
-| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [CMT/SRE.md](../CMT/SRE.md) |
 | 74 | Describe infrastructure changes, optimizations and challenges you handled. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 75 | Describe your experience across Dev, QA and Prod. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
@@ -192,7 +192,7 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 | 87 | Explain Linux machine or process states (source wording is ambiguous). | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 88 | What happens behind the scenes when you enter google.com in a browser? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 89 | What information does the Linux top command display? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
-| 90 | Under what circumstances does an application return HTTP 503? | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 90 | Under what circumstances does an application return HTTP 503, and how do you troubleshoot it? | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 
 ### Monitoring and SRE
 
@@ -212,7 +212,7 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 95 | Compare git pull and git fetch. | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 95 | Compare git pull and git fetch, including their internal operations. | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
 | 96 | Which Git commands stage, commit and push a locally modified file to a remote repository? | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | 97 | Explain the stages of a CI/CD pipeline. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 98 | Describe a CI/CD pipeline you built independently. | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
@@ -237,6 +237,72 @@ Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_La
 | 102 | What happens to sticky-session data when a pod fails, and how can an external session store help? | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 
 Reviewed paths: Amadeus_Labs/SRE.md, Amazon/DevOps_Consultant_1.md, Amazon/DevOps_Consultant_2.md, Arrise_Solutions/DevOps_Engineer.md, Aspire/DevOps_Engineer.md, BMW_TechWorks/DevOps_Engineer.md, Belcan/DevOps_Engineer.md, Blue_Yonder/DevOps_Engineer.md. Six existing rows received additional source references; stash/pop variant consolidated. Linux states wording retained as ambiguous. Technical questions already represented in the original categories were not intentionally repeated; cross-category overlap remains subject to final audit.
+
+## Additional extraction batch 3
+
+### Ansible
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 103 | How do you troubleshoot an Ansible playbook that runs for two to three hours? | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| 104 | What is Ansible Tower? | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| 105 | How do you install Ansible on Ubuntu and Red Hat and start services? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 106 | How do you create three users and map them to prod, task and QA groups in one task? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 107 | How do you include and pass parameters in a playbook? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 108 | What are Ansible roles, and how do they differ from templates? What are templates used for? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 109 | How do you initialize a role and publish it to Ansible Galaxy? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 110 | How do you encrypt a playbook with Ansible Vault and execute an encrypted file? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 111 | How do you use environment variables for passwords in Ansible? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 112 | How do you create a MySQL dump using an Ansible playbook with encrypted data or credentials? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 113 | How do you execute a playbook on all database servers except one? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 114 | How do you shut down servers using an Ansible ad-hoc command? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 115 | How do you reduce execution time on RDBMS servers using Ansible? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 116 | How do you increase Ansible debug verbosity? | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 117 | Compare static and dynamic Ansible inventories. | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+
+### Linux and networking
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 118 | What is DNS? | [CMT/SRE.md](../CMT/SRE.md) |
+| 119 | Compare TCP and UDP. | [CMT/SRE.md](../CMT/SRE.md) |
+| 120 | What is a process ID (PID)? | [CMT/SRE.md](../CMT/SRE.md) |
+| 121 | Which Linux commands do you use to troubleshoot a system outage? | [CMT/SRE.md](../CMT/SRE.md) |
+| 122 | How do you access a VM with only a private IP address? | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
+
+### Monitoring and SRE
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 123 | How do you troubleshoot database logs that are not being written? | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
+| 124 | Which web and application server metrics indicate high availability? | [CMT/SRE.md](../CMT/SRE.md) |
+| 125 | Which best practices keep systems highly available? | [CMT/SRE.md](../CMT/SRE.md) |
+| 126 | How do you troubleshoot a web application outage when networking and ports are already verified? | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
+
+### Azure and CI/CD
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 127 | What is Azure Application Gateway and how does it handle HTTP and HTTPS encryption? | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
+| 128 | How do you pass variables and parameterize an Azure pipeline? | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
+
+### Git and Python
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 129 | What happens internally in the Git object database and index when git add runs? | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
+| 130 | Write Python code to separate strings starting with a or b, using the example abc, vca, abc, bca. | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+
+### Architecture and experience
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 131 | How would you design a two-tier application architecture? | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| 132 | Describe your day-to-day DevOps tasks and Kubernetes and Terraform integration experience. | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| 133 | Describe cost optimization you implemented in your project. | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| 134 | Have you provisioned RDS yourself or only managed existing instances? | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+
+Reviewed paths: CGI/DevOps_Engineer.md, CMT/SRE.md, CTS/DevOps_Engineer_1.md, CTS/DevOps_Engineer_2.md, CTS/DevOps_Engineer_3.md, Capgemini/DevOps_Engineer_1.md, Capgemini/DevOps_Engineer_2.md, Capgemini/DevOps_Engineer_3.md. Ten existing entries received additional references. Related Ansible variants consolidated; ambiguous encrypted MySQL dump wording retained. Questions already represented in the original seven categories were not intentionally repeated. Final cross-category audit pending.
 
 ## Complete original interview source index
 
