@@ -215,3 +215,15 @@ Initial curated classification from eight company interview files. Questions are
 - Remote state management: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
 - EC2 provisioning: [Others/DevOps_Engineer_2.md](../Others/DevOps_Engineer_2.md)
 - CloudFormation comparison: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
+
+## Expansion batch 13
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Write Terraform configuration to create multiple S3 buckets. | Practical | [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md) |
+| Write Terraform configuration for EC2 with a custom security group and user data. | Practical | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
+
+### Additional references for existing questions
+
+- State and dependency lock file: [Others/DevOps_Engineer_6.md](../Others/DevOps_Engineer_6.md)
+- State conflicts and locking: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
