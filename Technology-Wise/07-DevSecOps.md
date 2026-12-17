@@ -233,3 +233,22 @@ Initial curated classification from eight company interview files. Questions are
 - Sensitive S3 data protection: [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md)
 - Security groups, NACLs and AWS security: [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md)
 - Jenkins secret storage: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
+
+## Expansion batch 15
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you automate certificate request and conversion workflows involving CSR, CER and PFX files? | Practical | [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md) |
+| How do you maintain patched and vulnerability-scanned base images? | Practical | [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
+| How do you grant an EKS pod least-privilege access to an S3 bucket? | Practical | [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md) |
+| How do you detect and remediate hardcoded passwords committed to a repository through CI security controls? | Advanced | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| How do you protect an API Gateway endpoint? | Practical | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| How does IAM evaluate conflicting explicit Allow and Deny statements? | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+| How do you retrieve AWS Secrets Manager secrets using Python and protect them with encryption and access controls? | Practical | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Private database access and pipeline secrets: [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md)
+- EBS encryption: [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md)
+- AKS endpoint protection and TLS storage: [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md)
+- Managed versus inline IAM policies: [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md)
