@@ -160,3 +160,19 @@ Initial curated classification from eight company interview files. Questions are
 - Service control policies: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
 - TLS management: [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md)
 - Least privilege: [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md)
+
+## Expansion batch 11
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare AWS Secrets Manager and Systems Manager Parameter Store. | Intermediate | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| Compare long-lived IAM user credentials, GitHub Actions OIDC roles and Terraform workload identity federation. | Advanced | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| Compare Azure managed identities and service principals. | Intermediate | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+
+### Additional references for existing questions
+
+- Jenkins secrets and TLS renewal: [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md)
+- Kubernetes hardening: [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md)
+- AWS security best practices: [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md)
+- S3 bucket policies: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md)
+- IAM and pipeline credentials: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
