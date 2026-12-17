@@ -69,6 +69,8 @@ All seven files reorganized by subtopic and numbered continuously within each te
 
 ## Additional DevOps topics
 
-[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 79 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
+[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 102 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
 
 Additional extraction batch 1: 8/151 files reviewed in this pass; 48 entries added, 79 total additional entries (including 31 seed entries). Reviewed: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md. Next: Amadeus_Labs/SRE.md onward.
+
+Additional extraction batch 2: 16/151 files reviewed in this pass; 23 entries added, 102 total additional entries. Six existing rows received source references. Reviewed: Amadeus_Labs/SRE.md, Amazon/DevOps_Consultant_1.md, Amazon/DevOps_Consultant_2.md, Arrise_Solutions/DevOps_Engineer.md, Aspire/DevOps_Engineer.md, BMW_TechWorks/DevOps_Engineer.md, Belcan/DevOps_Engineer.md, Blue_Yonder/DevOps_Engineer.md. Next: CGI/DevOps_Engineer.md onward.
