@@ -202,3 +202,16 @@ Initial curated classification from eight company interview files. Questions are
 
 - Dockerfile and CMD versus ENTRYPOINT: [Synechron/DevOps_Engineer_1.md](../Synechron/DevOps_Engineer_1.md)
 - ADD versus COPY and Compose versus Kubernetes: [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md)
+
+## Expansion batch 17
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare Docker bind mounts and managed volumes. | Intermediate | [TCS/SRE_2.md](../TCS/SRE_2.md); [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md) |
+| What is the default Docker network when running a standalone container? | Intermediate | [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- COPY versus ADD, layer caching and image size: [TCS/SRE_2.md](../TCS/SRE_2.md); [Wipro/DevOps_Engineer_1.md](../Wipro/DevOps_Engineer_1.md)
+- Networking and image versus container: [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md)
+- Port publishing: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
