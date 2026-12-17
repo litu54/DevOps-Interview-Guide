@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 100. Difficulty: Basic, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 100. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Identity and permissions
 
@@ -41,7 +41,7 @@ Audited question groups: 100. Difficulty: Basic, Intermediate, Advanced; Practic
 | 26 | How do you rotate Azure Key Vault secrets and PFX certificates used by Application Gateway and AKS ingress? | Advanced | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 27 | How do you pass AWS Secrets Manager secrets securely to a CI/CD pipeline? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 28 | How do you integrate Azure Key Vault with Jenkins or Azure Pipelines? | Intermediate | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
-| 29 | What is a personal access token and how should it be secured? | Basic | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
+| 29 | What is a personal access token and how should it be secured? | Beginner | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
 | 30 | How do you implement dynamic secret rotation in Azure DevOps pipelines? | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 31 | How do you manage AWS certificate renewal and respond to certificate expiration? | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
 | 32 | How do you issue and manage TLS certificates for multiple subdomains? | Intermediate | [Morgan_Stanley/Release_Engineer.md](../Morgan_Stanley/Release_Engineer.md) |
@@ -116,7 +116,7 @@ Audited question groups: 100. Difficulty: Basic, Intermediate, Advanced; Practic
 | 91 | How do you secure and audit an S3 bucket accidentally made public? | Advanced | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
 | 92 | How do you authenticate Jenkins securely to a container registry? | Intermediate | [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md) |
 | 93 | How do you provide an external vendor access to an AWS-hosted dashboard without requiring their own AWS account? | Intermediate | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
-| 94 | Compare HTTP and HTTPS from a transport security perspective. | Basic | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
+| 94 | Compare HTTP and HTTPS from a transport security perspective. | Beginner | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
 | 95 | How do you restrict public access to standalone or GKE load balancers? | Intermediate | [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
 | 96 | How do you respond when a developer accidentally makes a private subnet public? | Advanced | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
 | 97 | How do you protect an API Gateway endpoint? | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
@@ -182,10 +182,10 @@ Audited question groups: 100. Difficulty: Basic, Intermediate, Advanced; Practic
 
 ## Frequently referenced question groups
 
-Counts reflect distinct company folders in explicit row references only, not interview frequency across the entire repository.
+Candidate distinct company-folder counts from explicit links only; not verified interview frequency.
 
-- How do TLS certificates authenticate and secure communication between a client and server? Explain the TLS handshake. — 3 companies
-- How do you configure AWS IAM permissions for Kubernetes service accounts? How do you grant an EKS pod least-privilege access to an S3 bucket? How do you configure an EKS workload identity to access both S3 and Lambda with least privilege? — 3 companies
-- How have you used HashiCorp Vault for secrets management? How do you store and retrieve secrets in HashiCorp Vault, and what authentication methods and injectors are available? — 2 companies
-- How do you respond when a developer accidentally commits AWS credentials to Git? How do you detect and remediate hardcoded passwords committed to a repository through CI security controls? — 2 companies
-- How do you write a least-privilege IAM policy allowing only EC2 start and stop operations? — 2 companies
+- How do you configure AWS IAM permissions for Kubernetes service accounts? How do you grant an EKS pod least-privilege access to an S3 bucket? How do you configure an EKS workload identity to access both S3 and Lambda with least privilege? — 3 company folders
+- How do TLS certificates authenticate and secure communication between a client and server? Explain the TLS handshake. — 3 company folders
+- How have you used HashiCorp Vault for secrets management? How do you store and retrieve secrets in HashiCorp Vault, and what authentication methods and injectors are available? — 2 company folders
+- How do you write a least-privilege IAM policy allowing only EC2 start and stop operations? — 2 company folders
+- How do you respond when a developer accidentally commits AWS credentials to Git? How do you detect and remediate hardcoded passwords committed to a repository through CI security controls? — 2 company folders
