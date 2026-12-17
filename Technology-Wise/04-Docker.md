@@ -1,0 +1,26 @@
+# Docker interview questions
+
+[Back to technology index](README.md)
+
+Initial curated classification from eight company interview files. Questions are paraphrased and consolidated; difficulty labels are editorial estimates. Sources below are category-level references, not individual question attributions.
+
+| No. | Question | Difficulty |
+| --- | --- | --- |
+| 1 | What is the difference between CMD and ENTRYPOINT? | Basic |
+| 2 | Write a three-stage Dockerfile. | Practical |
+| 3 | How are Docker image layers created? | Intermediate |
+| 4 | What happens to intermediate images in a multi-stage build? | Advanced |
+| 5 | What happens when multiple CMD or ENTRYPOINT instructions are defined? | Intermediate |
+| 6 | How do you pass environment variables during Docker builds? | Practical |
+| 7 | How do you build, tag and push an image to Docker Hub? | Practical |
+| 8 | What is the difference between COPY and RUN? | Basic |
+| 9 | How do you manage container images during CI? | Intermediate |
+| 10 | How do you scan Docker images during build and at registry level? | Advanced |
+
+## Source files
+
+- [Deloitte — DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md)
+- [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
+- [Virtusa — Tech_Lead.md](../Virtusa/Tech_Lead.md)
+- [Amazon — DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md)
+- [Amazon — DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md)
