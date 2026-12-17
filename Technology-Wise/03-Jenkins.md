@@ -13,7 +13,7 @@ Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Pract
 | 3 | What is a webhook, and how is it used in CI/CD? | Beginner | Category-level (see below) |
 | 4 | How do you configure branch-specific deployments? | Intermediate | Category-level (see below) |
 | 5 | How do you configure a Jenkins multibranch pipeline, and why choose it over a normal SCM pipeline? | Intermediate | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
-| 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. Explain the agent and detailed CI/CD stages. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 7 | What are the different ways to trigger a Jenkins pipeline? | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | 8 | How would you reduce a Jenkins pipeline runtime from one hour to twenty minutes? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 9 | Write a Jenkins checkout stage using Git credentials. | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
