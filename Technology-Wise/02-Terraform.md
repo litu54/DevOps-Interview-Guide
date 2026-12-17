@@ -134,3 +134,18 @@ Initial curated classification from eight company interview files. Questions are
 
 - Resource configuration and modules: [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md)
 - Terraform provisioning and usage: [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md); [Infosys/SRE.md](../Infosys/SRE.md)
+
+## Expansion batch 8
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you onboard a large manually provisioned production infrastructure into Terraform without unintended changes? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| What happens when the middle element of a list used with count is removed, and how can for_each prevent unwanted replacement? | Advanced | [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md) |
+| Write Terraform configuration to deploy an AWS Lambda function. | Practical | [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md) |
+| How do you configure S3 lifecycle retention for Terraform state versions without expiring active state? | Advanced | [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md) |
+
+### Additional references for existing questions
+
+- Remote state security and locking: [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md); [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
+- Drift, state recovery, workspaces, provisioners and CI/CD: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
+- Reusable modules and count versus for_each: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
