@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 176. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Networking and traffic
 
@@ -114,7 +114,7 @@ Audited question groups: 176. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 91 | What is a PodDisruptionBudget? | Intermediate | Category-level (see below) |
-| 92 | Explain Helm chart folder structure. | Intermediate | Category-level (see below) |
+| 92 | Explain Helm chart folder structure. Describe chart contents and integration in your project. | Intermediate | Category-level (see below); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 93 | How do you securely inject secrets into Helm charts? | Advanced | Category-level (see below) |
 | 94 | How does `kubectl rollout undo` work internally? How do you roll back a Deployment to a specific revision using kubectl? | Advanced | Category-level (see below); [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md) |
 | 95 | Can a pod run with runAsNonRoot set to true and runAsUser set to 0? | Advanced | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
@@ -163,12 +163,12 @@ Audited question groups: 176. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 136 | Explain Kubernetes control plane components. | Beginner | Category-level (see below) |
-| 137 | How do you troubleshoot CrashLoopBackOff? | Intermediate | Category-level (see below) |
+| 136 | Explain Kubernetes control plane components. Explain worker components as well as control plane components and their uses. | Beginner | Category-level (see below); [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
+| 137 | How do you troubleshoot CrashLoopBackOff? | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 138 | How do you troubleshoot ImagePullBackOff? | Intermediate | Category-level (see below) |
 | 139 | How do you upgrade an EKS cluster without downtime? | Advanced | Category-level (see below) |
-| 140 | How do you configure RBAC in EKS? | Intermediate | Category-level (see below) |
-| 141 | Explain rolling updates, maxSurge and maxUnavailable. | Intermediate | Category-level (see below) |
+| 140 | How do you configure RBAC in EKS? | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
+| 141 | Explain rolling updates, maxSurge and maxUnavailable. Explain how rolling updates reduce deployment downtime. | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 142 | What are Kubernetes operators? | Advanced | Category-level (see below) |
 | 143 | How do you respond to control plane or worker node failure? | Advanced | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 144 | How does Kubernetes API endpoint authentication work? | Intermediate | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
@@ -204,6 +204,15 @@ Audited question groups: 176. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 174 | Explain ExternalName and headless Services and their use cases. | Intermediate | [TCS/SRE_2.md](../TCS/SRE_2.md) |
 | 175 | What is a kubeconfig context and how do you switch between clusters? | Intermediate | [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md) |
 | 176 | What prerequisites and infrastructure decisions are needed when migrating a monolith to Kubernetes microservices? | Advanced | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+
+## Source-content audit additions — Batch 1
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 177 | How do Kubernetes resource requests and limits ensure pods receive appropriate resources? (Original assessment wording is ambiguous.) | Intermediate | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+| 178 | What is defined in a Helm values.yaml file? | Beginner | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 179 | How do you troubleshoot a failing or terminating application pod in GKE during deployment? | Advanced | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 180 | Describe how you optimized Kubernetes deployment configurations and your role. | Advanced | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 
 ## Initial category-level sources
 
