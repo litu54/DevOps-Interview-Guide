@@ -30,3 +30,12 @@ Initial curated classification from eight company interview files. Questions are
 | Question | Difficulty | Source |
 | --- | --- | --- |
 | What is the difference between Docker and Kubernetes? | Basic | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+
+## Expansion batch 2
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare virtual machines and Docker containers, including kernel sharing. | Basic | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| Explain Docker storage drivers. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| Explain Docker network types and how to isolate communication between containers. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| Explain Linux cgroups and namespaces in Docker. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
