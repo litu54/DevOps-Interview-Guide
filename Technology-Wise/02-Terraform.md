@@ -81,3 +81,27 @@ Initial curated classification from eight company interview files. Questions are
 - Initialization and refresh: [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md)
 - State backends and modules: [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md)
 - Concurrent state locking and drift: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
+
+## Expansion batch 5
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare terraform plan and terraform apply. | Basic | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| How do you promote an RDS read replica to a primary instance using Terraform? | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| Explain Terraform lifecycle meta-arguments. | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| Compare count and for_each with examples. | Practical | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| How do you use locals and cidrsubnet to divide a /16 network into /21 subnets? | Practical | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| What is the purpose of .terraform.lock.hcl? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| What Terraform best practices do you follow? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| Compare EC2 user data and Terraform remote-exec provisioners. | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
+| Compare Terraform and Terragrunt. | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| How do you recover from unexpected changes after terraform apply? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| How do you safely destroy only a specific load balancer managed by Terraform? | Practical | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| How do you protect secrets in Terraform configuration, plans and state? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Import and modules: [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md)
+- State loss recovery: [F5/Associate_Consultant.md](../F5/Associate_Consultant.md)
+- Provisioner types: [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md)
+- State, dependencies and folder structure: [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md)
