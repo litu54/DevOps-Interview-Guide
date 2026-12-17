@@ -11,7 +11,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 1 | How do you implement identity federation? | Advanced | Category-level (see below) |
 | 2 | How have you used HashiCorp Vault for secrets management? How do you store and retrieve secrets in HashiCorp Vault, and what authentication methods and injectors are available? | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md); [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md) |
 | 3 | How do you secure AKS and integrate Microsoft Entra ID authentication? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
-| 4 | How do you configure AWS IAM permissions for Kubernetes service accounts? How do you grant an EKS pod least-privilege access to an S3 bucket? How do you configure an EKS workload identity to access both S3 and Lambda with least privilege? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md); [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| 4 | How do you configure AWS IAM permissions for Kubernetes service accounts? How do you grant an EKS pod least-privilege access to an S3 bucket? How do you configure an EKS workload identity to access both S3 and Lambda with least privilege? Describe service account setup end to end and IAM role selection. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md); [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
 | 5 | Compare IAM group policies, individual user policies, inline policies and managed policies. | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
 | 6 | What are IAM permissions boundaries and how do they restrict effective permissions? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
 | 7 | What is an AWS IAM OIDC provider and how is it used for workload identity? | Intermediate | [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
@@ -47,7 +47,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 32 | How do you issue and manage TLS certificates for multiple subdomains? | Intermediate | [Morgan_Stanley/Release_Engineer.md](../Morgan_Stanley/Release_Engineer.md) |
 | 33 | How do you configure Azure Key Vault access policies for CI/CD? | Intermediate | [Nice/SRE_2.md](../Nice/SRE_2.md) |
 | 34 | Compare AWS Secrets Manager and Systems Manager Parameter Store. | Intermediate | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
-| 35 | What are the different Kubernetes Secret types? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| 35 | What are the different Kubernetes Secret types? Explain how to create a service-account token Secret when required. | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 36 | How do you integrate CyberArk secrets management into a CI/CD pipeline? | Intermediate | [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
 | 37 | What is AWS KMS and how is it used to protect cloud resources? | Intermediate | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
 | 38 | How do you automate certificate request and conversion workflows involving CSR, CER and PFX files? | Intermediate | [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md) |
@@ -90,7 +90,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 65 | How do you implement runtime threat detection using Falco or Sysdig? | Advanced | Category-level (see below) |
 | 66 | How do you enforce GDPR, HIPAA or PCI-DSS compliance in CI/CD? | Advanced | Category-level (see below) |
 | 67 | How do you identify, remediate and patch vulnerabilities on EC2 instances? | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
-| 68 | What are CVEs, and which tools identify and remediate them? | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
+| 68 | What are CVEs, and which tools identify and remediate them? Describe production CVEs you remediated and name five tools. | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 69 | How do you secure a publicly exposed API in an on-premises environment? | Advanced | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 70 | What is a web application firewall and how does it protect applications? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
 | 71 | How do you harden an AWS load balancer and customize WAF rules? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
