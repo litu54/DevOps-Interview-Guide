@@ -217,3 +217,20 @@ Fresh source review: 24/151 files; batch 3 has 130 grouped mappings, five new en
 | Total | 1327 |
 
 Fresh source review: 32/151 files; batch 4 has 175 grouped mappings, seven new entries and 61 additional references. 34 numbered rows lack individual links. Historical unmatched references retained; exhaustive semantic deduplication and attribution verification pending. Next: EPAM DevOps Engineer 3 through Encora.
+
+## Current totals — source-content audit batch 5
+
+| Category | Numbered entries |
+| --- | ---: |
+| 01-AWS | 175 |
+| 02-Terraform | 103 |
+| 03-Jenkins | 60 |
+| 04-Docker | 46 |
+| 05-Kubernetes | 187 |
+| 06-GitOps-ArgoCD | 11 |
+| 07-DevSecOps | 101 |
+| 08-Additional-DevOps-Topics | 643 |
+| Supplementary GitOps | 8 |
+| Total | 1334 |
+
+Fresh source review: 40/151 files; batch 5 has 161 grouped mappings, seven new entries and 48 additional references. 22 numbered rows lack individual links. EY 2 Grafana-Prometheus attribution absent on checked row; no removal required. Historical unmatched references retained; exhaustive semantic deduplication and attribution verification pending. Next: F5 through Hexaware.
