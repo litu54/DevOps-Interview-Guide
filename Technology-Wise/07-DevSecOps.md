@@ -111,3 +111,21 @@ Initial curated classification from eight company interview files. Questions are
 
 - Cloud security and S3 security: [Infosys/SRE.md](../Infosys/SRE.md)
 - Code coverage and secure microservice communication: [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md)
+
+## Expansion batch 8
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you enforce infrastructure security policy to prevent Terraform from applying an unrestricted security group rule? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| How do you contain and remediate malware in a client environment and rebuild securely? | Advanced | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| How do you manage AWS certificate renewal and respond to certificate expiration? | Practical | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| Compare IAM roles and policies and explain secure administrator onboarding. | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| Compare code quality and code coverage and explain SonarQube default quality gates. | Intermediate | [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md) |
+| How do you secure AWS Lambda functions? | Practical | [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md) |
+| Compare an Azure firewall and a network security group. | Intermediate | [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md) |
+| How do you harden Docker containers and images? | Practical | [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md) |
+
+### Additional references for existing questions
+
+- AWS security best practices: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
+- Secrets in infrastructure and pipelines: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md); [L_and_T/DevOps_Engineer.md](../L_and_T/DevOps_Engineer.md)
