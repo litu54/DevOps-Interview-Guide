@@ -291,3 +291,16 @@ Initial curated classification from eight company interview files. Questions are
 
 - Drift, state and provisioners: [TCS/SRE_2.md](../TCS/SRE_2.md); [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md); [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md)
 - Import, state recovery and pipeline integration: [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md); [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md)
+
+## Expansion batch 18
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you enable native S3 backend state locking using use_lockfile? | Practical | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+| How do you evaluate a module change that proposes resource replacement and determine whether an in-place update is possible? | Advanced | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- State, modules and destroy: [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md)
+- for_each, multi-region providers and EKS modules: [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
+- init and plan: [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md)
