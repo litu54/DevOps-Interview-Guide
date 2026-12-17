@@ -66,3 +66,18 @@ Initial curated classification from eight company interview files. Questions are
 - State management and drift: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
 - Import: [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md)
 - Corrupted state recovery: [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md)
+
+## Expansion batch 4
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Write Terraform configuration for EC2 with an attached EBS volume. | Practical | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
+| How do you organize shared Terraform modules and separate dev, QA and production environments? | Advanced | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| How do you execute Terraform safely through a CI/CD pipeline? | Practical | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- CloudFormation comparison: [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md)
+- Initialization and refresh: [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md)
+- State backends and modules: [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md)
+- Concurrent state locking and drift: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
