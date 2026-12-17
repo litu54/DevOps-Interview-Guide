@@ -79,3 +79,21 @@ Initial curated classification from eight company interview files. Questions are
 
 - WAF and cloud security: [F5/Associate_Consultant.md](../F5/Associate_Consultant.md)
 - SonarQube integration: [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md)
+
+## Expansion batch 6
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare IAM group policies, individual user policies, inline policies and managed policies. | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| What are IAM permissions boundaries and how do they restrict effective permissions? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| How do you mitigate a production application vulnerability when a permanent fix will take months? | Advanced | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| How do you disable direct SSH root login securely? | Practical | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| How do you scan application source code for vulnerabilities? | Practical | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| How do you protect sensitive information stored in S3? | Intermediate | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+| What is an AWS IAM OIDC provider and how is it used for workload identity? | Intermediate | [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- OWASP risks: [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md)
+- SonarQube: [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md)
+- Secure credentials: [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md)
