@@ -122,3 +122,18 @@ Initial curated classification from eight company interview files. Questions are
 - Declarative versus scripted: [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md)
 - Pipeline optimization: [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md)
 - Rollback and parallel execution: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
+
+## Expansion batch 9
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare continuous integration, continuous delivery and continuous deployment. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| Compare Jenkins and GitHub Actions. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| How do you troubleshoot and restore a failed Jenkins controller? | Advanced | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| At which pipeline stage should artifacts be published to Nexus or Artifactory, and why? | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| How do you investigate a pipeline that fails only on Tuesdays without code changes? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Credentials management: [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md)
+- End-to-end pipeline and stages: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
