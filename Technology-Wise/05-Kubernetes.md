@@ -131,3 +131,26 @@ Initial curated classification from eight company interview files. Questions are
 - CSI, CNI, Helm structure and CrashLoopBackOff: [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md)
 - Namespaces, requests and limits, HPA, Cluster Autoscaler and EKS upgrades: [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md)
 - PV/PVC, architecture, StatefulSets and EKS upgrades: [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md)
+
+## Expansion batch 6
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What are init containers and when should you use them? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| How would you configure CPU-based scaling at 70% utilization, distinguishing replica scaling from CPU allocation changes? | Advanced | [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
+| How do you render Helm manifests and inspect the generated output? | Practical | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
+| Write an HPA manifest and explain its prerequisites. | Practical | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| What happens when one of three Kubernetes control plane nodes fails? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| How do you implement A/B testing for Kubernetes workloads? | Intermediate | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| What happens internally when kubectl get pods runs? | Intermediate | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| How do you retrieve logs from a previous container instance after a restart? | Practical | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
+| How do you troubleshoot a memory leak in a deployed service? | Advanced | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+| How do you respond to an etcd outage in managed EKS? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
+| How do you troubleshoot an unhealthy EKS node group before deploying workloads? | Advanced | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
+
+### Additional references for existing questions
+
+- DaemonSets, taints and resource requests: [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md)
+- Deployment and Service manifests, ReplicaSets and Helm chart structure: [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md)
+- Pod communication: [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md)
+- CoreDNS, kube-proxy and ingress traffic flow: [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md)
