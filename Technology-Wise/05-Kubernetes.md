@@ -268,3 +268,31 @@ Initial curated classification from eight company interview files. Questions are
 - Pending pods: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md)
 - Architecture, Swarm comparison, blue-green, canary, etcd failure and services: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md)
 - Architecture, deployment strategies and probes: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+
+## Expansion batch 12
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you troubleshoot a Pending pod caused by disk pressure or storage constraints? | Intermediate | [Others/DevOps_Engineer_14.md](../Others/DevOps_Engineer_14.md) |
+| How do you handle a cluster upgrade blocked by an incompatible storage plugin? | Intermediate | [Others/DevOps_Engineer_14.md](../Others/DevOps_Engineer_14.md) |
+| What is an OpenShift image pull secret? | Intermediate | [Others/DevOps_Engineer_14.md](../Others/DevOps_Engineer_14.md) |
+| How do you troubleshoot a healthy running pod that receives no user traffic? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How do you troubleshoot a PVC stuck in Pending? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| Compare Ingress resources and Ingress controllers. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How do you configure TLS certificates in an Ingress manifest? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| How do you evaluate alternatives to ingress-nginx when planning a migration? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
+| When should multiple containers run in a single pod? | Intermediate | [Others/DevOps_Engineer_2.md](../Others/DevOps_Engineer_2.md) |
+| Why should direct writes to etcd be avoided in Kubernetes? | Intermediate | [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md) |
+| What happens when targetPort is omitted from a Service? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| How do you troubleshoot scheduling failure due to insufficient memory? | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md) |
+| What happens to existing workloads and new deployments if control plane to worker connectivity fails? | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+| How do you add labels and annotations to an existing pod using kubectl? | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+| How do you design an Istio installation for a Kubernetes cluster? | Intermediate | [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+
+### Additional references for existing questions
+
+- Upgrade, drain and operators: [Others/DevOps_Engineer_14.md](../Others/DevOps_Engineer_14.md)
+- Helm, rolling updates, service discovery and image pull errors: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
+- Resource requests and limits: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
+- Node failure and joining: [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md)
+- Affinity, probes, selectors and init containers: [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md)
