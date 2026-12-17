@@ -121,3 +121,14 @@ Initial curated classification from eight company interview files. Questions are
 
 - Image size and multi-stage builds: [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md); [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md)
 - Compose startup dependencies: [NPCI/DevOps_Engineer.md](../NPCI/DevOps_Engineer.md)
+
+## Expansion batch 10
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Write a Dockerfile for a Java application. | Practical | [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- CMD versus ENTRYPOINT and COPY versus ADD: [Nice/SRE_1.md](../Nice/SRE_1.md); [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md)
+- Multi-stage builds and image layers: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
