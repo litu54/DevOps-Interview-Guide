@@ -8,13 +8,13 @@ Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Pract
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 1 | Explain your end-to-end Jenkins CI/CD pipeline. | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 1 | Explain your end-to-end Jenkins CI/CD pipeline. | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 2 | How do you troubleshoot a Jenkins pipeline that runs but does not build? | Advanced | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 3 | What is a webhook, and how is it used in CI/CD? | Beginner | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 4 | How do you configure branch-specific deployments? Explain setting up a GitHub multibranch pipeline. | Intermediate | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 5 | How do you configure a Jenkins multibranch pipeline, and why choose it over a normal SCM pipeline? | Intermediate | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
-| 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. Explain the agent and detailed CI/CD stages. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
-| 7 | What are the different ways to trigger a Jenkins pipeline? | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. Explain the agent and detailed CI/CD stages. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 7 | What are the different ways to trigger a Jenkins pipeline? | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 8 | How would you reduce a Jenkins pipeline runtime from one hour to twenty minutes? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 9 | Write a Jenkins checkout stage using Git credentials. | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 10 | How do you define, share and reference variables in Jenkins pipelines? | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
