@@ -1,17 +1,17 @@
 # Technology-wise DevOps interview guide
 
-Curated classification of 650 questions from 144 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
+Curated classification of 677 questions from 151 reviewed company interview files, plus eight supplementary GitOps practice questions. All original interview files have been reviewed across the initial review and 18 batches; question selection is limited to the seven categories. Comprehensive semantic deduplication remains pending. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
 
 | Technology | Questions |
 | --- | ---: |
-| [AWS](01-AWS.md) | 157 |
-| [Terraform](02-Terraform.md) | 98 |
-| [Jenkins](03-Jenkins.md) | 60 |
-| [Docker](04-Docker.md) | 46 |
-| [Kubernetes](05-Kubernetes.md) | 176 |
-| [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 10 |
-| [DevSecOps](07-DevSecOps.md) | 103 |
-| Total | 650 |
+| [AWS](01-AWS.md) | 161 |
+| [Terraform](02-Terraform.md) | 100 |
+| [Jenkins](03-Jenkins.md) | 62 |
+| [Docker](04-Docker.md) | 49 |
+| [Kubernetes](05-Kubernetes.md) | 187 |
+| [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 11 |
+| [DevSecOps](07-DevSecOps.md) | 107 |
+| Total | 677 |
 
 The GitOps file also contains eight separately labeled supplementary questions.
 
@@ -52,3 +52,13 @@ Batch 15 reviewed: RelevantZ/DevOps_Engineer.md, SAP/DevOps_Engineer.md, Sapient
 Batch 16 reviewed: Sony/DevOps_Engineer.md, Syncortex/Release_Engineer.md, Synechron/DevOps_Engineer_1.md, Synechron/DevOps_Engineer_2.md, Synechron/DevOps_Engineer_3.md, TCS/DevOps_Engineer_1.md, TCS/DevOps_Engineer_2.md, TCS/SRE_1.md. Skipped SquareOps (initial review). Added 29 questions across seven categories; selected repeated topics retained as additional source references. General Ansible, scripting, Git, SRE and unrelated Azure topics excluded. CPU-triggered EC2 question interpreted as autoscaling with S3 retrieval. Next: TCS/SRE_2.md onward, skipping Virtusa (initial review). Full review and comprehensive deduplication remain pending.
 
 Batch 17 reviewed: TCS/SRE_2.md, Techdome/DevOps_Engineer.md, Turning/Cloud_Engineer.md, UST/Cloud_Platform_Engineer.md, Verizon/DevOps_Engineer.md, Volkswagen_Group_Digital/DevOps_Engineer.md, Wikreate_Media/DevOps_Engineer.md, Wipro/DevOps_Engineer_1.md. Skipped Virtusa (initial review). Added 22 questions across five categories; selected repeated topics retained as additional source references. General Linux, Git, scripting, incident communication and unrelated Azure topics excluded. No distinct new Jenkins or GitOps questions. Next: Wipro/DevOps_Engineer_2.md onward (seven remaining files in tree order). Full review and comprehensive deduplication remain pending.
+
+Batch 18 reviewed: Wipro/DevOps_Engineer_2.md, Wipro/DevOps_Engineer_3.md, Wipro/DevOps_Engineer_4.md, Wipro/DevOps_Engineer_5.md, ZS_Associates/DevOps_Engineer.md, Zensar/DevOps_Engineer.md, ZopSmart/DevOps_Engineer.md. Added 27 questions across seven categories. Selected repeated topics retained as additional references. General Ansible, scripting, Git and unrelated Azure topics excluded. HTTP-to-HTTPS question clarified to distinguish redirect from TLS termination.
+
+## Coverage verification
+
+Initial review: Amazon/DevOps_Consultant_1.md, Amazon/DevOps_Consultant_2.md, Accenture/DevOps_Engineer.md, Deloitte/DevOps_Engineer_2.md, EPAM/DevOps_Engineer_3.md, SquareOps/DevOps_Engineer.md, Sigmoid/DevOps_Engineer_4.md, Virtusa/Tech_Lead.md.
+
+Batch 1 exact paths: AMEX/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md, Amadeus_Labs/SRE.md.
+
+Directory tree: 151 original interview Markdown files (root README excluded). Review log matched 151 paths. Missing: none. Comprehensive semantic deduplication and source-link audit remain pending. Original files preserved.
