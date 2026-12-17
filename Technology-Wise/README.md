@@ -251,3 +251,20 @@ Fresh source review: 40/151 files; batch 5 has 161 grouped mappings, seven new e
 | Total | 1347 |
 
 Fresh source review: 48/151 files; batch 6 has 137 grouped mappings, 13 new entries and 38 additional references. 21 numbered rows lack individual links. Historical unmatched references retained; exhaustive semantic deduplication and attribution verification pending. Next: IBM Cloud Engineer through Infosys DevOps Engineer 2.
+
+## Current totals — source-content audit batch 7
+
+| Category | Numbered entries |
+| --- | ---: |
+| 01-AWS | 179 |
+| 02-Terraform | 108 |
+| 03-Jenkins | 61 |
+| 04-Docker | 46 |
+| 05-Kubernetes | 191 |
+| 06-GitOps-ArgoCD | 12 |
+| 07-DevSecOps | 106 |
+| 08-Additional-DevOps-Topics | 643 |
+| Supplementary GitOps | 8 |
+| Total | 1354 |
+
+Fresh source review: 56/151 files; batch 7 has 124 grouped mappings, seven new entries and 23 additional references. 20 numbered rows lack individual links. Historical unmatched references retained; exhaustive semantic deduplication and attribution verification pending. Next: Infosys/DevOps_Engineer_3.md, Infosys/SRE.md, Intact_Green_Services/DevOps_Engineer.md, JPMorgan/DevOps_Engineer_1.md, JPMorgan/DevOps_Engineer_senior.md, JPMorgan/DevOps_SRE.md, Koerber_Pharma/DevOps_Engineer.md, LTIMindtree/DevOps_Engineer_1.md.
