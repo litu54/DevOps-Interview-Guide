@@ -16,12 +16,12 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 6 | Compare public and private hosted zones. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 7 | How do you configure a highly available VPC? | Intermediate | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 8 | How would you connect an AWS VPC to an IBM Cloud VPC? | Advanced | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
-| 9 | How do public and private subnets differ, and how can a private subnet reach the internet? | Beginner | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 9 | How do public and private subnets differ, and how can a private subnet reach the internet? | Beginner | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 10 | Compare NAT Gateway and NAT instance. | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 11 | Compare Elastic IP and automatically assigned public IP. | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | 12 | Compare NAT Gateway and Internet Gateway. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 13 | Explain the difference between a subnet and a network ACL. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
-| 14 | How do you resolve subnet IP exhaustion and maintain connectivity to existing instances? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 14 | How do you resolve subnet IP exhaustion and maintain connectivity to existing instances? Can an existing subnet CIDR be extended, and can instances in a new subnet communicate with old instances? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 15 | Compare interface and gateway VPC endpoints. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
 | 16 | How do you configure a third-party domain in Route 53? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
 | 17 | How does VPC peering work? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
@@ -59,7 +59,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 44 | How do you troubleshoot RDS performance issues? | Advanced | Category-level (see below) |
 | 45 | Compare RDS Multi-AZ standby instances and read replicas. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 46 | How would you restrict an RDS database to one concurrent user session? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
-| 47 | How do you perform an RDS major engine version upgrade? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 47 | How do you perform an RDS major engine version upgrade? Discuss MySQL major-version upgrade; source version 7.0 is questionable. | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 48 | How do you optimize costs specifically for ECS, RDS and ElastiCache? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 49 | How does RDS Proxy solve database connection pooling problems? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 50 | Compare Redis and Memcached. | Beginner | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
@@ -150,7 +150,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 120 | Explain a highly available three-tier architecture in AWS. Include security protocols for each tier. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 121 | Design a two-tier application architecture in AWS. | Advanced | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 122 | Explain AWS Availability Zones and their physical isolation. | Beginner | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
-| 123 | How do you monitor load balancer target health? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
+| 123 | How do you monitor load balancer target health? Explain target health probes in an Auto Scaling context. | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 124 | How do you configure CloudFront? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 125 | How do you design disaster recovery with RTO, RPO, failover and traffic redirection? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 126 | Compare active-active and active-passive architectures. | Intermediate | [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md) |
@@ -207,7 +207,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 162 | Automate EC2 log delivery to S3 and send a CloudWatch CPU alarm notification. | Advanced | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 163 | Which AWS filesystem would you choose when migrating a monolith that uses local filesystem storage? | Intermediate | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 164 | Design availability, scalability and security for a trading application onboarded to AWS. | Advanced | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
-| 165 | Explain all AWS Elastic Load Balancing types and their use cases. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 165 | Explain all AWS Elastic Load Balancing types and their use cases. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 
 ## Initial category-level sources
 
@@ -287,3 +287,13 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 - How do you migrate an application from a public EC2 instance to private subnets with HTTPS and high availability? How do you migrate an EC2 application from public to private subnets without downtime and with a rollback plan? — 2 company folders
 - Compare NAT Gateway and Internet Gateway. — 2 company folders
 - How do you securely access S3 from EC2 using an instance role and a VPC endpoint? — 2 company folders
+
+## Source-content audit additions — Batch 3
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 166 | Which AWS services have you used in your projects? | Beginner | [CMT/SRE.md](../CMT/SRE.md) |
+| 167 | Design a highly available, fault-tolerant AWS system, including ECS on Fargate or EKS. | Advanced | [CMT/SRE.md](../CMT/SRE.md) |
+| 168 | Which metrics monitor EC2 CPU and memory, and how do you collect them? | Intermediate | [CMT/SRE.md](../CMT/SRE.md) |
+| 169 | How do you set up networking in an AWS VPC? | Intermediate | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| 170 | Where should an RDS database be deployed within a VPC? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
