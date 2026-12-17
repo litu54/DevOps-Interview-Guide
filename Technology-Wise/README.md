@@ -69,7 +69,7 @@ All seven files reorganized by subtopic and numbered continuously within each te
 
 ## Additional DevOps topics
 
-[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 203 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
+[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 226 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
 
 Additional extraction batch 1: 8/151 files reviewed in this pass; 48 entries added, 79 total additional entries (including 31 seed entries). Reviewed: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md. Next: Amadeus_Labs/SRE.md onward.
 
@@ -80,3 +80,5 @@ Additional extraction batch 3: 24/151 files reviewed in this pass; 32 entries ad
 Additional extraction batch 4: 32/151 files reviewed in this pass; 28 entries added, 162 total additional entries. 9 existing rows received source references. Reviewed: Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, Deloitte/DevOps_Engineer_1.md, Deloitte/DevOps_Engineer_2.md, Deloitte/DevOps_Engineer_3.md, Deloitte/DevOps_Engineer_4.md, EPAM/DevOps_Engineer_1.md, EPAM/DevOps_Engineer_2.md. Next: EPAM/DevOps_Engineer_3.md onward.
 
 Additional extraction batch 5: 40/151 files reviewed in this pass; 41 entries added, 203 total additional entries. 11 existing rows received source references. Reviewed: EPAM/DevOps_Engineer_3.md, EXL_Service/DevOps_Engineer.md, EY/DevOps_Engineer_1.md, EY/DevOps_Engineer_2.md, Elixr_Labs/DevOps_Engineer.md, Emphasis/DevOps_Engineer_1.md, Emphasis/DevOps_Engineer_2.md, Encora/DevOps_Engineer.md. Next: F5/Associate_Consultant.md onward.
+
+Additional extraction batch 6: 48/151 files reviewed in this pass; 23 entries added, 226 total additional entries. 9 existing rows received source references. Reviewed: F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/DevOps_Engineer.md, HCL/DevOps_Engineer_1.md, HCL/DevOps_Engineer_2.md, HCL/DevOps_Engineer_3.md, HCL/DevOps_Engineer_software.md, Hexaware/DevOps_Engineer.md. Next: IBM/Cloud_Engineer.md onward.
