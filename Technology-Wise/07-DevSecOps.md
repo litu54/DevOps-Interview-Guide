@@ -26,3 +26,15 @@ Initial curated classification from eight company interview files. Questions are
 - [SquareOps — DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md)
 - [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
 - [Accenture — DevOps_Engineer.md](../Accenture/DevOps_Engineer.md)
+
+## Expansion batch 2
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you identify, remediate and patch vulnerabilities on EC2 instances? | Practical | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+| How have you used HashiCorp Vault for secrets management? | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+| How do AKS workloads consume Azure Key Vault secrets and handle secret rotation? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
+| How do you integrate SonarQube and Snyk into Azure Pipelines? | Practical | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
+| How do you secure AKS and integrate Microsoft Entra ID authentication? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
+| What are CVEs, and which tools identify and remediate them? | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
+| How do TLS certificates authenticate and secure communication between a client and server? | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
