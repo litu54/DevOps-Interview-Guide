@@ -225,3 +225,27 @@ Initial curated classification from eight company interview files. Questions are
 - Fargate: [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md)
 - S3 access denied despite IAM permissions: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
 - S3 lifecycle policies: [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md)
+
+## Expansion batch 11
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What is a DNS MX record and what does it contain? | Basic | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
+| How do you configure a cross-region RDS read replica between India and London? | Advanced | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
+| What are CloudWatch log groups and log streams? | Intermediate | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md) |
+| How do you select an RDS instance size and storage configuration based on workload requirements? | Practical | [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md) |
+| How do you serve a static S3 website through CloudFront without making the bucket public? | Practical | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| How do you troubleshoot missing CloudWatch logs from a Lambda function? | Practical | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| When should you choose EC2 instead of Lambda? | Intermediate | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| Explain AWS Elastic Disaster Recovery architecture, failover and failback. | Advanced | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| How do you migrate an on-premises application to AWS? | Advanced | [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
+
+### Additional references for existing questions
+
+- Three-tier architecture: [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md)
+- A and CNAME records, VPC connectivity: [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md)
+- ECR: [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md)
+- Cost optimization, Lambda, S3 and CloudFormation: [Others/Cloud_Engineer.md](../Others/Cloud_Engineer.md); [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
+- RDS, S3 lifecycle and network security: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md)
+- VPC and load balancing: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md)
+- Scalable microservices architecture: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
