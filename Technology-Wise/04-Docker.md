@@ -80,3 +80,15 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - Dockerfile construction: [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md)
+
+## Expansion batch 7
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you troubleshoot Docker image build failures? | Practical | [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md) |
+| Which alternative container registries can you use when Docker Hub access fails, and how do you authenticate and push? | Practical | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Dockerfile and CMD versus ENTRYPOINT: [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md)
+- Image size reduction: [Infosys/DevOps_Engineer_3.md](../Infosys/DevOps_Engineer_3.md); [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
