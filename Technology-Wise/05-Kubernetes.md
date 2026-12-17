@@ -11,11 +11,11 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 1 | What is the purpose of CNI? | Intermediate | Category-level (see below); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 2 | How do you troubleshoot slow Ingress traffic? | Advanced | Category-level (see below) |
 | 3 | How do you implement Kubernetes network policies? | Intermediate | Category-level (see below) |
-| 4 | How do you implement blue-green deployments? How do you implement blue-green deployments in the same namespace and switch traffic using Service selectors? | Advanced | Category-level (see below); [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| 4 | How do you implement blue-green deployments? How do you implement blue-green deployments in the same namespace and switch traffic using Service selectors? | Advanced | Category-level (see below); [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 5 | How does Kubernetes service discovery work? | Intermediate | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
 | 6 | What are the roles of CoreDNS, kube-proxy and the scheduler? | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 7 | How do you verify that network policies are enforced by the cluster networking implementation? | Intermediate | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
-| 8 | Write microservice Deployment, Service and Ingress manifests. | Intermediate | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
+| 8 | Write microservice Deployment, Service and Ingress manifests. | Intermediate | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 9 | How do you implement canary deployments in Kubernetes? How do you route 10% of traffic to a canary and evaluate its health before promotion? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 10 | How is traffic load-balanced across multiple pods? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 11 | How do you isolate communication between namespaces using NetworkPolicy? How do you securely enable communication between pods in different namespaces? | Intermediate | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
@@ -29,7 +29,7 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 19 | During a two-replica rollout, one replacement pod is healthy and the other enters CrashLoopBackOff. Which endpoints receive traffic and why? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
 | 20 | How do you troubleshoot HTTP 404 from an application gateway when backend services are healthy? | Advanced | [LTIMindtree/DevOps_Engineer_3.md](../LTIMindtree/DevOps_Engineer_3.md) |
 | 21 | How do you troubleshoot an AKS application across ingress, application and infrastructure layers when logs are incomplete? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
-| 22 | How do reverse proxies, load balancers, DNS and ingress work together to expose a three-tier application? | Intermediate | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md) |
+| 22 | How do reverse proxies, load balancers, DNS and ingress work together to expose a three-tier application? | Intermediate | [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 23 | How does Istio traffic mirroring work? | Advanced | [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md) |
 | 24 | How do you troubleshoot a healthy running pod that receives no user traffic? | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
 | 25 | Compare Ingress resources and Ingress controllers. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
@@ -49,9 +49,9 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. Explicitly compare ReplicaSet and DaemonSet. | Beginner | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 37 | Explain Deployment, ReplicaSet, DaemonSet and StatefulSet. Compare a ReplicaSet and a Deployment. Explicitly compare ReplicaSet and DaemonSet. Explicitly compare DaemonSet and StatefulSet. | Beginner | Category-level (see below); [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 38 | How do multiple pods share persistent storage across nodes? | Advanced | Category-level (see below) |
-| 39 | Compare PersistentVolumes and PersistentVolumeClaims. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 39 | Compare PersistentVolumes and PersistentVolumeClaims. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 40 | Compare stateful and stateless workloads and explain how stateless applications manage data. | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 41 | What is the Container Storage Interface (CSI)? | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 42 | Compare static and dynamic persistent storage provisioning. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
@@ -83,11 +83,11 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 66 | What are node affinity and pod affinity? | Intermediate | Category-level (see below) |
-| 67 | Explain taints and tolerations. | Intermediate | Category-level (see below) |
+| 66 | What are node affinity and pod affinity? Include node anti-affinity. | Intermediate | Category-level (see below); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| 67 | Explain taints and tolerations. Explain why workers are tainted and how to prevent scheduling on a selected node. | Intermediate | Category-level (see below); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 68 | Explain HPA and Cluster Autoscaler. Explain how to configure Cluster Autoscaler. | Intermediate | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
 | 69 | Explain Custom Resources and CRDs. | Advanced | Category-level (see below) |
-| 70 | How do you limit resource usage at namespace level? Include storage quotas for five application teams. | Intermediate | Category-level (see below); [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
+| 70 | How do you limit resource usage at namespace level? Include storage quotas for five application teams. | Intermediate | Category-level (see below); [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 71 | How do you troubleshoot an HPA that suddenly stops scaling? | Intermediate | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
 | 72 | How do you identify and safely remove orphaned Kubernetes resources? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 73 | Which metrics can trigger HPA scaling? | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
@@ -163,7 +163,7 @@ Audited question groups: 180. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 136 | Explain Kubernetes control plane components. Explain worker components as well as control plane components and their uses. | Beginner | Category-level (see below); [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 136 | Explain Kubernetes control plane components. Explain worker components as well as control plane components and their uses. Explain controller manager responsibilities. | Beginner | Category-level (see below); [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 137 | How do you troubleshoot CrashLoopBackOff? | Intermediate | Category-level (see below); [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
 | 138 | How do you troubleshoot ImagePullBackOff? | Intermediate | Category-level (see below) |
 | 139 | How do you upgrade an EKS cluster without downtime? Include updating worker nodes. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
