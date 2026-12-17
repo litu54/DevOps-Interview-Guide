@@ -355,3 +355,19 @@ Initial curated classification from eight company interview files. Questions are
 - Lambda cold starts and disaster recovery: [Turning/Cloud_Engineer.md](../Turning/Cloud_Engineer.md); [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md)
 - EC2 access without PEM, RDS Multi-AZ versus replicas: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
 - Route 53 and S3 versus EBS: [Wikreate_Media/DevOps_Engineer.md](../Wikreate_Media/DevOps_Engineer.md)
+
+## Expansion batch 18
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you select and provision an appropriately sized EC2 development instance? | Practical | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| How do you associate route tables with public and private subnets? | Intermediate | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+| How do you troubleshoot a load balancer that does not accept HTTPS requests? | Practical | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| How does HTTP-to-HTTPS redirection work, and where must a valid TLS certificate be configured? | Intermediate | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- NAT versus IGW: [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md)
+- EC2 behind load balancer, billing and DNS subdomains: [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md)
+- Regional failover and DNS routing: [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
+- VPC peering and EBS versus EFS: [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md)
