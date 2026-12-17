@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 95. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## State and backends
 
@@ -13,7 +13,7 @@ Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practica
 | 3 | How does Terraform state locking work? | Intermediate | Category-level (see below) |
 | 4 | How do you recover a corrupted remote state file? | Advanced | Category-level (see below) |
 | 5 | How do you import manually created EC2 instances? | Intermediate | Category-level (see below) |
-| 6 | What is a Terraform state file? | Basic | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 6 | What is a Terraform state file? | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | 7 | Why might Terraform state not appear in the configured Azure Storage backend? | Advanced | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
 | 8 | How do you safely force-unlock a stale Terraform state lock? | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 9 | Compare Terraform import and data sources. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
@@ -34,7 +34,7 @@ Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practica
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 22 | What is the difference between locals and variables? | Basic | Category-level (see below) |
+| 22 | What is the difference between locals and variables? | Beginner | Category-level (see below) |
 | 23 | Explain Terraform modules and their folder structure. | Intermediate | Category-level (see below) |
 | 24 | Explain Terraform dependency graph building. | Advanced | Category-level (see below) |
 | 25 | How do you organize shared Terraform modules and separate dev, QA and production environments? | Advanced | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
@@ -43,7 +43,7 @@ Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practica
 | 28 | Write a reusable Terraform module to provision an EKS cluster. | Intermediate | [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md); [ITC_Infotech/DevOps_Engineer.md](../ITC_Infotech/DevOps_Engineer.md) |
 | 29 | What happens when the middle element of a list used with count is removed, and how can for_each prevent unwanted replacement? | Advanced | [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md) |
 | 30 | How do you provision multiple EC2 instances with different AMIs, types, tags and volumes using a map and for_each? | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
-| 31 | Compare Terraform list and string types. | Basic | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
+| 31 | Compare Terraform list and string types. | Beginner | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
 | 32 | Compare Terraform list and tuple types. | Intermediate | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
 | 33 | How does the external data source execute an external program and return data to Terraform? | Intermediate | [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md) |
 | 34 | How do you verify that a particular AMI exists in an AWS account using Terraform? | Intermediate | [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md) |
@@ -63,7 +63,7 @@ Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practica
 | 43 | Write Terraform code to create a VPC, subnet, EC2 and S3 bucket. | Intermediate | Category-level (see below) |
 | 44 | How do you remove resources from Terraform management without destroying them? How do you retain a provisioned resource when removing its configuration from Terraform? | Advanced | Category-level (see below); [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
 | 45 | Provision an Azure VNet, tiered subnets, NICs, VMs, Bastion and load balancer using Terraform. | Intermediate | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
-| 46 | Compare Terraform providers and provisioners. | Basic | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 46 | Compare Terraform providers and provisioners. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 47 | Write Terraform code for an EC2 instance with SSH access restricted to an approved CIDR. | Intermediate | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 48 | Explain local-exec, remote-exec and file provisioners and when to avoid them. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 49 | Write Terraform configuration for EC2 with an attached EBS volume. | Intermediate | [Deloitte/DevOps_Engineer_4.md](../Deloitte/DevOps_Engineer_4.md) |
@@ -86,17 +86,17 @@ Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practica
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 64 | What happens when you execute `terraform init`? | Basic | Category-level (see below) |
+| 64 | What happens when you execute `terraform init`? | Beginner | Category-level (see below) |
 | 65 | What is the difference between data and resource blocks? | Intermediate | Category-level (see below) |
 | 66 | What are Terraform workspaces? | Intermediate | Category-level (see below) |
 | 67 | How do you minimize downtime during Terraform resource replacement? | Advanced | Category-level (see below) |
 | 68 | How do you implement policy-as-code using Sentinel or OPA? | Advanced | Category-level (see below) |
-| 69 | What is the difference between CloudFormation and Terraform? Compare Terraform, CloudFormation and Azure ARM templates. | Basic | Category-level (see below); [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
-| 70 | What does terraform fmt do? Compare terraform validate and terraform fmt. | Basic | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
-| 71 | Compare terraform destroy and refresh, including refresh-only mode. Compare terraform plan and refresh-only operations. | Basic | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| 69 | What is the difference between CloudFormation and Terraform? Compare Terraform, CloudFormation and Azure ARM templates. | Beginner | Category-level (see below); [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+| 70 | What does terraform fmt do? Compare terraform validate and terraform fmt. | Beginner | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
+| 71 | Compare terraform destroy and refresh, including refresh-only mode. Compare terraform plan and refresh-only operations. | Beginner | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md); [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 72 | How do you prevent accidental or unauthorized Terraform destruction? | Advanced | [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md) |
 | 73 | How do you execute Terraform safely through a CI/CD pipeline? | Intermediate | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
-| 74 | Compare terraform plan and terraform apply. | Basic | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 74 | Compare terraform plan and terraform apply. | Beginner | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 75 | How do you promote an RDS read replica to a primary instance using Terraform? | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 76 | Explain Terraform lifecycle meta-arguments. | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 77 | What is the purpose of .terraform.lock.hcl? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
@@ -104,8 +104,8 @@ Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practica
 | 79 | Compare Terraform and Terragrunt. | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 80 | How do you recover from unexpected changes after terraform apply? | Advanced | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 81 | How do you safely destroy only a specific load balancer managed by Terraform? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
-| 82 | What is terraform apply -auto-approve and when should it be avoided? | Basic | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
-| 83 | What do the plus and minus symbols in a Terraform plan mean? | Basic | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
+| 82 | What is terraform apply -auto-approve and when should it be avoided? | Beginner | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
+| 83 | What do the plus and minus symbols in a Terraform plan mean? | Beginner | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
 | 84 | What happens when terraform apply runs without a preceding explicit plan after a console change? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md); [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
 | 85 | Design blue-green deployment and rollback on Azure using Terraform and pipelines. | Advanced | [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 86 | How do you optimize a Terraform pipeline that takes more than 25 minutes? | Advanced | [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md) |
@@ -184,11 +184,11 @@ Audited question groups: 95. Difficulty: Basic, Intermediate, Advanced; Practica
 
 ## Frequently referenced question groups
 
-Counts reflect distinct company folders in explicit row references only, not interview frequency across the entire repository.
+Candidate distinct company-folder counts from explicit links only; not verified interview frequency.
 
-- How do you organize shared Terraform modules and separate dev, QA and production environments? — 3 companies
-- What does terraform fmt do? Compare terraform validate and terraform fmt. — 2 companies
-- Compare terraform destroy and refresh, including refresh-only mode. Compare terraform plan and refresh-only operations. — 2 companies
-- What happens when terraform apply runs without a preceding explicit plan after a console change? — 2 companies
-- Write a reusable Terraform module to provision an EKS cluster. — 2 companies
-- How do you restructure a growing Terraform codebase to improve maintainability and performance? How do you refactor a Terraform monorepo with hundreds of state files into modules without downtime? — 2 companies
+- How do you organize shared Terraform modules and separate dev, QA and production environments? — 3 company folders
+- How do you restructure a growing Terraform codebase to improve maintainability and performance? How do you refactor a Terraform monorepo with hundreds of state files into modules without downtime? — 2 company folders
+- Write a reusable Terraform module to provision an EKS cluster. — 2 company folders
+- What does terraform fmt do? Compare terraform validate and terraform fmt. — 2 company folders
+- Compare terraform destroy and refresh, including refresh-only mode. Compare terraform plan and refresh-only operations. — 2 company folders
+- What happens when terraform apply runs without a preceding explicit plan after a console change? — 2 company folders
