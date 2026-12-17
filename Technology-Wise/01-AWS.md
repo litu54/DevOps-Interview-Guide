@@ -181,3 +181,21 @@ Initial curated classification from eight company interview files. Questions are
 
 - VPC connectivity: [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
 - ECS versus EKS, regions and Availability Zones, serverless architecture: [JPMorgan/DevOps_Engineer_1.md](../JPMorgan/DevOps_Engineer_1.md)
+
+## Expansion batch 8
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you migrate an EC2 application from public to private subnets without downtime and with a rollback plan? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| How do you protect backups against simultaneous regional and multi-cloud outages? | Advanced | [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md) |
+| How does Route 53 latency-based routing work? | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| Compare S3 object storage and EBS block storage. | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| How do you restore an EBS snapshot to a volume and attach it to another EC2 instance? | Practical | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| Compare Transit Gateway and VPC peering. | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+| What is the purpose of appspec.yml in AWS CodeDeploy? | Intermediate | [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md) |
+| How do you configure application environment variables in AWS services? | Practical | [LTIMindtree/DevOps_Engineer_2.md](../LTIMindtree/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Private subnet migration and disaster recovery: [JPMorgan/DevOps_SRE.md](../JPMorgan/DevOps_SRE.md)
+- Cost optimization, EC2 pricing, NAT, Lambda and connectivity: [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md)
