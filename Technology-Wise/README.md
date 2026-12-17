@@ -1,17 +1,17 @@
 # Technology-wise DevOps interview guide
 
-Curated classification of 283 questions from 48 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
+Curated classification of 325 questions from 56 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
 
 | Technology | Questions |
 | --- | ---: |
-| [AWS](01-AWS.md) | 81 |
-| [Terraform](02-Terraform.md) | 44 |
-| [Jenkins](03-Jenkins.md) | 29 |
-| [Docker](04-Docker.md) | 21 |
-| [Kubernetes](05-Kubernetes.md) | 69 |
+| [AWS](01-AWS.md) | 94 |
+| [Terraform](02-Terraform.md) | 51 |
+| [Jenkins](03-Jenkins.md) | 32 |
+| [Docker](04-Docker.md) | 22 |
+| [Kubernetes](05-Kubernetes.md) | 80 |
 | [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 4 |
-| [DevSecOps](07-DevSecOps.md) | 35 |
-| Total | 283 |
+| [DevSecOps](07-DevSecOps.md) | 42 |
+| Total | 325 |
 
 The GitOps file also contains eight separately labeled supplementary questions.
 
@@ -28,3 +28,5 @@ Batch 3 reviewed: CTS/DevOps_Engineer_2.md, CTS/DevOps_Engineer_3.md, Capgemini/
 Batch 4 reviewed: Deloitte/DevOps_Engineer_3.md, Deloitte/DevOps_Engineer_4.md, EPAM/DevOps_Engineer_1.md, EPAM/DevOps_Engineer_2.md, EXL_Service/DevOps_Engineer.md, EY/DevOps_Engineer_1.md, EY/DevOps_Engineer_2.md, Elixr_Labs/DevOps_Engineer.md. Added 46 questions across seven categories; selected equivalent questions retained as additional source references rather than new rows. Elixr Labs is primarily Azure-specific and outside the selected categories. Full repository review and comprehensive deduplication remain pending.
 
 Batch 5 reviewed: Emphasis/DevOps_Engineer_1.md, Emphasis/DevOps_Engineer_2.md, Encora/DevOps_Engineer.md, F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/DevOps_Engineer.md, HCL/DevOps_Engineer_1.md, HCL/DevOps_Engineer_2.md. Added 46 questions across six categories, with additional references for selected existing questions. GitOps had no distinct new question. Next unreviewed files include HCL/DevOps_Engineer_3.md, HCL/DevOps_Engineer_software.md, Hexaware/DevOps_Engineer.md, IBM/Cloud_Engineer.md and IBM/DevOps_Engineer_1.md through DevOps_Engineer_3.md. Full review and comprehensive deduplication remain pending.
+
+Batch 6 reviewed: HCL/DevOps_Engineer_3.md, HCL/DevOps_Engineer_software.md, Hexaware/DevOps_Engineer.md, IBM/Cloud_Engineer.md, IBM/DevOps_Engineer_1.md, IBM/DevOps_Engineer_2.md, IBM/DevOps_Engineer_3.md, ITC_Infotech/DevOps_Engineer.md. Added 42 questions across six categories; selected duplicate-topic references appended separately. No distinct new GitOps questions. Next batch: identify unreviewed files after ITC_Infotech from the directory tree, skipping all previously reviewed files. Full review and comprehensive deduplication remain pending.
