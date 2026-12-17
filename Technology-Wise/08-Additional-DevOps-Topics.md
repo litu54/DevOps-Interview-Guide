@@ -44,8 +44,8 @@ All original interview files remain authoritative. This companion index includes
 | No. | Question | Source |
 | --- | --- | --- |
 | 12 | What is Git and what branching strategy do you use? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
-| 13 | Which Git commands do you use daily? | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
-| 14 | What is git stash? | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+| 13 | Which Git commands do you use daily? | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 14 | What are git stash and git stash pop? | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 
 ### Azure
 
@@ -126,7 +126,7 @@ All original interview files remain authoritative. This companion index includes
 | 50 | Find the keyword ERROR in a text file using a case-insensitive search. | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 51 | How do you log into a Linux machine for the first time and troubleshoot failed access? | [Akamai/SRE.md](../Akamai/SRE.md) |
 | 52 | How do you check firewall protection? | [Akamai/SRE.md](../Akamai/SRE.md) |
-| 53 | Explain the OSI model. | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 53 | Explain the OSI model. | [Akamai/SRE.md](../Akamai/SRE.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
 | 54 | Which command monitors disk reads and writes? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 55 | Where do you store a user's SSH public key to grant server access? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
 | 56 | Where are password hashes stored on modern Linux? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
@@ -163,18 +163,80 @@ All original interview files remain authoritative. This companion index includes
 
 | No. | Question | Sources |
 | --- | --- | --- |
-| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
-| 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+| 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 | 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
 | 74 | Describe infrastructure changes, optimizations and challenges you handled. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 75 | Describe your experience across Dev, QA and Prod. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
-| 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
 | 77 | Describe production system sizing, provisioning, maintenance and decommissioning. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 78 | Describe infrastructure administration experience including licensing, billing, cost reduction and security. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
 | 79 | Describe your hands-on Docker and Terraform deployment experience. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
 
 Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md. Accenture contained technology-scope questions only; no additional-topic entries selected. Existing technical questions remain in the original seven categories. Further review pending.
+
+## Additional extraction batch 2
+
+### Linux and networking
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 80 | What is a leap second in Linux and how can it affect systems? | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
+| 81 | Compare a directory and a mount point. | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 82 | How do you list and inspect Linux processes? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 83 | Explain the Linux boot sequence and what restarts during a reboot. | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 84 | How do you check system load in Linux? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 85 | Where are Linux kernel logs stored? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 86 | How do you terminate a running Linux process? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 87 | Explain Linux machine or process states (source wording is ambiguous). | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 88 | What happens behind the scenes when you enter google.com in a browser? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 89 | What information does the Linux top command display? | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 90 | Under what circumstances does an application return HTTP 503? | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+
+### Monitoring and SRE
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 91 | What observability capabilities are needed for an application, including monitoring, alerting, logging and remediation? | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 92 | How do you collect worker-node logs when installing Filebeat on the nodes is prohibited? | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+
+### Python and programming
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 93 | Write a Python script to list running EC2 instances tagged PROD. | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+| 94 | Describe your Java coding experience. | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+
+### Git and CI/CD
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 95 | Compare git pull and git fetch. | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| 96 | Which Git commands stage, commit and push a locally modified file to a remote repository? | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| 97 | Explain the stages of a CI/CD pipeline. | [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md) |
+| 98 | Describe a CI/CD pipeline you built independently. | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+
+### Behavioral and automation
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 99 | Describe Kubernetes automation you implemented and quantify the time saved. | [Amadeus_Labs/SRE.md](../Amadeus_Labs/SRE.md) |
+| 100 | Describe an application you containerized. | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+
+### Azure
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 101 | How do you design an AKS cluster for high availability? | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
+
+### Application architecture
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 102 | What happens to sticky-session data when a pod fails, and how can an external session store help? | [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
+
+Reviewed paths: Amadeus_Labs/SRE.md, Amazon/DevOps_Consultant_1.md, Amazon/DevOps_Consultant_2.md, Arrise_Solutions/DevOps_Engineer.md, Aspire/DevOps_Engineer.md, BMW_TechWorks/DevOps_Engineer.md, Belcan/DevOps_Engineer.md, Blue_Yonder/DevOps_Engineer.md. Six existing rows received additional source references; stash/pop variant consolidated. Linux states wording retained as ambiguous. Technical questions already represented in the original categories were not intentionally repeated; cross-category overlap remains subject to final audit.
 
 ## Complete original interview source index
 
