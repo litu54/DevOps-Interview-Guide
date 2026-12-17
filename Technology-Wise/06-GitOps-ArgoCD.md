@@ -35,3 +35,9 @@ Initial curated classification from eight company interview files. Questions are
 | Question | Difficulty | Sources |
 | --- | --- | --- |
 | If Git is the source of truth, why use Argo CD rather than deploying directly from CI with Helm or kubectl? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+
+## Expansion batch 8
+
+### Additional references for existing questions
+
+- GitOps drift detection and secure secrets: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
