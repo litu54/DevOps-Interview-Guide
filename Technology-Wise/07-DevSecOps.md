@@ -200,3 +200,18 @@ Initial curated classification from eight company interview files. Questions are
 - Pipeline credentials and static analysis: [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md); [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md); [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md); [Others/DevOps_Engineer_2.md](../Others/DevOps_Engineer_2.md)
 - TLS and infrastructure security: [Others/DevOps_Engineer_3.md](../Others/DevOps_Engineer_3.md); [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md)
 - IAM policies: [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md)
+
+## Expansion batch 13
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you integrate CyberArk secrets management into a CI/CD pipeline? | Intermediate | [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
+| Compare S3 bucket policies and access control lists. | Intermediate | [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md) |
+| How do you secure and audit an S3 bucket accidentally made public? | Advanced | [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md) |
+| How do you authenticate Jenkins securely to a container registry? | Practical | [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md) |
+| Which code validations should run before a commit and which should run in CI after a commit? | Intermediate | [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- IAM policy types and cross-account secret access: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
+- Pipeline vulnerability response (behavioral scenario): [Others/DevOps_Engineer_behavioral.md](../Others/DevOps_Engineer_behavioral.md)
