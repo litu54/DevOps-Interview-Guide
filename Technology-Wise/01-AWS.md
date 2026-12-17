@@ -211,3 +211,17 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - AWS cost optimization: [Moodys/MLOps_Engineer.md](../Moodys/MLOps_Engineer.md)
+
+## Expansion batch 10
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare VPC endpoints, internet gateways, transit gateways and virtual private gateways. | Intermediate | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md) |
+| What best practices do you follow when provisioning EC2, RDS and MongoDB infrastructure? | Practical | [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md) |
+| How do you transfer payloads between Lambda functions in different AWS accounts? | Advanced | [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Fargate: [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md)
+- S3 access denied despite IAM permissions: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
+- S3 lifecycle policies: [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md)
