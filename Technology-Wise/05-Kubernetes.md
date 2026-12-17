@@ -328,3 +328,25 @@ Initial curated classification from eight company interview files. Questions are
 - Cluster upgrade and disruption budgets (source says PDP): [Publicis_Global_Delivery/DevOps_Engineer.md](../Publicis_Global_Delivery/DevOps_Engineer.md)
 - Service types: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
 - CrashLoopBackOff and Deployment versus StatefulSet: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
+
+## Expansion batch 15
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How can a new deployment cause existing pods to fail through resource exhaustion, and how do you prevent it? | Advanced | [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
+| How do you implement blue-green deployments in the same namespace and switch traffic using Service selectors? | Practical | [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md); [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| Which KPIs should you validate before retiring old pods after a canary or blue-green deployment? | Advanced | [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
+| How do you securely access a private EKS API endpoint using kubectl? | Practical | [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md) |
+| Compare ReplicaSet and ReplicationController. | Intermediate | [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md) |
+| How do you back up Kubernetes workloads and persistent data? | Practical | [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md) |
+| Write a one-replica httpd:alpine Deployment with an exec readiness probe running stat /tmp/ready, initial delay 10 seconds and period 5 seconds. | Practical | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| What happens when a liveness probe succeeds but a readiness probe fails? | Intermediate | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| How do you bind Kubernetes RBAC permissions to a ServiceAccount? | Practical | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Scheduling and autoscaling: [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md)
+- EBS and EFS: [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md)
+- Control plane failure and rollout recovery: [Sigmoid/DevOps_Engineer_1.md](../Sigmoid/DevOps_Engineer_1.md)
+- Resource requests and limits: [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md)
+- Helm and AKS networking: [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md)
