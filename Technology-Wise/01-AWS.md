@@ -38,3 +38,19 @@ Initial curated classification from eight company interview files. Questions are
 | How do you migrate an application from a public EC2 instance to private subnets with HTTPS and high availability? | Advanced | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
 | Compare public and private hosted zones. | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
 | How do you configure a highly available VPC? | Intermediate | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+
+## Expansion batch 2
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare ALB and NLB and explain when to choose each. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| How would you connect an AWS VPC to an IBM Cloud VPC? | Advanced | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| How do public and private subnets differ, and how can a private subnet reach the internet? | Basic | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| Explain S3 cross-region replication (CRR). | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| What event sources can trigger AWS Lambda? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| Compare NAT Gateway and NAT instance. | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| How do ALB sticky sessions work? | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
+| Compare Elastic IP and automatically assigned public IP. | Basic | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| How do you troubleshoot SQS processing slowness? | Advanced | [CMT/SRE.md](../CMT/SRE.md) |
+| How do you partition EC2 storage for an application and its observability stack? | Practical | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
+| What is connection draining or target deregistration delay? | Intermediate | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
