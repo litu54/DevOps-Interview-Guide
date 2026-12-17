@@ -94,6 +94,88 @@ All original interview files remain authoritative. This companion index includes
 | 30 | What career achievement are you most satisfied with? Can simple improvements count? | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
 | 31 | Describe a project where Docker, Grafana, Prometheus and CI/CD were critical. | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
 
+## Additional extraction batch 1
+
+### SRE and observability
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 32 | Compare SRE and DevOps. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| 33 | Define SLA, SLO and SLI and explain their importance. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 34 | How do you analyze logs across 100 applications? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| 35 | Which monitoring agents have you deployed and for which customers? | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| 36 | Compare monitoring and observability. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 37 | How do you identify the root cause of a cloud application outage? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 38 | Describe your alerting, logging and incident resolution experience. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 39 | Which observability tools and dashboards have you used or created? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 40 | How do you configure dashboards and alerts using the four golden signals? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 41 | What is an error budget and how do you use SLO-based learning and alerting? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 42 | What is an ideal error-budget burn rate? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 43 | How do you implement blameless postmortems and reduce recurring critical incidents? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 44 | What automation have you implemented to reduce MTTR? | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 45 | How do you measure node recovery time after failure or restart? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+
+### Linux and networking
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 46 | Which Linux command mounts a filesystem? | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 47 | Compare IPv4 and IPv6; explain IPv4 address ranges. | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 48 | Write a script to validate an IPv4 address. | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 49 | Find files larger than 1 GB using Unix commands. | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 50 | Find the keyword ERROR in a text file using a case-insensitive search. | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 51 | How do you log into a Linux machine for the first time and troubleshoot failed access? | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 52 | How do you check firewall protection? | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 53 | Explain the OSI model. | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 54 | Which command monitors disk reads and writes? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+| 55 | Where do you store a user's SSH public key to grant server access? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+| 56 | Where are password hashes stored on modern Linux? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+
+### Python and SQL
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 57 | Write a Python script to monitor a directory and print new filenames every minute. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
+| 58 | Compare Python sets and lists. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
+| 59 | Given Customers(customer_id, customer_name) and Orders(order_id, customer_id, order_date, amount), write SQL to find customers with more than three orders in the last 90 days. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
+| 60 | Write a Python function returning job IDs with FAILED status from a list of job-log dictionaries. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
+| 61 | What are the results of Python 5/2 and 5//2? | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 62 | Given a = [0] and b = {0}, what happens when evaluating a[0] and b[0]? | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 63 | Describe scripting tools you have used and an automation you implemented. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+
+### Ansible
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 64 | Describe your Ansible experience and use cases. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 65 | Which tool automates configuration management and deployment across VMs and containers? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+| 66 | Which Ansible module ensures a package such as nginx is installed on a new server? | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
+
+### Git and general CI/CD
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 67 | Explain your branching strategy, why it was chosen, and how it supports environments, releases and hotfixes. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| 68 | Explain CI/CD briefly. | [Accolite/DevOps_Engineer.md](../Accolite/DevOps_Engineer.md) |
+| 69 | How do you design a CI/CD workflow from application source code through Dev, QA and Prod? | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+
+### Behavioral and architecture
+
+| No. | Question | Sources |
+| --- | --- | --- |
+| 70 | Introduce yourself and describe your role and experience. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| 71 | Describe an on-premises-to-cloud migration and its challenges. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md) |
+| 72 | Describe your cloud architecture and organizational deployment setup. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+| 73 | Describe a major production incident, performance issue or Kubernetes issue you resolved, including RCA and prevention. | [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md); [Accion_Labs/SRE.md](../Accion_Labs/SRE.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+| 74 | Describe infrastructure changes, optimizations and challenges you handled. | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 75 | Describe your experience across Dev, QA and Prod. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 76 | Explain software architecture components including load balancers, web servers, application servers, databases and integrations. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 77 | Describe production system sizing, provisioning, maintenance and decommissioning. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 78 | Describe infrastructure administration experience including licensing, billing, cost reduction and security. | [Altimetrik/SRE.md](../Altimetrik/SRE.md) |
+| 79 | Describe your hands-on Docker and Terraform deployment experience. | [Accion_Labs/SRE.md](../Accion_Labs/SRE.md) |
+
+Reviewed paths: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md. Accenture contained technology-scope questions only; no additional-topic entries selected. Existing technical questions remain in the original seven categories. Further review pending.
+
 ## Complete original interview source index
 
 - [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md)
