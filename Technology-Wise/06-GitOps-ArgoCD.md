@@ -51,3 +51,14 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - Pull-based deployment practice question: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
+
+## Expansion batch 10
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you manage multiple environments using Argo CD? | Practical | [Nice/SRE_1.md](../Nice/SRE_1.md) |
+| Compare Argo CD and Flux as GitOps controllers. | Intermediate | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- GitOps approach: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
