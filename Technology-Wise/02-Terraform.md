@@ -33,3 +33,9 @@ Initial curated classification from eight company interview files. Questions are
 - [SquareOps — DevOps_Engineer.md](../SquareOps/DevOps_Engineer.md)
 - [Sigmoid — DevOps_Engineer_4.md](../Sigmoid/DevOps_Engineer_4.md)
 - [Virtusa — Tech_Lead.md](../Virtusa/Tech_Lead.md)
+
+## Expansion batch 1
+
+| Question | Difficulty | Source |
+| --- | --- | --- |
+| Provision an Azure VNet, tiered subnets, NICs, VMs, Bastion and load balancer using Terraform. | Practical | [Alphadyne/DevOps_Engineer_2.md](../Alphadyne/DevOps_Engineer_2.md) |
