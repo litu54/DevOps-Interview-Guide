@@ -69,7 +69,7 @@ All seven files reorganized by subtopic and numbered continuously within each te
 
 ## Additional DevOps topics
 
-[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 162 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
+[Additional DevOps interview questions](08-Additional-DevOps-Topics.md): 203 extracted study entries plus an index of all 151 original interview files. Further extraction pending. These entries are separate from the 654 audited study entries in the original seven categories.
 
 Additional extraction batch 1: 8/151 files reviewed in this pass; 48 entries added, 79 total additional entries (including 31 seed entries). Reviewed: AMEX/DevOps_Engineer.md, Accenture/DevOps_Engineer.md, Accion_Labs/SRE.md, Accolite/DevOps_Engineer.md, Akamai/SRE.md, Alphadyne/DevOps_Engineer_1.md, Alphadyne/DevOps_Engineer_2.md, Altimetrik/SRE.md. Next: Amadeus_Labs/SRE.md onward.
 
@@ -78,3 +78,5 @@ Additional extraction batch 2: 16/151 files reviewed in this pass; 23 entries ad
 Additional extraction batch 3: 24/151 files reviewed in this pass; 32 entries added, 134 total additional entries. Ten existing rows received source references. Reviewed: CGI/DevOps_Engineer.md, CMT/SRE.md, CTS/DevOps_Engineer_1.md, CTS/DevOps_Engineer_2.md, CTS/DevOps_Engineer_3.md, Capgemini/DevOps_Engineer_1.md, Capgemini/DevOps_Engineer_2.md, Capgemini/DevOps_Engineer_3.md. Next: Cisco/DevOps_Engineer.md onward.
 
 Additional extraction batch 4: 32/151 files reviewed in this pass; 28 entries added, 162 total additional entries. 9 existing rows received source references. Reviewed: Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, Deloitte/DevOps_Engineer_1.md, Deloitte/DevOps_Engineer_2.md, Deloitte/DevOps_Engineer_3.md, Deloitte/DevOps_Engineer_4.md, EPAM/DevOps_Engineer_1.md, EPAM/DevOps_Engineer_2.md. Next: EPAM/DevOps_Engineer_3.md onward.
+
+Additional extraction batch 5: 40/151 files reviewed in this pass; 41 entries added, 203 total additional entries. 11 existing rows received source references. Reviewed: EPAM/DevOps_Engineer_3.md, EXL_Service/DevOps_Engineer.md, EY/DevOps_Engineer_1.md, EY/DevOps_Engineer_2.md, Elixr_Labs/DevOps_Engineer.md, Emphasis/DevOps_Engineer_1.md, Emphasis/DevOps_Engineer_2.md, Encora/DevOps_Engineer.md. Next: F5/Associate_Consultant.md onward.
