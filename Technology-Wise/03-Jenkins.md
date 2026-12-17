@@ -2,7 +2,7 @@
 
 [Back to technology index](README.md)
 
-Audited question groups: 60. Difficulty: Basic, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
+Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
 ## Pipeline design and triggers
 
@@ -10,7 +10,7 @@ Audited question groups: 60. Difficulty: Basic, Intermediate, Advanced; Practica
 | --- | --- | --- | --- |
 | 1 | Explain your end-to-end Jenkins CI/CD pipeline. | Intermediate | Category-level (see below) |
 | 2 | How do you troubleshoot a Jenkins pipeline that runs but does not build? | Advanced | Category-level (see below) |
-| 3 | What is a webhook, and how is it used in CI/CD? | Basic | Category-level (see below) |
+| 3 | What is a webhook, and how is it used in CI/CD? | Beginner | Category-level (see below) |
 | 4 | How do you configure branch-specific deployments? | Intermediate | Category-level (see below) |
 | 5 | How do you configure a Jenkins multibranch pipeline, and why choose it over a normal SCM pipeline? | Intermediate | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
 | 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
@@ -22,7 +22,7 @@ Audited question groups: 60. Difficulty: Basic, Intermediate, Advanced; Practica
 | 12 | How do you implement conditional or dynamic Jenkinsfile stages based on environment variables? | Intermediate | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 13 | How do you configure a new Jenkins installation to connect to GitHub, including credentials and webhooks? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
 | 14 | How do you run pipeline stages in parallel? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
-| 15 | Compare declarative and scripted Jenkins pipelines. | Basic | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
+| 15 | Compare declarative and scripted Jenkins pipelines. | Beginner | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 16 | How do you supply environment-specific tfvars securely to a Jenkins pipeline? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 17 | How do you schedule a Jenkins pipeline for a specific branch? | Intermediate | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
 | 18 | How do you implement manual approval gates before production deployment? How do you handle a production pipeline blocked by missing approvals when approvers are unavailable? | Intermediate | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
@@ -64,7 +64,7 @@ Audited question groups: 60. Difficulty: Basic, Intermediate, Advanced; Practica
 | 44 | How do you integrate quality checks into Jenkins? How do you integrate SonarQube into Jenkins? | Intermediate | Category-level (see below) |
 | 45 | How do you implement automatic rollback in CI/CD? | Advanced | Category-level (see below) |
 | 46 | How do you troubleshoot a stuck Jenkins job? | Advanced | Category-level (see below) |
-| 47 | What is a publisher in Jenkins? | Basic | Category-level (see below) |
+| 47 | What is a publisher in Jenkins? | Beginner | Category-level (see below) |
 | 48 | How do you manage SonarQube tokens securely? | Intermediate | Category-level (see below) |
 | 49 | How do you back up Jenkins jobs, configuration and authentication data? | Advanced | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
 | 50 | How do you grant users view-only access to selected Jenkins jobs? | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
@@ -76,7 +76,7 @@ Audited question groups: 60. Difficulty: Basic, Intermediate, Advanced; Practica
 | 56 | How do you troubleshoot and restore a failed Jenkins controller? | Advanced | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
 | 57 | How do you create a new Jenkins job by copying an existing job? | Intermediate | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
 | 58 | How do you establish connectivity and authentication between Jenkins and Kubernetes? | Intermediate | [Others/DevOps_Engineer_16.md](../Others/DevOps_Engineer_16.md) |
-| 59 | What is Jenkins Blue Ocean? | Basic | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
+| 59 | What is Jenkins Blue Ocean? | Beginner | [Synechron/DevOps_Engineer_2.md](../Synechron/DevOps_Engineer_2.md) |
 | 60 | How do you integrate Jenkins monitoring with Nagios? | Intermediate | [TCS/DevOps_Engineer_1.md](../TCS/DevOps_Engineer_1.md) |
 
 ## Initial category-level sources
@@ -126,7 +126,7 @@ Audited question groups: 60. Difficulty: Basic, Intermediate, Advanced; Practica
 
 ## Frequently referenced question groups
 
-Counts reflect distinct company folders in explicit row references only, not interview frequency across the entire repository.
+Candidate distinct company-folder counts from explicit links only; not verified interview frequency.
 
-- Compare declarative and scripted Jenkins pipelines. — 2 companies
-- How do you implement manual approval gates before production deployment? How do you handle a production pipeline blocked by missing approvals when approvers are unavailable? — 2 companies
+- Compare declarative and scripted Jenkins pipelines. — 2 company folders
+- How do you implement manual approval gates before production deployment? How do you handle a production pipeline blocked by missing approvals when approvers are unavailable? — 2 company folders
