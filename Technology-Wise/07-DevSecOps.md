@@ -31,7 +31,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 19 | How do you securely manage Kubernetes secrets? How do you encrypt Kubernetes Secrets at rest? | Intermediate | Category-level (see below); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md) |
+| 19 | How do you securely manage Kubernetes secrets? How do you encrypt Kubernetes Secrets at rest? | Intermediate | Category-level (see below); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 20 | How do you securely access AWS Secrets Manager from EKS? | Intermediate | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
 | 21 | How do AKS workloads consume Azure Key Vault secrets and handle secret rotation? | Advanced | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 22 | How do TLS certificates authenticate and secure communication between a client and server? Explain the TLS handshake. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [F5/Associate_Consultant.md](../F5/Associate_Consultant.md); [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
@@ -59,11 +59,11 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 42 | How do you design an end-to-end DevSecOps pipeline? How do you integrate security checks into CI pipelines? | Advanced | Category-level (see below) |
+| 42 | How do you design an end-to-end DevSecOps pipeline? How do you integrate security checks into CI pipelines? | Advanced | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 43 | How do you integrate SonarQube quality gates? | Intermediate | Category-level (see below) |
 | 44 | How do you configure code coverage thresholds? | Intermediate | Category-level (see below) |
 | 45 | How do you scan container images throughout CI/CD? | Advanced | Category-level (see below) |
-| 46 | How do you sign Helm charts? | Advanced | Category-level (see below) |
+| 46 | How do you sign Helm charts? | Advanced | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
 | 47 | How do you integrate SonarQube and Snyk into Azure Pipelines? | Intermediate | [Blue_Yonder/DevOps_Engineer.md](../Blue_Yonder/DevOps_Engineer.md) |
 | 48 | How do you interpret and remediate SonarQube code smells and vulnerabilities? | Intermediate | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
 | 49 | How do you scan application source code for vulnerabilities? | Intermediate | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
@@ -92,7 +92,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 67 | How do you identify, remediate and patch vulnerabilities on EC2 instances? | Intermediate | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | 68 | What are CVEs, and which tools identify and remediate them? Describe production CVEs you remediated and name five tools. | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 69 | How do you secure a publicly exposed API in an on-premises environment? | Advanced | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
-| 70 | What is a web application firewall and how does it protect applications? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| 70 | What is a web application firewall and how does it protect applications? Source also mentions AAF (Application Access Firewall); terminology unclear. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
 | 71 | How do you harden an AWS load balancer and customize WAF rules? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 72 | How do you secure multiple microservices and their backend API communications? | Advanced | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
 | 73 | How do you protect a cloud web application against OWASP Top 10 risks? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
