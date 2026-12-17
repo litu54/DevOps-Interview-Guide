@@ -1,17 +1,17 @@
 # Technology-wise DevOps interview guide
 
-Curated classification of 523 questions from 104 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
+Curated classification of 540 questions from 112 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
 
 | Technology | Questions |
 | --- | ---: |
-| [AWS](01-AWS.md) | 129 |
-| [Terraform](02-Terraform.md) | 77 |
-| [Jenkins](03-Jenkins.md) | 50 |
-| [Docker](04-Docker.md) | 38 |
-| [Kubernetes](05-Kubernetes.md) | 142 |
+| [AWS](01-AWS.md) | 133 |
+| [Terraform](02-Terraform.md) | 79 |
+| [Jenkins](03-Jenkins.md) | 53 |
+| [Docker](04-Docker.md) | 39 |
+| [Kubernetes](05-Kubernetes.md) | 144 |
 | [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 8 |
-| [DevSecOps](07-DevSecOps.md) | 79 |
-| Total | 523 |
+| [DevSecOps](07-DevSecOps.md) | 84 |
+| Total | 540 |
 
 The GitOps file also contains eight separately labeled supplementary questions.
 
@@ -42,3 +42,5 @@ Batch 10 reviewed: Nice/SRE_1.md, Nice/SRE_2.md, Nisum_Technologies/DevOps_Engin
 Batch 11 reviewed: Oracle/DevOps_Engineer_2.md, Orion_Innovation/DevOps_Engineer.md, Others/Cloud_Administrator_senior.md, Others/Cloud_Engineer.md, Others/DevOps_Engineer_1.md, Others/DevOps_Engineer_10.md, Others/DevOps_Engineer_11.md, Others/DevOps_Engineer_12.md. Added 26 questions across six categories; selected repeated topics retained as additional source references. No new GitOps question. Ambiguous S3 automatic deletion question clarified as object expiration, not bucket deletion; ambiguous Terraform identity wording generalized to workload identity federation. Next: Others/DevOps_Engineer_13.md onward in tree order. Full review and comprehensive deduplication remain pending.
 
 Batch 12 reviewed: Others/DevOps_Engineer_13.md, Others/DevOps_Engineer_14.md, Others/DevOps_Engineer_15.md, Others/DevOps_Engineer_16.md, Others/DevOps_Engineer_2.md, Others/DevOps_Engineer_3.md, Others/DevOps_Engineer_4.md, Others/DevOps_Engineer_5.md. Added 49 questions across seven categories; selected repeated topics retained as additional source references. Difficulty provisionally marked Intermediate for new rows. General scripting, observability and unrelated pipeline platforms excluded. Next: Others/DevOps_Engineer_6.md onward in tree order. Full review and comprehensive deduplication remain pending.
+
+Batch 13 reviewed: Others/DevOps_Engineer_6.md, Others/DevOps_Engineer_7.md, Others/DevOps_Engineer_8.md, Others/DevOps_Engineer_9.md, Others/DevOps_Engineer_behavioral.md, Others/SRE.md, Perfios/DevOps_Engineer.md, Persistent_Systems/DevOps_Engineer_1.md. Added 17 questions across six categories; selected repeated topics retained as additional source references. General behavioral, scripting, observability and unrelated Azure or GitHub Actions topics excluded. No distinct new GitOps question. Next: Persistent_Systems/DevOps_Engineer_2.md onward in tree order. Full review and comprehensive deduplication remain pending.
