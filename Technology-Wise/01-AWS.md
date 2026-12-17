@@ -284,3 +284,26 @@ Initial curated classification from eight company interview files. Questions are
 - Highly available backend: [Others/DevOps_Engineer_9.md](../Others/DevOps_Engineer_9.md)
 - Private subnet traffic, two-tier and three-tier architecture, ALB and NLB: [Perfios/DevOps_Engineer.md](../Perfios/DevOps_Engineer.md)
 - ACM, CloudTrail, CloudFront, CloudFormation and NAT placement: [Persistent_Systems/DevOps_Engineer_1.md](../Persistent_Systems/DevOps_Engineer_1.md)
+
+## Expansion batch 14
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you reduce latency for international users of an application hosted in India? | Intermediate | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
+| What is Amazon Athena and when would you use it? | Basic | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
+| Compare Amazon S3 storage classes and their use cases. | Intermediate | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
+| How do you build a CI/CD pipeline using CodeBuild, CodeDeploy and CodePipeline? | Practical | [Persistent_Systems/DevOps_Engineer_4.md](../Persistent_Systems/DevOps_Engineer_4.md) |
+| How do you determine the maximum number of subnets allowed in an AWS VPC? | Intermediate | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
+| Compare ECS tasks and services. | Intermediate | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
+| How does ECS service auto scaling work? | Intermediate | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
+| How do you accelerate large S3 uploads and verify uploaded parts after an interrupted multipart upload? | Advanced | [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md) |
+| Compare AWS VPCs and Google Cloud VPCs. | Intermediate | [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
+| How do you investigate an unexpected spike in AWS billing? | Practical | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Private EC2 connectivity, ECS versus EKS, Lambda and EKS scaling: [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md)
+- S3 cost optimization, ALB and autoscaling: [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md)
+- Private instance patching: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
+- CloudWatch metrics, ELB traffic and SSH troubleshooting: [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md)
+- Disaster recovery and database migration: [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md)
