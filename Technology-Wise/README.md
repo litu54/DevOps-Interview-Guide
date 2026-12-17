@@ -1,17 +1,17 @@
 # Technology-wise DevOps interview guide
 
-Curated classification of 237 questions from 40 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
+Curated classification of 283 questions from 48 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
 
 | Technology | Questions |
 | --- | ---: |
-| [AWS](01-AWS.md) | 73 |
-| [Terraform](02-Terraform.md) | 32 |
-| [Jenkins](03-Jenkins.md) | 26 |
-| [Docker](04-Docker.md) | 19 |
-| [Kubernetes](05-Kubernetes.md) | 57 |
+| [AWS](01-AWS.md) | 81 |
+| [Terraform](02-Terraform.md) | 44 |
+| [Jenkins](03-Jenkins.md) | 29 |
+| [Docker](04-Docker.md) | 21 |
+| [Kubernetes](05-Kubernetes.md) | 69 |
 | [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 4 |
-| [DevSecOps](07-DevSecOps.md) | 26 |
-| Total | 237 |
+| [DevSecOps](07-DevSecOps.md) | 35 |
+| Total | 283 |
 
 The GitOps file also contains eight separately labeled supplementary questions.
 
@@ -26,3 +26,5 @@ Batch 2 reviewed: Arrise_Solutions/DevOps_Engineer.md, Aspire/DevOps_Engineer.md
 Batch 3 reviewed: CTS/DevOps_Engineer_2.md, CTS/DevOps_Engineer_3.md, Capgemini/DevOps_Engineer_1.md, Capgemini/DevOps_Engineer_2.md, Capgemini/DevOps_Engineer_3.md, Cisco/DevOps_Engineer.md, Commonwealth_Bank/SRE_principal.md, Deloitte/DevOps_Engineer_1.md. Added 48 questions; selected duplicate-topic source references appended separately. Commonwealth Bank questions are outside the seven selected categories. Next: Deloitte/DevOps_Engineer_3.md and DevOps_Engineer_4.md (file 2 already reviewed), EPAM/DevOps_Engineer_1.md and DevOps_Engineer_2.md (file 3 already reviewed), then EXL_Service and subsequent unreviewed files. Full deduplication remains pending.
 
 Batch 4 reviewed: Deloitte/DevOps_Engineer_3.md, Deloitte/DevOps_Engineer_4.md, EPAM/DevOps_Engineer_1.md, EPAM/DevOps_Engineer_2.md, EXL_Service/DevOps_Engineer.md, EY/DevOps_Engineer_1.md, EY/DevOps_Engineer_2.md, Elixr_Labs/DevOps_Engineer.md. Added 46 questions across seven categories; selected equivalent questions retained as additional source references rather than new rows. Elixr Labs is primarily Azure-specific and outside the selected categories. Full repository review and comprehensive deduplication remain pending.
+
+Batch 5 reviewed: Emphasis/DevOps_Engineer_1.md, Emphasis/DevOps_Engineer_2.md, Encora/DevOps_Engineer.md, F5/Associate_Consultant.md, Five9/DevOps_Engineer.md, Flentas/DevOps_Engineer.md, HCL/DevOps_Engineer_1.md, HCL/DevOps_Engineer_2.md. Added 46 questions across six categories, with additional references for selected existing questions. GitOps had no distinct new question. Next unreviewed files include HCL/DevOps_Engineer_3.md, HCL/DevOps_Engineer_software.md, Hexaware/DevOps_Engineer.md, IBM/Cloud_Engineer.md and IBM/DevOps_Engineer_1.md through DevOps_Engineer_3.md. Full review and comprehensive deduplication remain pending.
