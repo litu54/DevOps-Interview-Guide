@@ -145,3 +145,18 @@ Initial curated classification from eight company interview files. Questions are
 
 - Pipeline secrets and Vault: [Marsh_McLennan/DevOps_Engineer.md](../Marsh_McLennan/DevOps_Engineer.md)
 - Secure multi-stage Docker builds and hybrid pipeline security: [NUOS_INFO_Systems/DevOps_Engineer.md](../NUOS_INFO_Systems/DevOps_Engineer.md)
+
+## Expansion batch 10
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you remediate vulnerabilities found in Docker images? | Practical | [Nisum_Technologies/DevOps_Engineer.md](../Nisum_Technologies/DevOps_Engineer.md) |
+| How do you write a least-privilege IAM policy allowing only EC2 start and stop operations? | Practical | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md) |
+| How do you configure Azure Key Vault access policies for CI/CD? | Practical | [Nice/SRE_2.md](../Nice/SRE_2.md) |
+
+### Additional references for existing questions
+
+- SonarQube and Azure Key Vault pipeline integration: [Nice/SRE_2.md](../Nice/SRE_2.md)
+- Service control policies: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
+- TLS management: [One2N/DevOps_Engineer.md](../One2N/DevOps_Engineer.md)
+- Least privilege: [Optum/DevOps_Engineer.md](../Optum/DevOps_Engineer.md)
