@@ -227,3 +227,20 @@ Initial curated classification from eight company interview files. Questions are
 
 - State and dependency lock file: [Others/DevOps_Engineer_6.md](../Others/DevOps_Engineer_6.md)
 - State conflicts and locking: [Others/DevOps_Engineer_8.md](../Others/DevOps_Engineer_8.md)
+
+## Expansion batch 14
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you restructure a growing Terraform codebase to improve maintainability and performance? | Advanced | [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md) |
+| How do you use terraform state mv to refactor resource addresses without recreating infrastructure? | Practical | [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md) |
+| How do you retain a provisioned resource when removing its configuration from Terraform? | Practical | [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md) |
+| How do you diagnose Terraform provisioning errors and distinguish validation failures from provider or API failures? | Practical | [Rapidsoft/DevOps_Engineer.md](../Rapidsoft/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Reusable modules: [Persistent_Systems/DevOps_Engineer_2.md](../Persistent_Systems/DevOps_Engineer_2.md)
+- State file: [Persistent_Systems/DevOps_Engineer_3.md](../Persistent_Systems/DevOps_Engineer_3.md)
+- Environment variables in pipelines: [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md)
+- Remote backend migration and environment separation: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
+- S3 provisioning: [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md)
