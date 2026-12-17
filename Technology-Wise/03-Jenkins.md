@@ -108,3 +108,17 @@ Initial curated classification from eight company interview files. Questions are
 - End-to-end pipeline: [Infosys/DevOps_Engineer_1.md](../Infosys/DevOps_Engineer_1.md); [Infosys/SRE.md](../Infosys/SRE.md)
 - Multibranch and pipeline types: [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md)
 - Pipeline performance optimization: [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md)
+
+## Expansion batch 8
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What happens if the fifth stage of a Jenkinsfile contains a syntax error? Distinguish parse-time and runtime errors. | Intermediate | [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md) |
+| How do you deploy a Python application to AWS using Jenkins? | Practical | [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md) |
+| Which Jenkins plugins support AWS-based CI/CD and what are their roles? | Intermediate | [Koerber_Pharma/DevOps_Engineer.md](../Koerber_Pharma/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- Declarative versus scripted: [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md)
+- Pipeline optimization: [LTIMindtree/DevOps_Engineer_4.md](../LTIMindtree/DevOps_Engineer_4.md)
+- Rollback and parallel execution: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
