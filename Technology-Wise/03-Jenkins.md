@@ -10,24 +10,24 @@ Audited question groups: 60. Difficulty: Beginner, Intermediate, Advanced; Pract
 | --- | --- | --- | --- |
 | 1 | Explain your end-to-end Jenkins CI/CD pipeline. | Intermediate | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 2 | How do you troubleshoot a Jenkins pipeline that runs but does not build? | Advanced | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
-| 3 | What is a webhook, and how is it used in CI/CD? | Beginner | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md) |
+| 3 | What is a webhook, and how is it used in CI/CD? | Beginner | Category-level (see below); [Deloitte/DevOps_Engineer_2.md](../Deloitte/DevOps_Engineer_2.md); [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
 | 4 | How do you configure branch-specific deployments? Explain setting up a GitHub multibranch pipeline. | Intermediate | Category-level (see below); [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 5 | How do you configure a Jenkins multibranch pipeline, and why choose it over a normal SCM pipeline? | Intermediate | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
-| 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. Explain the agent and detailed CI/CD stages. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 6 | Write a declarative Jenkins pipeline and explain agent, environment and post blocks. Explain the agent and detailed CI/CD stages. | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
 | 7 | What are the different ways to trigger a Jenkins pipeline? | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
-| 8 | How would you reduce a Jenkins pipeline runtime from one hour to twenty minutes? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
+| 8 | How would you reduce a Jenkins pipeline runtime from one hour to twenty minutes? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md); [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
 | 9 | Write a Jenkins checkout stage using Git credentials. | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 10 | How do you define, share and reference variables in Jenkins pipelines? | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
 | 11 | How do you automatically trigger a downstream Jenkins pipeline after an upstream pipeline completes? | Intermediate | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 12 | How do you implement conditional or dynamic Jenkinsfile stages based on environment variables? | Intermediate | [Cisco/DevOps_Engineer.md](../Cisco/DevOps_Engineer.md) |
 | 13 | How do you configure a new Jenkins installation to connect to GitHub, including credentials and webhooks? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
-| 14 | How do you run pipeline stages in parallel? | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md) |
+| 14 | How do you run pipeline stages in parallel? Write a parallel Jenkins pipeline example. | Intermediate | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [IBM/DevOps_Engineer_3.md](../IBM/DevOps_Engineer_3.md) |
 | 15 | Compare declarative and scripted Jenkins pipelines. | Beginner | [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md) |
 | 16 | How do you supply environment-specific tfvars securely to a Jenkins pipeline? Discuss whether tfvars should be committed. | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
 | 17 | How do you schedule a Jenkins pipeline for a specific branch? | Intermediate | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
 | 18 | How do you implement manual approval gates before production deployment? How do you handle a production pipeline blocked by missing approvals when approvers are unavailable? | Intermediate | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md); [JPMorgan/DevOps_Engineer_senior.md](../JPMorgan/DevOps_Engineer_senior.md) |
 | 19 | How do you troubleshoot intermittent kubectl apply timeouts during Jenkins deployment to EKS? | Advanced | [IBM/DevOps_Engineer_1.md](../IBM/DevOps_Engineer_1.md) |
-| 20 | Design a CI/CD pipeline for a Node.js application. | Intermediate | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
+| 20 | Design a CI/CD pipeline for a Node.js application. Justify CI/CD tool selection. | Intermediate | [IBM/DevOps_Engineer_2.md](../IBM/DevOps_Engineer_2.md) |
 | 21 | How do you diagnose memory issues in a Jenkins pipeline? | Advanced | [Intact_Green_Services/DevOps_Engineer.md](../Intact_Green_Services/DevOps_Engineer.md) |
 | 22 | What happens if the fifth stage of a Jenkinsfile contains a syntax error? Distinguish parse-time and runtime errors. | Intermediate | [LTIMindtree/DevOps_Engineer_1.md](../LTIMindtree/DevOps_Engineer_1.md) |
 | 23 | Compare continuous integration, continuous delivery and continuous deployment. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
@@ -130,3 +130,9 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 
 - Compare declarative and scripted Jenkins pipelines. — 2 company folders
 - How do you implement manual approval gates before production deployment? How do you handle a production pipeline blocked by missing approvals when approvers are unavailable? — 2 company folders
+
+## Source-content audit additions — Batch 7
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 61 | What is Jenkins? | Beginner | [Infosys/DevOps_Engineer_2.md](../Infosys/DevOps_Engineer_2.md) |
