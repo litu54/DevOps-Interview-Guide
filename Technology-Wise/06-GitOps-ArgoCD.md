@@ -29,3 +29,9 @@ Initial curated classification from eight company interview files. Questions are
 | Question | Difficulty | Source |
 | --- | --- | --- |
 | How do you create a Kustomize configuration? | Practical | [Akamai/SRE.md](../Akamai/SRE.md) |
+
+## Expansion batch 4
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| If Git is the source of truth, why use Argo CD rather than deploying directly from CI with Helm or kubectl? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
