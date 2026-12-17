@@ -245,3 +245,26 @@ Initial curated classification from eight company interview files. Questions are
 - Networking, affinity, taints and tolerations: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md); [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
 - Private database connectivity and manifests: [OPT_IT/DevOps_Engineer.md](../OPT_IT/DevOps_Engineer.md)
 - Init containers and PodDisruptionBudget: [Oracle/DevOps_Engineer.md](../Oracle/DevOps_Engineer.md)
+
+## Expansion batch 11
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What is the role of a container runtime in Kubernetes and how do you choose one? | Intermediate | [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md) |
+| How does Istio traffic mirroring work? | Advanced | [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md) |
+| How do you deploy one Tomcat pod on each eligible worker node? | Practical | [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md) |
+| How can a newly scaled StatefulSet replica serve requests when its PVC is initially empty? | Advanced | [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md) |
+| When would you choose on-premises Kubernetes rather than managed EKS? | Intermediate | [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md) |
+| How does Karpenter provision and consolidate worker nodes based on workload requirements? | Intermediate | [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md) |
+| Compare a Kubernetes Service and a Deployment. | Intermediate | [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md) |
+| Compare a standalone Pod and a Deployment. | Basic | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
+| When would you choose a NodePort Service instead of a LoadBalancer Service? | Intermediate | [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md) |
+
+### Additional references for existing questions
+
+- Namespace RBAC, ingress, service types and CRDs: [Oracle/DevOps_Engineer_2.md](../Oracle/DevOps_Engineer_2.md)
+- Tomcat manifests and external access: [Orion_Innovation/DevOps_Engineer.md](../Orion_Innovation/DevOps_Engineer.md)
+- Architecture, node joining, HPA, VPA, scheduling, Pending pods, EKS upgrades and Helm: [Others/Cloud_Administrator_senior.md](../Others/Cloud_Administrator_senior.md)
+- Pending pods: [Others/DevOps_Engineer_1.md](../Others/DevOps_Engineer_1.md)
+- Architecture, Swarm comparison, blue-green, canary, etcd failure and services: [Others/DevOps_Engineer_10.md](../Others/DevOps_Engineer_10.md)
+- Architecture, deployment strategies and probes: [Others/DevOps_Engineer_12.md](../Others/DevOps_Engineer_12.md)
