@@ -107,3 +107,27 @@ Initial curated classification from eight company interview files. Questions are
 - CRDs, RBAC and autoscaling: [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md)
 - Deployment strategies and ingress request flow: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
 - PDB and CrashLoopBackOff: [EY/DevOps_Engineer_1.md](../EY/DevOps_Engineer_1.md); [EY/DevOps_Engineer_2.md](../EY/DevOps_Engineer_2.md)
+
+## Expansion batch 5
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What is the purpose of Helm template, install and _helpers.tpl? | Intermediate | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
+| Can workloads run on a Kubernetes control plane node, and what controls scheduling? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| How do you troubleshoot a node that cannot join a Kubernetes cluster? | Practical | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| Compare Kubernetes control plane and data plane. | Basic | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| Compare a pod and a container. | Basic | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| On a node with 8 vCPU and 32 GB RAM, how many pods requesting 2 vCPU and 10 GB RAM each can be scheduled, assuming no other reservations and a maximum of four replicas? | Practical | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| When should you use Vertical Pod Autoscaler? | Intermediate | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| What is Calico and how does it support Kubernetes networking? | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
+| How do you back up a Kubernetes cluster and restore etcd onto a replacement control plane? | Advanced | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
+| Can a single running container belong to two pods? | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
+| What name does a replacement StatefulSet pod receive when mongo-0 fails? | Intermediate | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
+| Compare rolling updates for Deployments and StatefulSets. | Advanced | [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Architecture and Ingress: [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md)
+- CSI, CNI, Helm structure and CrashLoopBackOff: [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md)
+- Namespaces, requests and limits, HPA, Cluster Autoscaler and EKS upgrades: [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md)
+- PV/PVC, architecture, StatefulSets and EKS upgrades: [HCL/DevOps_Engineer_2.md](../HCL/DevOps_Engineer_2.md)
