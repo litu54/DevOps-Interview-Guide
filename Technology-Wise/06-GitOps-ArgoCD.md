@@ -1,0 +1,25 @@
+# GitOps and Argo CD interview questions
+
+[Back to technology index](README.md)
+
+Initial curated classification from eight company interview files. Questions are paraphrased and consolidated; difficulty labels are editorial estimates. Sources below are category-level references, not individual question attributions.
+
+| No. | Question | Difficulty |
+| --- | --- | --- |
+| 1 | How do you implement GitOps in a Kubernetes environment? | Intermediate |
+| 2 | How do you manage secrets securely without compromising GitOps workflows? | Advanced |
+
+## Source files
+
+- [EPAM — DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md)
+
+## Supplementary practice questions (not extracted from reviewed source files)
+
+- How does Argo CD's pull-based deployment mechanism work?
+- What is the difference between desired state and actual state?
+- How does Argo CD detect configuration drift?
+- What happens when auto-sync is disabled?
+- What happens when someone manually changes the replica count?
+- How do you implement rollback using GitOps?
+- How do self-heal and prune work?
+- How do you integrate Jenkins with Argo CD?
