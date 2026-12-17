@@ -54,3 +54,35 @@ Initial curated classification from eight company interview files. Questions are
 | How do you troubleshoot SQS processing slowness? | Advanced | [CMT/SRE.md](../CMT/SRE.md) |
 | How do you partition EC2 storage for an application and its observability stack? | Practical | [BMW_TechWorks/DevOps_Engineer.md](../BMW_TechWorks/DevOps_Engineer.md) |
 | What is connection draining or target deregistration delay? | Intermediate | [CTS/DevOps_Engineer_1.md](../CTS/DevOps_Engineer_1.md) |
+
+## Expansion batch 3
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare NAT Gateway and Internet Gateway. | Basic | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| Explain the difference between a subnet and a network ACL. | Basic | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| Design a two-tier application architecture in AWS. | Advanced | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
+| Explain AWS Availability Zones and their physical isolation. | Basic | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
+| Compare Lambda and Step Functions and explain how they work together. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| Explain Auto Scaling policy types and target tracking. | Intermediate | [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
+| Compare RDS Multi-AZ standby instances and read replicas. | Intermediate | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| How would you restrict an RDS database to one concurrent user session? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| How do you perform an RDS major engine version upgrade? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| How do you configure cross-account AWS resource access and network connectivity? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| How do you migrate an EC2 instance between AWS regions? | Practical | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| How do you resolve subnet IP exhaustion and maintain connectivity to existing instances? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| Compare interface and gateway VPC endpoints. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| How do you configure ECS using EC2 capacity? | Practical | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| How do you configure a third-party domain in Route 53? | Practical | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| Compare AWS Config and CloudTrail. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| What types of EKS node groups are available? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| How does VPC peering work? | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| How do you configure Transit Gateway attachments and VPC route tables? | Advanced | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| How do you use VPC Flow Logs and CloudWatch or S3 logs to investigate a specific IP? | Practical | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+| How do you automate AWS backups and retain backup logs? | Practical | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
+
+### Additional references for existing questions
+
+- NAT Gateway placement: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
+- Private subnet access: [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md)
+- Cost optimization: [CTS/DevOps_Engineer_3.md](../CTS/DevOps_Engineer_3.md)
