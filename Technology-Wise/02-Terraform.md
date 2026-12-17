@@ -244,3 +244,21 @@ Initial curated classification from eight company interview files. Questions are
 - Environment variables in pipelines: [Plansource_ValueLabs/DevOps_Engineer.md](../Plansource_ValueLabs/DevOps_Engineer.md)
 - Remote backend migration and environment separation: [Qburst/DevOps_Engineer.md](../Qburst/DevOps_Engineer.md)
 - S3 provisioning: [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md)
+
+## Expansion batch 15
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you prevent deployment to one environment while allowing Terraform changes in another? | Practical | [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md) |
+| What does terraform taint do and how does the modern -replace option differ? | Intermediate | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| What happens to Terraform state when resource creation or provisioning fails partway through an apply? | Advanced | [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md) |
+| How do you enable Terraform debug logging? | Practical | [Sigmoid/DevOps_Engineer_3.md](../Sigmoid/DevOps_Engineer_3.md) |
+| How do you upgrade a versioned Terraform module safely? | Practical | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| What is Terraform Cloud (HCP Terraform) and how does it support team workflows? | Intermediate | [Sonata_Software/DevOps_Engineer_1.md](../Sonata_Software/DevOps_Engineer_1.md) |
+| How do you change an S3 bucket name managed by Terraform without losing its contents? | Advanced | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
+
+### Additional references for existing questions
+
+- Modules, state locking and drift: [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md); [Sapient/DevOps_Engineer.md](../Sapient/DevOps_Engineer.md)
+- Null resources and failed apply troubleshooting: [Sigmoid/DevOps_Engineer_2.md](../Sigmoid/DevOps_Engineer_2.md)
+- Environment separation and data blocks: [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md)
