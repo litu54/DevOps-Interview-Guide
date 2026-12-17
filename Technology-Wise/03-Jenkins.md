@@ -30,3 +30,15 @@ Initial curated classification from eight company interview files. Questions are
 | Question | Difficulty | Source |
 | --- | --- | --- |
 | How do you configure a Jenkins multibranch pipeline, and why choose it over a normal SCM pipeline? | Intermediate | [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md) |
+
+## Expansion batch 2
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Write a declarative Jenkins pipeline and explain agent, environment and post blocks. | Practical | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| How do you back up Jenkins jobs, configuration and authentication data? | Advanced | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| What are the different ways to trigger a Jenkins pipeline? | Intermediate | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| How do you grant users view-only access to selected Jenkins jobs? | Practical | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
+| How would you reduce a Jenkins pipeline runtime from one hour to twenty minutes? | Advanced | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
+| Write a Jenkins checkout stage using Git credentials. | Practical | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
+| How do you define, share and reference variables in Jenkins pipelines? | Intermediate | [CGI/DevOps_Engineer.md](../CGI/DevOps_Engineer.md) |
