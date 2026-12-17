@@ -49,7 +49,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 34 | Compare AWS Secrets Manager and Systems Manager Parameter Store. | Intermediate | [Others/DevOps_Engineer_11.md](../Others/DevOps_Engineer_11.md) |
 | 35 | What are the different Kubernetes Secret types? Explain how to create a service-account token Secret when required. | Intermediate | [Others/DevOps_Engineer_4.md](../Others/DevOps_Engineer_4.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
 | 36 | How do you integrate CyberArk secrets management into a CI/CD pipeline? | Intermediate | [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md) |
-| 37 | What is AWS KMS and how is it used to protect cloud resources? | Intermediate | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md) |
+| 37 | What is AWS KMS and how is it used to protect cloud resources? Discuss experience with Secrets Manager as well as KMS. | Intermediate | [Qentelli_Solutions/DevOps_Engineer.md](../Qentelli_Solutions/DevOps_Engineer.md); [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
 | 38 | How do you automate certificate request and conversion workflows involving CSR, CER and PFX files? | Intermediate | [RelevantZ/DevOps_Engineer.md](../RelevantZ/DevOps_Engineer.md) |
 | 39 | How do you retrieve AWS Secrets Manager secrets using Python and protect them with encryption and access controls? | Intermediate | [Sonata_Software/DevOps_Engineer_2.md](../Sonata_Software/DevOps_Engineer_2.md) |
 | 40 | How do you respond when credentials appear in CI/CD pipeline logs? | Advanced | [UST/Cloud_Platform_Engineer.md](../UST/Cloud_Platform_Engineer.md) |
@@ -95,7 +95,7 @@ Audited question groups: 101. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 70 | What is a web application firewall and how does it protect applications? Source also mentions AAF (Application Access Firewall); terminology unclear. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md) |
 | 71 | How do you harden an AWS load balancer and customize WAF rules? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 72 | How do you secure multiple microservices and their backend API communications? | Advanced | [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md) |
-| 73 | How do you protect a cloud web application against OWASP Top 10 risks? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| 73 | How do you protect a cloud web application against OWASP Top 10 risks? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md); [HCL/DevOps_Engineer_software.md](../HCL/DevOps_Engineer_software.md) |
 | 74 | Do security groups, WAF and DDoS protection alone stop malicious bots? What additional controls are needed? | Advanced | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
 | 75 | How do you mitigate a production application vulnerability when a permanent fix will take months? | Advanced | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
 | 76 | How do you disable direct SSH root login securely? | Intermediate | [IBM/Cloud_Engineer.md](../IBM/Cloud_Engineer.md) |
@@ -195,3 +195,13 @@ Candidate distinct company-folder counts from explicit links only; not verified 
 - How have you used HashiCorp Vault for secrets management? How do you store and retrieve secrets in HashiCorp Vault, and what authentication methods and injectors are available? — 2 company folders
 - How do you write a least-privilege IAM policy allowing only EC2 start and stop operations? — 2 company folders
 - How do you respond when a developer accidentally commits AWS credentials to Git? How do you detect and remediate hardcoded passwords committed to a repository through CI security controls? — 2 company folders
+
+## Source-content audit additions — Batch 6
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 102 | What is a web application firewall (WAF)? | Beginner | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| 103 | What cloud security best practices do you follow? | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| 104 | Have you deployed a security application on Kubernetes? Describe it. | Intermediate | [F5/Associate_Consultant.md](../F5/Associate_Consultant.md) |
+| 105 | What capabilities does an IAM role attached to EC2 grant, and how do you inspect its effective permissions? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
+| 106 | What is SonarQube and why is it used? | Beginner | [Hexaware/DevOps_Engineer.md](../Hexaware/DevOps_Engineer.md) |
