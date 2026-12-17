@@ -66,3 +66,17 @@ Initial curated classification from eight company interview files. Questions are
 ### Additional references for existing questions
 
 - End-to-end CI/CD and branch-specific deployment: [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md)
+
+## Expansion batch 5
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| What are the tradeoffs of a standalone Jenkins server setup? | Intermediate | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| How do you supply environment-specific tfvars securely to a Jenkins pipeline? | Practical | [Flentas/DevOps_Engineer.md](../Flentas/DevOps_Engineer.md) |
+| How do you schedule a Jenkins pipeline for a specific branch? | Practical | [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md) |
+
+### Additional references for existing questions
+
+- CI/CD pipeline stages: [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md)
+- Pipeline triggers and declarative pipeline: [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md)
+- Branch-specific deployments: [Encora/DevOps_Engineer.md](../Encora/DevOps_Engineer.md); [HCL/DevOps_Engineer_1.md](../HCL/DevOps_Engineer_1.md)
