@@ -2,18 +2,42 @@
 
 [Back to technology index](README.md)
 
-Initial curated classification from eight company interview files. Questions are paraphrased and consolidated; difficulty labels are editorial estimates. Sources below are category-level references, not individual question attributions.
+Audited question groups: 11. Difficulty: Basic, Intermediate, Advanced; Practical is a hands-on format and is mapped to Intermediate unless explicitly advanced. Related variants are consolidated into one numbered study entry. Category-level sources are not individual attributions.
 
-| No. | Question | Difficulty |
-| --- | --- | --- |
-| 1 | How do you implement GitOps in a Kubernetes environment? | Intermediate |
-| 2 | How do you manage secrets securely without compromising GitOps workflows? | Advanced |
+## Reconciliation and architecture
 
-## Source files
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 1 | How do you implement GitOps in a Kubernetes environment? | Intermediate | Category-level (see below) |
+| 2 | If Git is the source of truth, why use Argo CD rather than deploying directly from CI with Helm or kubectl? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
+| 3 | Compare push-based and pull-based GitOps deployment approaches. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
+| 4 | Explain Argo CD architecture and the responsibilities of its core components. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
+| 5 | Compare GitHub Actions and Argo CD and explain their complementary roles. | Intermediate | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+
+## Configuration and fleet management
+
+| No. | Question / related variants | Difficulty | Source references |
+| --- | --- | --- | --- |
+| 6 | How do you manage secrets securely without compromising GitOps workflows? | Advanced | Category-level (see below) |
+| 7 | How do you create a Kustomize configuration? | Intermediate | [Akamai/SRE.md](../Akamai/SRE.md) |
+| 8 | How do you manage multiple environments using Argo CD? | Intermediate | [Nice/SRE_1.md](../Nice/SRE_1.md) |
+| 9 | Compare Argo CD and Flux as GitOps controllers. | Intermediate | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md) |
+| 10 | How do you scope Argo CD deployments to selected workloads, clusters or regions without updating other destinations? | Advanced | [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
+| 11 | How do you design GitOps for over 1000 clusters with drift detection, emergency hotfixes and controlled manual overrides? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+
+## Initial category-level sources
 
 - [EPAM — DevOps_Engineer_3.md](../EPAM/DevOps_Engineer_3.md)
 
-## Supplementary practice questions (not extracted from reviewed source files)
+## Additional topic-level source references
+
+- GitOps drift detection and secure secrets: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
+- Pull-based deployment practice question: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
+- GitOps approach: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
+- Argo CD versus direct CI deployment: [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md)
+- GitOps and Argo CD fundamentals: [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md); [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
+
+## Supplementary practice (not company-attributed)
 
 - How does Argo CD's pull-based deployment mechanism work?
 - What is the difference between desired state and actual state?
@@ -24,73 +48,8 @@ Initial curated classification from eight company interview files. Questions are
 - How do self-heal and prune work?
 - How do you integrate Jenkins with Argo CD?
 
-## Expansion batch 1
+## Frequently referenced question groups
 
-| Question | Difficulty | Source |
-| --- | --- | --- |
-| How do you create a Kustomize configuration? | Practical | [Akamai/SRE.md](../Akamai/SRE.md) |
+Counts reflect distinct company folders in explicit row references only, not interview frequency across the entire repository.
 
-## Expansion batch 4
-
-| Question | Difficulty | Sources |
-| --- | --- | --- |
-| If Git is the source of truth, why use Argo CD rather than deploying directly from CI with Helm or kubectl? | Advanced | [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
-
-## Expansion batch 8
-
-### Additional references for existing questions
-
-- GitOps drift detection and secure secrets: [LTIMindtree/DevOps_Engineer_L2.md](../LTIMindtree/DevOps_Engineer_L2.md)
-
-## Expansion batch 9
-
-| Question | Difficulty | Sources |
-| --- | --- | --- |
-| Compare push-based and pull-based GitOps deployment approaches. | Intermediate | [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md) |
-
-### Additional references for existing questions
-
-- Pull-based deployment practice question: [Nextturn/DevOps_Engineer.md](../Nextturn/DevOps_Engineer.md)
-
-## Expansion batch 10
-
-| Question | Difficulty | Sources |
-| --- | --- | --- |
-| How do you manage multiple environments using Argo CD? | Practical | [Nice/SRE_1.md](../Nice/SRE_1.md) |
-| Compare Argo CD and Flux as GitOps controllers. | Intermediate | [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md) |
-
-### Additional references for existing questions
-
-- GitOps approach: [Nitor_Infotech/DevOps_Engineer.md](../Nitor_Infotech/DevOps_Engineer.md)
-
-## Expansion batch 12
-
-| Question | Difficulty | Sources |
-| --- | --- | --- |
-| Explain Argo CD architecture and the responsibilities of its core components. | Intermediate | [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md) |
-
-## Expansion batch 15
-
-| Question | Difficulty | Sources |
-| --- | --- | --- |
-| How do you scope Argo CD deployments to selected workloads, clusters or regions without updating other destinations? | Advanced | [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md) |
-
-### Additional references for existing questions
-
-- Argo CD versus direct CI deployment: [SAP/DevOps_Engineer.md](../SAP/DevOps_Engineer.md)
-
-## Expansion batch 16
-
-| Question | Difficulty | Sources |
-| --- | --- | --- |
-| How do you design GitOps for over 1000 clusters with drift detection, emergency hotfixes and controlled manual overrides? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
-
-## Expansion batch 18
-
-| Question | Difficulty | Sources |
-| --- | --- | --- |
-| Compare GitHub Actions and Argo CD and explain their complementary roles. | Intermediate | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
-
-### Additional references for existing questions
-
-- GitOps and Argo CD fundamentals: [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md); [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
+No question group has two or more individually linked companies.
