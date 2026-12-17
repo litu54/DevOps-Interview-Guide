@@ -16,6 +16,84 @@ All original interview files remain authoritative. This companion index includes
 - Networking and application architecture
 - Behavioral and experience-based questions
 
+## Extracted additional questions — initial batch
+
+### Ansible and configuration management
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 1 | How do you structure pre-task checks, patching tasks and post-task validation? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 2 | How do you organize large inventories and name groups and hosts? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 3 | How do you structure Ansible roles for a three-tier application? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 4 | How do you share custom plugins across roles? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 5 | How do you use conditionals to make roles cloud-agnostic? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 6 | How do you deploy an application to 100 servers using Ansible? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| 7 | Explain Ansible, its architecture and playbooks. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+| 8 | Write an Ansible playbook to install Docker on nodes. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+
+### Linux, scripting and Python
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 9 | How does Python's GIL affect multithreaded web services and what alternatives exist? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 10 | How do you schedule a task every 15 minutes using Windows PowerShell and Linux cron? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 11 | Which Linux command changes file permissions? | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+
+### Git
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 12 | What is Git and what branching strategy do you use? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| 13 | Which Git commands do you use daily? | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+| 14 | What is git stash? | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+
+### Azure
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 15 | What is a service connection and how does it differ from a connection string? | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+| 16 | How do you configure Azure Monitor alerts? | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+| 17 | What types of VNet peering are available? | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+| 18 | How do you create an app registration? | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+| 19 | How do you evaluate Azure Application Gateway versus a network gateway for cost and functional requirements? | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+
+### GitHub Actions and other pipelines
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 20 | How do you build, test and deploy a containerized application to Kubernetes using GitHub Actions? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 21 | How do you parameterize a workflow so downstream jobs know the target environment? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 22 | Write a YAML pipeline to test and deploy from Dev to UAT. | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| 23 | Explain pipeline types, variables, agents and parallel jobs. | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+
+### Monitoring and observability
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 24 | What types of alerts are available in Dynatrace? | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+| 25 | How do you install and use Dynatrace OneAgent? | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+
+### Maven
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 26 | What is Maven and what types of repositories does it use? | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| 27 | Explain the Maven build lifecycle. | [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md) |
+
+### Application architecture
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 28 | How do you implement optimistic locking in a REST update endpoint to prevent lost updates? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+
+### Behavioral and experience
+
+| No. | Question | Source |
+| --- | --- | --- |
+| 29 | How do you prevent miscommunication among multilingual stakeholders in email threads? | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| 30 | What career achievement are you most satisfied with? Can simple improvements count? | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| 31 | Describe a project where Docker, Grafana, Prometheus and CI/CD were critical. | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+
 ## Complete original interview source index
 
 - [AMEX/DevOps_Engineer.md](../AMEX/DevOps_Engineer.md)
