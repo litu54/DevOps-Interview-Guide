@@ -1,17 +1,17 @@
 # Technology-wise DevOps interview guide
 
-Curated classification of 599 questions from 128 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
+Curated classification of 628 questions from 136 reviewed company interview files, plus eight supplementary GitOps practice questions. This is not an exhaustive repository review. Questions are paraphrased and consolidated; difficulty levels are editorial estimates. Cross-topic questions may appear in more than one category. Original company-wise files are preserved.
 
 | Technology | Questions |
 | --- | ---: |
-| [AWS](01-AWS.md) | 151 |
-| [Terraform](02-Terraform.md) | 90 |
-| [Jenkins](03-Jenkins.md) | 54 |
-| [Docker](04-Docker.md) | 41 |
-| [Kubernetes](05-Kubernetes.md) | 157 |
-| [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 9 |
-| [DevSecOps](07-DevSecOps.md) | 97 |
-| Total | 599 |
+| [AWS](01-AWS.md) | 153 |
+| [Terraform](02-Terraform.md) | 96 |
+| [Jenkins](03-Jenkins.md) | 60 |
+| [Docker](04-Docker.md) | 44 |
+| [Kubernetes](05-Kubernetes.md) | 164 |
+| [GitOps and Argo CD](06-GitOps-ArgoCD.md) | 10 |
+| [DevSecOps](07-DevSecOps.md) | 101 |
+| Total | 628 |
 
 The GitOps file also contains eight separately labeled supplementary questions.
 
@@ -48,3 +48,5 @@ Batch 13 reviewed: Others/DevOps_Engineer_6.md, Others/DevOps_Engineer_7.md, Oth
 Batch 14 reviewed: Persistent_Systems/DevOps_Engineer_2.md, Persistent_Systems/DevOps_Engineer_3.md, Persistent_Systems/DevOps_Engineer_4.md, Plansource_ValueLabs/DevOps_Engineer.md, Publicis_Global_Delivery/DevOps_Engineer.md, Qburst/DevOps_Engineer.md, Qentelli_Solutions/DevOps_Engineer.md, Rapidsoft/DevOps_Engineer.md. Added 26 questions across six categories; selected repeated topics retained as additional source references. Source wording PDP interpreted provisionally as PDB. General Azure, GCP, scripting and unrelated CI platform topics excluded; cross-cloud questions relevant to selected technologies retained. No distinct new GitOps question. Next: RelevantZ/DevOps_Engineer.md onward in tree order, skipping previously reviewed files. Full review and comprehensive deduplication remain pending.
 
 Batch 15 reviewed: RelevantZ/DevOps_Engineer.md, SAP/DevOps_Engineer.md, Sapient/DevOps_Engineer.md, Sigmoid/DevOps_Engineer_1.md, Sigmoid/DevOps_Engineer_2.md, Sigmoid/DevOps_Engineer_3.md, Sonata_Software/DevOps_Engineer_1.md, Sonata_Software/DevOps_Engineer_2.md. Skipped Sigmoid/DevOps_Engineer_4.md (initial review). Added 33 questions across six categories; selected repeated topics retained as additional source references. General scripting, unrelated Azure and GitLab topics excluded. No distinct Jenkins question. Next: Sony/DevOps_Engineer.md onward, skipping SquareOps and other previously reviewed files. Full review and comprehensive deduplication remain pending.
+
+Batch 16 reviewed: Sony/DevOps_Engineer.md, Syncortex/Release_Engineer.md, Synechron/DevOps_Engineer_1.md, Synechron/DevOps_Engineer_2.md, Synechron/DevOps_Engineer_3.md, TCS/DevOps_Engineer_1.md, TCS/DevOps_Engineer_2.md, TCS/SRE_1.md. Skipped SquareOps (initial review). Added 29 questions across seven categories; selected repeated topics retained as additional source references. General Ansible, scripting, Git, SRE and unrelated Azure topics excluded. CPU-triggered EC2 question interpreted as autoscaling with S3 retrieval. Next: TCS/SRE_2.md onward, skipping Virtusa (initial review). Full review and comprehensive deduplication remain pending.
