@@ -84,3 +84,13 @@ Initial curated classification from eight company interview files. Questions are
 | Question | Difficulty | Sources |
 | --- | --- | --- |
 | How do you design GitOps for over 1000 clusters with drift detection, emergency hotfixes and controlled manual overrides? | Advanced | [Sony/DevOps_Engineer.md](../Sony/DevOps_Engineer.md) |
+
+## Expansion batch 18
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| Compare GitHub Actions and Argo CD and explain their complementary roles. | Intermediate | [Wipro/DevOps_Engineer_4.md](../Wipro/DevOps_Engineer_4.md) |
+
+### Additional references for existing questions
+
+- GitOps and Argo CD fundamentals: [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md); [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
