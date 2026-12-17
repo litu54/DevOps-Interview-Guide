@@ -157,3 +157,14 @@ Initial curated classification from eight company interview files. Questions are
 
 - Image size optimization: [Others/DevOps_Engineer_13.md](../Others/DevOps_Engineer_13.md); [Others/DevOps_Engineer_5.md](../Others/DevOps_Engineer_5.md)
 - CMD versus ENTRYPOINT: [Others/DevOps_Engineer_15.md](../Others/DevOps_Engineer_15.md)
+
+## Expansion batch 13
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you build, authenticate and push a Docker image to Azure Container Registry? | Practical | [Others/DevOps_Engineer_6.md](../Others/DevOps_Engineer_6.md) |
+
+### Additional references for existing questions
+
+- COPY versus ADD and CMD versus ENTRYPOINT: [Others/DevOps_Engineer_6.md](../Others/DevOps_Engineer_6.md)
+- Dockerfile and multi-stage builds: [Others/DevOps_Engineer_7.md](../Others/DevOps_Engineer_7.md)
