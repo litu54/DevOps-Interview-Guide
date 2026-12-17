@@ -19,7 +19,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 9 | How do public and private subnets differ, and how can a private subnet reach the internet? | Beginner | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 10 | Compare NAT Gateway and NAT instance. | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md) |
 | 11 | Compare Elastic IP and automatically assigned public IP. | Beginner | [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md) |
-| 12 | Compare NAT Gateway and Internet Gateway. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
+| 12 | Compare NAT Gateway and Internet Gateway. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md) |
 | 13 | Explain the difference between a subnet and a network ACL. | Beginner | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 14 | How do you resolve subnet IP exhaustion and maintain connectivity to existing instances? Can an existing subnet CIDR be extended, and can instances in a new subnet communicate with old instances? | Advanced | [Capgemini/DevOps_Engineer_3.md](../Capgemini/DevOps_Engineer_3.md) |
 | 15 | Compare interface and gateway VPC endpoints. | Intermediate | [Deloitte/DevOps_Engineer_1.md](../Deloitte/DevOps_Engineer_1.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
@@ -123,7 +123,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | 98 | How do you schedule Auto Scaling for predictable daily peak traffic? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 99 | What is EC2 Image Builder? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 100 | How do you select EC2 instance families for a workload? How do you select and provision an appropriately sized EC2 development instance? | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md); [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
-| 101 | How do you design a serverless application using AWS Lambda? | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
+| 101 | How do you design a serverless application using AWS Lambda? Give a real-world Lambda use case. | Advanced | [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md); [EXL_Service/DevOps_Engineer.md](../EXL_Service/DevOps_Engineer.md) |
 | 102 | How do you access EC2 without password authentication? | Intermediate | [Five9/DevOps_Engineer.md](../Five9/DevOps_Engineer.md) |
 | 103 | How do you share a KMS-encrypted AMI across AWS accounts? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
 | 104 | How do you troubleshoot an EC2 instance without internet connectivity? | Intermediate | [HCL/DevOps_Engineer_3.md](../HCL/DevOps_Engineer_3.md) |
@@ -147,7 +147,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
-| 120 | Explain a highly available three-tier architecture in AWS. Include security protocols for each tier. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md) |
+| 120 | Explain a highly available three-tier architecture in AWS. Include security protocols for each tier. | Advanced | Category-level (see below); [Amazon/DevOps_Consultant_1.md](../Amazon/DevOps_Consultant_1.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md); [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_2.md](../Emphasis/DevOps_Engineer_2.md) |
 | 121 | Design a two-tier application architecture in AWS. | Advanced | [CTS/DevOps_Engineer_2.md](../CTS/DevOps_Engineer_2.md) |
 | 122 | Explain AWS Availability Zones and their physical isolation. | Beginner | [Capgemini/DevOps_Engineer_1.md](../Capgemini/DevOps_Engineer_1.md) |
 | 123 | How do you monitor load balancer target health? Explain target health probes in an Auto Scaling context. | Intermediate | [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md); [Capgemini/DevOps_Engineer_2.md](../Capgemini/DevOps_Engineer_2.md) |
@@ -166,7 +166,7 @@ Audited question groups: 160. Difficulty: Beginner, Intermediate, Advanced; Prac
 | No. | Question / related variants | Difficulty | Source references |
 | --- | --- | --- | --- |
 | 133 | How do you securely access multiple AWS accounts without access keys? | Advanced | Category-level (see below); [Accenture/DevOps_Engineer.md](../Accenture/DevOps_Engineer.md) |
-| 134 | What is the difference between NACL and Security Group? | Beginner | Category-level (see below); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md) |
+| 134 | What is the difference between NACL and Security Group? | Beginner | Category-level (see below); [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [EPAM/DevOps_Engineer_1.md](../EPAM/DevOps_Engineer_1.md); [Emphasis/DevOps_Engineer_1.md](../Emphasis/DevOps_Engineer_1.md) |
 | 135 | How do you implement AWS cost optimization? | Intermediate | Category-level (see below) |
 | 136 | Compare ALB and NLB and explain when to choose each. Discuss ACM certificates, routing and security groups. | Intermediate | [Arrise_Solutions/DevOps_Engineer.md](../Arrise_Solutions/DevOps_Engineer.md); [CMT/SRE.md](../CMT/SRE.md); [Belcan/DevOps_Engineer.md](../Belcan/DevOps_Engineer.md); [Alphadyne/DevOps_Engineer_1.md](../Alphadyne/DevOps_Engineer_1.md); [Deloitte/DevOps_Engineer_3.md](../Deloitte/DevOps_Engineer_3.md); [EPAM/DevOps_Engineer_2.md](../EPAM/DevOps_Engineer_2.md) |
 | 137 | How do ALB sticky sessions work? Troubleshoot load-balancer sticky-session failures. | Intermediate | [Aspire/DevOps_Engineer.md](../Aspire/DevOps_Engineer.md); [Amazon/DevOps_Consultant_2.md](../Amazon/DevOps_Consultant_2.md) |
