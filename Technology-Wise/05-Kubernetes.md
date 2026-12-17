@@ -394,3 +394,27 @@ Initial curated classification from eight company interview files. Questions are
 - Architecture and Deployment versus StatefulSet: [Techdome/DevOps_Engineer.md](../Techdome/DevOps_Engineer.md)
 - Requests, limits, OOM, probes and upgrades: [Verizon/DevOps_Engineer.md](../Verizon/DevOps_Engineer.md)
 - Production troubleshooting and manifests: [Volkswagen_Group_Digital/DevOps_Engineer.md](../Volkswagen_Group_Digital/DevOps_Engineer.md); [Wipro/DevOps_Engineer_1.md](../Wipro/DevOps_Engineer_1.md)
+
+## Expansion batch 18
+
+| Question | Difficulty | Sources |
+| --- | --- | --- |
+| How do you troubleshoot HTTP 504 Gateway Timeout errors in a containerized application? | Advanced | [Wipro/DevOps_Engineer_2.md](../Wipro/DevOps_Engineer_2.md) |
+| What prerequisites and infrastructure decisions are needed when migrating a monolith to Kubernetes microservices? | Advanced | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| How do you size and choose the number of service mesh control planes and data planes? | Advanced | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| When is Istio justified compared with simpler alternatives? | Intermediate | [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md) |
+| What production-readiness settings should be included in a pod specification? | Practical | [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md) |
+| Compare Calico and AWS VPC CNI, including pod IP allocation and CIDR usage. | Intermediate | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| Why can pods remain Pending after HPA scales a workload? | Advanced | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| How do you provision Karpenter and configure node pools and resource constraints? | Practical | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| How do you deploy MongoDB on EKS with persistent storage and availability? | Practical | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| Compare Kubernetes Ingress and Gateway API. | Intermediate | [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md) |
+| How do you securely enable communication between pods in different namespaces? | Practical | [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md) |
+
+### Additional references for existing questions
+
+- HTTP 403, 404 and 503 troubleshooting and service discovery: [Wipro/DevOps_Engineer_3.md](../Wipro/DevOps_Engineer_3.md)
+- CrashLoopBackOff, external access and node failure: [Wipro/DevOps_Engineer_5.md](../Wipro/DevOps_Engineer_5.md)
+- Pod networking, replica troubleshooting and autoscaling: [ZS_Associates/DevOps_Engineer.md](../ZS_Associates/DevOps_Engineer.md)
+- ReplicaSet, ConfigMap, Secrets, etcd and control plane failure: [Zensar/DevOps_Engineer.md](../Zensar/DevOps_Engineer.md)
+- Cluster authentication: [ZopSmart/DevOps_Engineer.md](../ZopSmart/DevOps_Engineer.md)
